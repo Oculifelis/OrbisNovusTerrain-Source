@@ -1,0 +1,72 @@
+{
+ "type": "orbisnovus_terrain:template",
+ "config": {
+  "templates": [
+   {
+    "id": "orbisnovus_terrain:nature/dead_snag/dead_snag_0",
+    "ground": 1,
+    "weight": 1
+   },
+   {
+    "id": "orbisnovus_terrain:nature/dead_snag/dead_snag_1",
+    "ground": 1,
+    "weight": 1
+   },
+   {
+    "id": "orbisnovus_terrain:nature/dead_snag/dead_snag_2",
+    "ground": 1,
+    "weight": 1
+   },
+   {
+    "id": "orbisnovus_terrain:nature/dead_snag/dead_snag_3",
+    "ground": 1,
+    "weight": 1
+   },
+   {
+    "id": "orbisnovus_terrain:nature/dead_snag/dead_snag_4",
+    "ground": 1,
+    "weight": 1
+   },
+   {
+    "id": "orbisnovus_terrain:nature/dead_snag/dead_snag_5",
+    "ground": 1,
+    "weight": 1
+   },
+   {
+    "id": "orbisnovus_terrain:nature/dead_snag/dead_snag_6",
+    "ground": 1,
+    "weight": 1
+   },
+   {
+    "id": "orbisnovus_terrain:nature/dead_snag/dead_snag_7",
+    "ground": 1,
+    "weight": 1
+   },
+   {
+    "id": "orbisnovus_terrain:nature/dead_snag/dead_snag_8",
+    "ground": 1,
+    "weight": 1
+   },
+   {
+    "id": "orbisnovus_terrain:nature/dead_snag/dead_snag_9",
+    "ground": 1,
+    "weight": 1
+   },
+   {
+    "id": "orbisnovus_terrain:nature/dead_snag/dead_snag_10",
+    "ground": 1,
+    "weight": 1
+   },
+   {
+    "id": "orbisnovus_terrain:nature/dead_snag/dead_snag_11",
+    "ground": 1,
+    "weight": 1
+   }
+  ],
+  "mode": "surface",
+  "max_slope": 5,
+  "skirt": false,
+  "wood": "minecraft:pale_oak",
+  "woods": []
+ }
+}

@@ -1,0 +1,7 @@
+# Terrain on Forge 1.20.1
+
+This edition carries the 1.21.1 platform code and the same shared terrain engine, seventeen world-type entries, tuning and customization. It uses Forge 47.4.10, official mappings and Java 17. Registered codecs use the older Codec type; embedded shape records retain MapCodec so their JSON stays flat. Older bounded-list decoding preserves both limits. Forge access declarations expose the biome-settings constructor and surface-rule types used by the same implementation; no mixin refmap is needed.
+
+The shared PCG64 core uses an equivalent Java 17 unsigned-product expression. The original core on Java 21 and the candidate on both Java 21 and Java 17 produce identical digests for ten seeded mixed-operation streams, 20,000 iterations per seed. The fixture is verification/PcgParity.java; original source SHA-256 is 4b6e812770f7bbfa748d2f28b89943ba29ebe4b730624af6c8728ee802e68b57. Other shared engine sources and the 1.21.1 edition are unchanged.
+
+The jar builds and passes the packaged-server terrain test on the Hexxit Revived 1.20.1 pack: all seventeen world types and their customized copies generate in full, engine match is 0.915 to 0.996 where it applies, and every style feature, island and region check passes. One vegetation check is low: meadow in Shattered Plates has 4% plants against the pack's 11%, on a patch barely over the minimum size, while meadow passes in every other world type. The jar's SHA-256 and full results are in the note beside it. Not installed or uploaded.

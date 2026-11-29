@@ -1,0 +1,28 @@
+{
+ "type": "orbisnovus_terrain:template",
+ "config": {
+  "templates": [
+   {
+    "id": "orbisnovus_terrain:nature/world_tree/world_tree_0",
+    "ground": 1,
+    "weight": 1
+   },
+   {
+    "id": "orbisnovus_terrain:nature/world_tree/world_tree_1",
+    "ground": 1,
+    "weight": 1
+   },
+   {
+    "id": "orbisnovus_terrain:nature/world_tree/world_tree_2",
+    "ground": 1,
+    "weight": 1
+   }
+  ],
+  "mode": "surface",
+  "max_slope": 5,
+  "skirt": true,
+  "wood": "minecraft:oak",
+  "woods": [],
+  "spacing": 27
+ }
+}

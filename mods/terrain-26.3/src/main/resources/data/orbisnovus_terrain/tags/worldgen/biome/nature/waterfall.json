@@ -1,0 +1,20 @@
+{
+ "values": [
+  {
+   "id": "#minecraft:is_mountain",
+   "required": false
+  },
+  {
+   "id": "#minecraft:is_hill",
+   "required": false
+  },
+  {
+   "id": "#minecraft:is_jungle",
+   "required": false
+  },
+  {
+   "id": "minecraft:windswept_forest",
+   "required": false
+  }
+ ]
+}

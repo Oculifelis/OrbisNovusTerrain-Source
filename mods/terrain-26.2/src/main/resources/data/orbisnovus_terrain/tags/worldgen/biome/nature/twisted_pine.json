@@ -1,0 +1,24 @@
+{
+ "values": [
+  {
+   "id": "#minecraft:is_mountain",
+   "required": false
+  },
+  {
+   "id": "minecraft:windswept_hills",
+   "required": false
+  },
+  {
+   "id": "minecraft:windswept_forest",
+   "required": false
+  },
+  {
+   "id": "minecraft:windswept_gravelly_hills",
+   "required": false
+  },
+  {
+   "id": "#c:is_windswept",
+   "required": false
+  }
+ ]
+}

@@ -1,0 +1,168 @@
+{
+ "sea_level": 63,
+ "disable_mob_generation": false,
+ "legacy_random_source": false,
+ "default_block": "minecraft:stone",
+ "default_fluid": {
+  "id": "minecraft:water",
+  "properties": {
+   "level": "0"
+  }
+ },
+ "noise": {
+  "height": 384,
+  "min_y": -64
+ },
+ "noise_router": {
+  "temperature": "minecraft:overworld/temperature",
+  "vegetation": "minecraft:overworld/vegetation",
+  "continents": "orbisnovus_terrain:folded_world/continents",
+  "erosion": "orbisnovus_terrain:folded_world/erosion",
+  "depth": 0.0,
+  "ridges": "orbisnovus_terrain:folded_world/ridges",
+  "chunk_surface_level": "orbisnovus_terrain:folded_world/surface_level",
+  "final_density": "orbisnovus_terrain:folded_world/final_density"
+ },
+ "spawn_target": [
+  {
+   "orbisnovus_terrain:folded_world/continents": [
+    0.0234375,
+    0.3515625
+   ],
+   "orbisnovus_terrain:folded_world/erosion": [
+    0.5,
+    1.0
+   ]
+  }
+ ],
+ "material_rule": {
+  "type": "minecraft:sequence",
+  "sequence": [
+   {
+    "type": "minecraft:condition",
+    "if_true": {
+     "type": "minecraft:vertical_gradient",
+     "random_name": "minecraft:bedrock_floor",
+     "true_at_and_below": {
+      "above_bottom": 0
+     },
+     "false_at_and_above": {
+      "above_bottom": 5
+     }
+    },
+    "then_run": {
+     "type": "minecraft:block",
+     "result_state": "minecraft:bedrock"
+    }
+   },
+   {
+    "type": "orbisnovus_terrain:modded_surfaces",
+    "fallback": "minecraft:overworld"
+   },
+   {
+    "type": "orbisnovus_terrain:strata",
+    "min_y": 0,
+    "layers": [
+     {
+      "state": "minecraft:stone",
+      "weight": 6
+     },
+     {
+      "state": "minecraft:tuff",
+      "weight": 4
+     },
+     {
+      "state": "minecraft:calcite",
+      "weight": 2
+     },
+     {
+      "state": {
+       "id": "minecraft:deepslate",
+       "properties": {
+        "axis": "y"
+       }
+      },
+      "weight": 5
+     },
+     {
+      "state": "minecraft:stone",
+      "weight": 3
+     },
+     {
+      "state": "minecraft:andesite",
+      "weight": 4
+     },
+     {
+      "state": "minecraft:terracotta",
+      "weight": 3
+     },
+     {
+      "state": "minecraft:brown_terracotta",
+      "weight": 2
+     },
+     {
+      "state": "minecraft:stone",
+      "weight": 5
+     },
+     {
+      "state": "minecraft:granite",
+      "weight": 3
+     },
+     {
+      "state": {
+       "id": "minecraft:deepslate",
+       "properties": {
+        "axis": "y"
+       }
+      },
+      "weight": 4
+     },
+     {
+      "state": "minecraft:smooth_basalt",
+      "weight": 2
+     },
+     {
+      "state": "minecraft:diorite",
+      "weight": 3
+     },
+     {
+      "state": "minecraft:red_terracotta",
+      "weight": 2
+     },
+     {
+      "state": "minecraft:dripstone_block",
+      "weight": 3
+     }
+    ]
+   }
+  ]
+ },
+ "aquifers": {
+  "barrier": {
+   "type": "minecraft:noise",
+   "noise": "minecraft:aquifer_barrier",
+   "xz_scale": 1.0,
+   "y_scale": 0.5
+  },
+  "fluid_level_floodedness": {
+   "type": "minecraft:noise",
+   "noise": "minecraft:aquifer_fluid_level_floodedness",
+   "xz_scale": 1.0,
+   "y_scale": 0.67
+  },
+  "fluid_level_spread": {
+   "type": "minecraft:noise",
+   "noise": "minecraft:aquifer_fluid_level_spread",
+   "xz_scale": 1.0,
+   "y_scale": 0.7142857142857143
+  },
+  "lava": {
+   "type": "minecraft:noise",
+   "noise": "minecraft:aquifer_lava",
+   "xz_scale": 1.0,
+   "y_scale": 1.0
+  },
+  "exclusion": -1.0,
+  "surface_level": "orbisnovus_terrain:folded_world/surface_level"
+ }
+}

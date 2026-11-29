@@ -1,0 +1,6 @@
+{
+ "type": "neoforge:add_features",
+ "biomes": "#orbisnovus_terrain:nature/crystal_spires",
+ "features": "orbisnovus_terrain:nature/crystal_spires",
+ "step": "local_modifications"
+}

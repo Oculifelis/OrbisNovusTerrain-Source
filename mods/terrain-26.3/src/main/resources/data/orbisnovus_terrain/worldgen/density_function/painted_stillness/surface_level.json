@@ -1,0 +1,33 @@
+{
+ "type": "minecraft:add",
+ "left": -8.0,
+ "right": {
+  "type": "orbisnovus_terrain:engine",
+  "output": "height",
+  "seed": "orbisnovus_terrain:seed",
+  "preset": {
+   "scale": 160.0,
+   "octaves": 4.0,
+   "warp": 0.6,
+   "ridge": 0.2,
+   "base": 70.0,
+   "amp": 90.0,
+   "power": 1.0,
+   "erosion": 0.0,
+   "k": 0.0,
+   "talus": 9.0,
+   "trees": 0.0,
+   "forest": 0.0,
+   "snowline": 999.0,
+   "river": 1.0,
+   "cells": 14.0,
+   "bands": 1.0,
+   "dry": 1.0,
+   "floaters": 0.6,
+   "float_min": 150.0,
+   "float_max": 230.0,
+   "sea_level": -64.0,
+   "id": 8.0
+  }
+ }
+}

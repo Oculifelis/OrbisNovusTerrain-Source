@@ -1,0 +1,6 @@
+{
+ "type": "neoforge:add_features",
+ "biomes": "#orbisnovus_terrain:nature/sea_stack_cold",
+ "features": "orbisnovus_terrain:nature/sea_stack_cold",
+ "step": "local_modifications"
+}

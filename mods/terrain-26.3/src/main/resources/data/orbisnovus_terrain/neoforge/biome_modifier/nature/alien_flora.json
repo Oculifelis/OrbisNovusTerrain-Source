@@ -1,0 +1,6 @@
+{
+ "type": "neoforge:add_features",
+ "biomes": "#orbisnovus_terrain:nature/alien_flora",
+ "features": "orbisnovus_terrain:nature/alien_flora",
+ "step": "vegetal_decoration"
+}

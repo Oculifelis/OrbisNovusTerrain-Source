@@ -1,0 +1,16 @@
+{
+ "values": [
+  {
+   "id": "minecraft:ocean",
+   "required": false
+  },
+  {
+   "id": "#c:is_shallow_ocean",
+   "required": false
+  },
+  {
+   "id": "minecraft:deep_ocean",
+   "required": false
+  }
+ ]
+}

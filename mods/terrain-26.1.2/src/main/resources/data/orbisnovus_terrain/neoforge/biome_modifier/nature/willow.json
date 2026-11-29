@@ -1,0 +1,6 @@
+{
+ "type": "neoforge:add_features",
+ "biomes": "#orbisnovus_terrain:nature/willow",
+ "features": "orbisnovus_terrain:nature/willow",
+ "step": "vegetal_decoration"
+}

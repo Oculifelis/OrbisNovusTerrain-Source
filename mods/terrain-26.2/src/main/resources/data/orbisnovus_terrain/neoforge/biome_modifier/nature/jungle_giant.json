@@ -1,0 +1,6 @@
+{
+ "type": "neoforge:add_features",
+ "biomes": "#orbisnovus_terrain:nature/jungle_giant",
+ "features": "orbisnovus_terrain:nature/jungle_giant",
+ "step": "vegetal_decoration"
+}

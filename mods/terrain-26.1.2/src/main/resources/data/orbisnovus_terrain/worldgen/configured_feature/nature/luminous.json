@@ -1,0 +1,72 @@
+{
+ "type": "orbisnovus_terrain:template",
+ "config": {
+  "templates": [
+   {
+    "id": "orbisnovus_terrain:nature/luminous/luminous_0",
+    "ground": 1,
+    "weight": 1
+   },
+   {
+    "id": "orbisnovus_terrain:nature/luminous/luminous_1",
+    "ground": 1,
+    "weight": 1
+   },
+   {
+    "id": "orbisnovus_terrain:nature/luminous/luminous_2",
+    "ground": 1,
+    "weight": 1
+   },
+   {
+    "id": "orbisnovus_terrain:nature/luminous/luminous_3",
+    "ground": 1,
+    "weight": 1
+   },
+   {
+    "id": "orbisnovus_terrain:nature/luminous/luminous_4",
+    "ground": 1,
+    "weight": 1
+   },
+   {
+    "id": "orbisnovus_terrain:nature/luminous/luminous_5",
+    "ground": 1,
+    "weight": 1
+   },
+   {
+    "id": "orbisnovus_terrain:nature/luminous/luminous_6",
+    "ground": 1,
+    "weight": 1
+   },
+   {
+    "id": "orbisnovus_terrain:nature/luminous/luminous_7",
+    "ground": 1,
+    "weight": 1
+   },
+   {
+    "id": "orbisnovus_terrain:nature/luminous/luminous_8",
+    "ground": 1,
+    "weight": 1
+   },
+   {
+    "id": "orbisnovus_terrain:nature/luminous/luminous_9",
+    "ground": 1,
+    "weight": 1
+   },
+   {
+    "id": "orbisnovus_terrain:nature/luminous/luminous_10",
+    "ground": 1,
+    "weight": 1
+   },
+   {
+    "id": "orbisnovus_terrain:nature/luminous/luminous_11",
+    "ground": 1,
+    "weight": 1
+   }
+  ],
+  "mode": "surface",
+  "max_slope": 4,
+  "skirt": false,
+  "wood": "minecraft:pale_oak",
+  "woods": []
+ }
+}

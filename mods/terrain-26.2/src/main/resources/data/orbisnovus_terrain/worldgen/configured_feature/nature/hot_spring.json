@@ -1,0 +1,42 @@
+{
+ "type": "orbisnovus_terrain:template",
+ "config": {
+  "templates": [
+   {
+    "id": "orbisnovus_terrain:nature/hot_spring/hot_spring_0",
+    "ground": 7,
+    "weight": 1
+   },
+   {
+    "id": "orbisnovus_terrain:nature/hot_spring/hot_spring_1",
+    "ground": 5,
+    "weight": 1
+   },
+   {
+    "id": "orbisnovus_terrain:nature/hot_spring/hot_spring_2",
+    "ground": 4,
+    "weight": 1
+   },
+   {
+    "id": "orbisnovus_terrain:nature/hot_spring/hot_spring_3",
+    "ground": 6,
+    "weight": 1
+   },
+   {
+    "id": "orbisnovus_terrain:nature/hot_spring/hot_spring_4",
+    "ground": 5,
+    "weight": 1
+   },
+   {
+    "id": "orbisnovus_terrain:nature/hot_spring/hot_spring_5",
+    "ground": 7,
+    "weight": 1
+   }
+  ],
+  "mode": "surface",
+  "max_slope": 3,
+  "skirt": false,
+  "spacing": 11,
+  "clear": true
+ }
+}

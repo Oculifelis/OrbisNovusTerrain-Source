@@ -1,0 +1,20 @@
+{
+ "values": [
+  {
+   "id": "#c:is_magical",
+   "required": false
+  },
+  {
+   "id": "minecraft:warped_forest",
+   "required": false
+  },
+  {
+   "id": "minecraft:end_highlands",
+   "required": false
+  },
+  {
+   "id": "minecraft:end_barrens",
+   "required": false
+  }
+ ]
+}

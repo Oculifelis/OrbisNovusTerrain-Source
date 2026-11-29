@@ -1,0 +1,6 @@
+{
+ "type": "neoforge:add_features",
+ "biomes": "#orbisnovus_terrain:nature/arch",
+ "features": "orbisnovus_terrain:nature/arch",
+ "step": "local_modifications"
+}

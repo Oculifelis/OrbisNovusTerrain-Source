@@ -1,0 +1,63 @@
+{
+ "type": "minecraft:max",
+ "left": {
+  "type": "minecraft:min",
+  "left": {
+   "type": "orbisnovus_terrain:engine",
+   "output": "density",
+   "seed": "orbisnovus_terrain:seed",
+   "preset": {
+    "scale": 200.0,
+    "octaves": 5.0,
+    "warp": 0.4,
+    "ridge": 0.2,
+    "base": 48.0,
+    "amp": 45.0,
+    "power": 1.2,
+    "erosion": 4.0,
+    "k": 0.05,
+    "talus": 1.6,
+    "trees": 0.02,
+    "forest": 0.6,
+    "snowline": 999.0,
+    "river": 0.01,
+    "floaters": 2.2,
+    "float_min": 110.0,
+    "float_max": 210.0,
+    "sea_level": 63.0,
+    "id": 5.0
+   }
+  },
+  "right": {
+   "type": "minecraft:mul",
+   "left": 5.0,
+   "right": "minecraft:overworld/caves/entrances"
+  }
+ },
+ "right": {
+  "type": "orbisnovus_terrain:engine",
+  "output": "floaters",
+  "seed": "orbisnovus_terrain:seed",
+  "preset": {
+   "scale": 200.0,
+   "octaves": 5.0,
+   "warp": 0.4,
+   "ridge": 0.2,
+   "base": 48.0,
+   "amp": 45.0,
+   "power": 1.2,
+   "erosion": 4.0,
+   "k": 0.05,
+   "talus": 1.6,
+   "trees": 0.02,
+   "forest": 0.6,
+   "snowline": 999.0,
+   "river": 0.01,
+   "floaters": 2.2,
+   "float_min": 110.0,
+   "float_max": 210.0,
+   "sea_level": 63.0,
+   "id": 5.0
+  }
+ }
+}

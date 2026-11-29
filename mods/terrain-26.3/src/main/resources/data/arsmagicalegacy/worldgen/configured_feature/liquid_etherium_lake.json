@@ -1,0 +1,24 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "arsmagicalegacy"
+  }
+ ],
+ "type": "minecraft:lake",
+ "config": {
+  "barrier": {
+   "type": "minecraft:simple_state_provider",
+   "state": "minecraft:air"
+  },
+  "fluid": {
+   "type": "minecraft:simple_state_provider",
+   "state": {
+    "id": "arsmagicalegacy:liquid_etherium",
+    "properties": {
+     "level": "0"
+    }
+   }
+  }
+ }
+}

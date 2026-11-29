@@ -1,0 +1,6 @@
+{
+ "type": "neoforge:add_features",
+ "biomes": "#orbisnovus_terrain:nature/volcano",
+ "features": "orbisnovus_terrain:nature/volcano",
+ "step": "local_modifications"
+}

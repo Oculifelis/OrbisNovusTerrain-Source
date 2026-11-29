@@ -1,0 +1,43 @@
+{
+ "type": "orbisnovus_terrain:template",
+ "config": {
+  "templates": [
+   {
+    "id": "orbisnovus_terrain:nature/delta/delta_0",
+    "ground": 2,
+    "weight": 1
+   },
+   {
+    "id": "orbisnovus_terrain:nature/delta/delta_1",
+    "ground": 2,
+    "weight": 1
+   },
+   {
+    "id": "orbisnovus_terrain:nature/delta/delta_2",
+    "ground": 2,
+    "weight": 1
+   },
+   {
+    "id": "orbisnovus_terrain:nature/delta/delta_3",
+    "ground": 2,
+    "weight": 1
+   },
+   {
+    "id": "orbisnovus_terrain:nature/delta/delta_4",
+    "ground": 2,
+    "weight": 1
+   },
+   {
+    "id": "orbisnovus_terrain:nature/delta/delta_5",
+    "ground": 2,
+    "weight": 1
+   }
+  ],
+  "mode": "surface",
+  "max_slope": 2,
+  "skirt": false,
+  "spacing": 10,
+  "dry": false,
+  "clear": true
+ }
+}

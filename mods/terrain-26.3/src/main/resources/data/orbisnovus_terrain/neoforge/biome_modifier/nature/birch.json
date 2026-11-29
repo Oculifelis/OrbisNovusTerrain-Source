@@ -1,0 +1,6 @@
+{
+ "type": "neoforge:add_features",
+ "biomes": "#orbisnovus_terrain:nature/birch",
+ "features": "orbisnovus_terrain:nature/birch",
+ "step": "vegetal_decoration"
+}

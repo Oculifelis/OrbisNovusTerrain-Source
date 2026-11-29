@@ -1,0 +1,1559 @@
+{
+ "sea_level": 63,
+ "disable_mob_generation": false,
+ "legacy_random_source": false,
+ "default_block": "minecraft:stone",
+ "default_fluid": {
+  "id": "minecraft:water",
+  "properties": {
+   "level": "0"
+  }
+ },
+ "noise": {
+  "height": 384,
+  "min_y": -64
+ },
+ "noise_router": {
+  "temperature": "minecraft:overworld/temperature",
+  "vegetation": "minecraft:overworld/vegetation",
+  "continents": "orbisnovus_terrain:custom_mix/continents",
+  "erosion": "orbisnovus_terrain:custom_mix/erosion",
+  "depth": 0.0,
+  "ridges": "orbisnovus_terrain:custom_mix/ridges",
+  "chunk_surface_level": "orbisnovus_terrain:custom_mix/surface_level",
+  "final_density": "orbisnovus_terrain:custom_mix/final_density"
+ },
+ "spawn_target": [
+  {
+   "orbisnovus_terrain:custom_mix/continents": [
+    0.0234375,
+    0.3515625
+   ],
+   "orbisnovus_terrain:custom_mix/erosion": [
+    0.5,
+    1.0
+   ]
+  }
+ ],
+ "material_rule": {
+  "type": "orbisnovus_terrain:by_preset",
+  "parts": [
+   {
+    "type": "minecraft:sequence",
+    "sequence": [
+     {
+      "type": "minecraft:condition",
+      "if_true": {
+       "type": "minecraft:vertical_gradient",
+       "random_name": "minecraft:bedrock_floor",
+       "true_at_and_below": {
+        "above_bottom": 0
+       },
+       "false_at_and_above": {
+        "above_bottom": 5
+       }
+      },
+      "then_run": {
+       "type": "minecraft:block",
+       "result_state": "minecraft:bedrock"
+      }
+     },
+     {
+      "type": "minecraft:condition",
+      "if_true": {
+       "type": "minecraft:above_preliminary_surface"
+      },
+      "then_run": {
+       "type": "minecraft:condition",
+       "if_true": {
+        "type": "minecraft:stone_depth",
+        "offset": 0,
+        "add_surface_depth": false,
+        "secondary_depth_range": 0,
+        "surface_type": "floor"
+       },
+       "then_run": {
+        "type": "minecraft:condition",
+        "if_true": {
+         "type": "minecraft:water",
+         "offset": -1,
+         "surface_depth_multiplier": 0,
+         "add_stone_depth": false
+        },
+        "then_run": {
+         "type": "minecraft:condition",
+         "if_true": {
+          "type": "minecraft:steep"
+         },
+         "then_run": {
+          "type": "minecraft:condition",
+          "if_true": {
+           "type": "minecraft:y_above",
+           "anchor": {
+            "absolute": 63
+           },
+           "surface_depth_multiplier": 0,
+           "add_stone_depth": false
+          },
+          "then_run": {
+           "type": "orbisnovus_terrain:mix",
+           "salt": 1,
+           "blocks": [
+            {
+             "state": "minecraft:stone",
+             "weight": 6.0
+            },
+            {
+             "state": "minecraft:andesite",
+             "weight": 2.0
+            },
+            {
+             "state": "minecraft:cobblestone",
+             "weight": 1.0
+            },
+            {
+             "state": "minecraft:mossy_cobblestone",
+             "weight": 0.5
+            }
+           ]
+          }
+         }
+        }
+       }
+      }
+     },
+     {
+      "type": "orbisnovus_terrain:modded_surfaces",
+      "fallback": "minecraft:overworld"
+     }
+    ]
+   },
+   {
+    "type": "minecraft:sequence",
+    "sequence": [
+     {
+      "type": "minecraft:condition",
+      "if_true": {
+       "type": "minecraft:vertical_gradient",
+       "random_name": "minecraft:bedrock_floor",
+       "true_at_and_below": {
+        "above_bottom": 0
+       },
+       "false_at_and_above": {
+        "above_bottom": 5
+       }
+      },
+      "then_run": {
+       "type": "minecraft:block",
+       "result_state": "minecraft:bedrock"
+      }
+     },
+     {
+      "type": "minecraft:condition",
+      "if_true": {
+       "type": "minecraft:above_preliminary_surface"
+      },
+      "then_run": {
+       "type": "minecraft:condition",
+       "if_true": {
+        "type": "minecraft:stone_depth",
+        "offset": 0,
+        "add_surface_depth": false,
+        "secondary_depth_range": 0,
+        "surface_type": "floor"
+       },
+       "then_run": {
+        "type": "minecraft:condition",
+        "if_true": {
+         "type": "minecraft:water",
+         "offset": -1,
+         "surface_depth_multiplier": 0,
+         "add_stone_depth": false
+        },
+        "then_run": {
+         "type": "minecraft:condition",
+         "if_true": {
+          "type": "minecraft:steep"
+         },
+         "then_run": {
+          "type": "minecraft:condition",
+          "if_true": {
+           "type": "minecraft:y_above",
+           "anchor": {
+            "absolute": 63
+           },
+           "surface_depth_multiplier": 0,
+           "add_stone_depth": false
+          },
+          "then_run": {
+           "type": "orbisnovus_terrain:mix",
+           "salt": 1,
+           "blocks": [
+            {
+             "state": "minecraft:stone",
+             "weight": 6.0
+            },
+            {
+             "state": "minecraft:andesite",
+             "weight": 2.0
+            },
+            {
+             "state": "minecraft:cobblestone",
+             "weight": 1.0
+            },
+            {
+             "state": "minecraft:mossy_cobblestone",
+             "weight": 0.5
+            }
+           ]
+          }
+         }
+        }
+       }
+      }
+     },
+     {
+      "type": "orbisnovus_terrain:modded_surfaces",
+      "fallback": "minecraft:overworld"
+     }
+    ]
+   },
+   {
+    "type": "minecraft:sequence",
+    "sequence": [
+     {
+      "type": "minecraft:condition",
+      "if_true": {
+       "type": "minecraft:vertical_gradient",
+       "random_name": "minecraft:bedrock_floor",
+       "true_at_and_below": {
+        "above_bottom": 0
+       },
+       "false_at_and_above": {
+        "above_bottom": 5
+       }
+      },
+      "then_run": {
+       "type": "minecraft:block",
+       "result_state": "minecraft:bedrock"
+      }
+     },
+     {
+      "type": "orbisnovus_terrain:modded_surfaces",
+      "fallback": "minecraft:overworld"
+     }
+    ]
+   },
+   {
+    "type": "minecraft:sequence",
+    "sequence": [
+     {
+      "type": "minecraft:condition",
+      "if_true": {
+       "type": "minecraft:vertical_gradient",
+       "random_name": "minecraft:bedrock_floor",
+       "true_at_and_below": {
+        "above_bottom": 0
+       },
+       "false_at_and_above": {
+        "above_bottom": 5
+       }
+      },
+      "then_run": {
+       "type": "minecraft:block",
+       "result_state": "minecraft:bedrock"
+      }
+     },
+     {
+      "type": "minecraft:condition",
+      "if_true": {
+       "type": "minecraft:above_preliminary_surface"
+      },
+      "then_run": {
+       "type": "minecraft:condition",
+       "if_true": {
+        "type": "minecraft:stone_depth",
+        "offset": 0,
+        "add_surface_depth": false,
+        "secondary_depth_range": 0,
+        "surface_type": "floor"
+       },
+       "then_run": {
+        "type": "minecraft:condition",
+        "if_true": {
+         "type": "minecraft:water",
+         "offset": -1,
+         "surface_depth_multiplier": 0,
+         "add_stone_depth": false
+        },
+        "then_run": {
+         "type": "minecraft:condition",
+         "if_true": {
+          "type": "minecraft:steep"
+         },
+         "then_run": {
+          "type": "minecraft:condition",
+          "if_true": {
+           "type": "minecraft:y_above",
+           "anchor": {
+            "absolute": 63
+           },
+           "surface_depth_multiplier": 0,
+           "add_stone_depth": false
+          },
+          "then_run": {
+           "type": "orbisnovus_terrain:mix",
+           "salt": 1,
+           "blocks": [
+            {
+             "state": "minecraft:stone",
+             "weight": 6.0
+            },
+            {
+             "state": "minecraft:andesite",
+             "weight": 2.0
+            },
+            {
+             "state": "minecraft:cobblestone",
+             "weight": 1.0
+            },
+            {
+             "state": "minecraft:mossy_cobblestone",
+             "weight": 0.5
+            }
+           ]
+          }
+         }
+        }
+       }
+      }
+     },
+     {
+      "type": "orbisnovus_terrain:modded_surfaces",
+      "fallback": "minecraft:overworld"
+     }
+    ]
+   },
+   {
+    "type": "minecraft:sequence",
+    "sequence": [
+     {
+      "type": "minecraft:condition",
+      "if_true": {
+       "type": "minecraft:vertical_gradient",
+       "random_name": "minecraft:bedrock_floor",
+       "true_at_and_below": {
+        "above_bottom": 0
+       },
+       "false_at_and_above": {
+        "above_bottom": 5
+       }
+      },
+      "then_run": {
+       "type": "minecraft:block",
+       "result_state": "minecraft:bedrock"
+      }
+     },
+     {
+      "type": "minecraft:condition",
+      "if_true": {
+       "type": "minecraft:above_preliminary_surface"
+      },
+      "then_run": {
+       "type": "minecraft:condition",
+       "if_true": {
+        "type": "minecraft:stone_depth",
+        "offset": 0,
+        "add_surface_depth": false,
+        "secondary_depth_range": 0,
+        "surface_type": "floor"
+       },
+       "then_run": {
+        "type": "minecraft:condition",
+        "if_true": {
+         "type": "minecraft:water",
+         "offset": -1,
+         "surface_depth_multiplier": 0,
+         "add_stone_depth": false
+        },
+        "then_run": {
+         "type": "minecraft:condition",
+         "if_true": {
+          "type": "minecraft:steep"
+         },
+         "then_run": {
+          "type": "minecraft:condition",
+          "if_true": {
+           "type": "minecraft:y_above",
+           "anchor": {
+            "absolute": 63
+           },
+           "surface_depth_multiplier": 0,
+           "add_stone_depth": false
+          },
+          "then_run": {
+           "type": "orbisnovus_terrain:mix",
+           "salt": 1,
+           "blocks": [
+            {
+             "state": "minecraft:stone",
+             "weight": 6.0
+            },
+            {
+             "state": "minecraft:andesite",
+             "weight": 2.0
+            },
+            {
+             "state": "minecraft:cobblestone",
+             "weight": 1.0
+            },
+            {
+             "state": "minecraft:mossy_cobblestone",
+             "weight": 0.5
+            }
+           ]
+          }
+         }
+        }
+       }
+      }
+     },
+     {
+      "type": "orbisnovus_terrain:modded_surfaces",
+      "fallback": "minecraft:overworld"
+     }
+    ]
+   },
+   {
+    "type": "minecraft:sequence",
+    "sequence": [
+     {
+      "type": "minecraft:condition",
+      "if_true": {
+       "type": "minecraft:vertical_gradient",
+       "random_name": "minecraft:bedrock_floor",
+       "true_at_and_below": {
+        "above_bottom": 0
+       },
+       "false_at_and_above": {
+        "above_bottom": 5
+       }
+      },
+      "then_run": {
+       "type": "minecraft:block",
+       "result_state": "minecraft:bedrock"
+      }
+     },
+     {
+      "type": "minecraft:condition",
+      "if_true": {
+       "type": "minecraft:above_preliminary_surface"
+      },
+      "then_run": {
+       "type": "minecraft:condition",
+       "if_true": {
+        "type": "minecraft:stone_depth",
+        "offset": 0,
+        "add_surface_depth": false,
+        "secondary_depth_range": 0,
+        "surface_type": "floor"
+       },
+       "then_run": {
+        "type": "minecraft:condition",
+        "if_true": {
+         "type": "minecraft:water",
+         "offset": -1,
+         "surface_depth_multiplier": 0,
+         "add_stone_depth": false
+        },
+        "then_run": {
+         "type": "minecraft:condition",
+         "if_true": {
+          "type": "minecraft:steep"
+         },
+         "then_run": {
+          "type": "minecraft:condition",
+          "if_true": {
+           "type": "minecraft:y_above",
+           "anchor": {
+            "absolute": 63
+           },
+           "surface_depth_multiplier": 0,
+           "add_stone_depth": false
+          },
+          "then_run": {
+           "type": "orbisnovus_terrain:mix",
+           "salt": 1,
+           "blocks": [
+            {
+             "state": "minecraft:stone",
+             "weight": 6.0
+            },
+            {
+             "state": "minecraft:andesite",
+             "weight": 2.0
+            },
+            {
+             "state": "minecraft:cobblestone",
+             "weight": 1.0
+            },
+            {
+             "state": "minecraft:mossy_cobblestone",
+             "weight": 0.5
+            }
+           ]
+          }
+         }
+        }
+       }
+      }
+     },
+     {
+      "type": "orbisnovus_terrain:modded_surfaces",
+      "fallback": "minecraft:overworld"
+     }
+    ]
+   },
+   {
+    "type": "minecraft:sequence",
+    "sequence": [
+     {
+      "type": "minecraft:condition",
+      "if_true": {
+       "type": "minecraft:vertical_gradient",
+       "random_name": "minecraft:bedrock_floor",
+       "true_at_and_below": {
+        "above_bottom": 0
+       },
+       "false_at_and_above": {
+        "above_bottom": 5
+       }
+      },
+      "then_run": {
+       "type": "minecraft:block",
+       "result_state": "minecraft:bedrock"
+      }
+     },
+     "minecraft:overworld/copper_ore_vein",
+     "minecraft:overworld/iron_ore_vein",
+     {
+      "type": "minecraft:condition",
+      "if_true": {
+       "type": "minecraft:above_preliminary_surface"
+      },
+      "then_run": {
+       "type": "minecraft:sequence",
+       "sequence": [
+        {
+         "type": "minecraft:condition",
+         "if_true": {
+          "type": "minecraft:stone_depth",
+          "offset": 0,
+          "add_surface_depth": false,
+          "secondary_depth_range": 0,
+          "surface_type": "floor"
+         },
+         "then_run": {
+          "type": "minecraft:sequence",
+          "sequence": [
+           {
+            "type": "minecraft:condition",
+            "if_true": {
+             "type": "minecraft:not",
+             "invert": {
+              "type": "minecraft:water",
+              "offset": -1,
+              "surface_depth_multiplier": 0,
+              "add_stone_depth": false
+             }
+            },
+            "then_run": {
+             "type": "minecraft:block",
+             "result_state": "minecraft:soul_soil"
+            }
+           },
+           {
+            "type": "minecraft:condition",
+            "if_true": {
+             "type": "minecraft:steep"
+            },
+            "then_run": {
+             "type": "orbisnovus_terrain:mix",
+             "salt": 4,
+             "blocks": [
+              {
+               "state": "minecraft:calcite",
+               "weight": 4.0
+              },
+              {
+               "state": "minecraft:purpur_block",
+               "weight": 1.0
+              },
+              {
+               "state": "minecraft:amethyst_block",
+               "weight": 0.5
+              }
+             ]
+            }
+           },
+           {
+            "type": "minecraft:condition",
+            "if_true": {
+             "type": "minecraft:biome",
+             "biome_is": [
+              "minecraft:soul_sand_valley"
+             ]
+            },
+            "then_run": {
+             "type": "minecraft:block",
+             "result_state": "minecraft:soul_sand"
+            }
+           },
+           {
+            "type": "orbisnovus_terrain:mix",
+            "salt": 7,
+            "blocks": [
+             {
+              "state": "minecraft:warped_nylium",
+              "weight": 5.0
+             },
+             {
+              "state": "minecraft:crimson_nylium",
+              "weight": 0.25
+             }
+            ]
+           }
+          ]
+         }
+        },
+        {
+         "type": "minecraft:condition",
+         "if_true": {
+          "type": "minecraft:stone_depth",
+          "offset": 0,
+          "add_surface_depth": true,
+          "secondary_depth_range": 0,
+          "surface_type": "floor"
+         },
+         "then_run": {
+          "type": "minecraft:block",
+          "result_state": "minecraft:netherrack"
+         }
+        }
+       ]
+      }
+     },
+     {
+      "type": "minecraft:condition",
+      "if_true": {
+       "type": "minecraft:vertical_gradient",
+       "random_name": "minecraft:deepslate",
+       "true_at_and_below": {
+        "absolute": 0
+       },
+       "false_at_and_above": {
+        "absolute": 8
+       }
+      },
+      "then_run": {
+       "type": "minecraft:block",
+       "result_state": {
+        "id": "minecraft:deepslate",
+        "properties": {
+         "axis": "y"
+        }
+       }
+      }
+     },
+     {
+      "type": "orbisnovus_terrain:mix",
+      "salt": 9,
+      "blocks": [
+       {
+        "state": "minecraft:calcite",
+        "weight": 3.0
+       },
+       {
+        "state": "minecraft:tuff",
+        "weight": 2.0
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "type": "minecraft:sequence",
+    "sequence": [
+     {
+      "type": "minecraft:condition",
+      "if_true": {
+       "type": "minecraft:vertical_gradient",
+       "random_name": "minecraft:bedrock_floor",
+       "true_at_and_below": {
+        "above_bottom": 0
+       },
+       "false_at_and_above": {
+        "above_bottom": 5
+       }
+      },
+      "then_run": {
+       "type": "minecraft:block",
+       "result_state": "minecraft:bedrock"
+      }
+     },
+     "minecraft:overworld/copper_ore_vein",
+     "minecraft:overworld/iron_ore_vein",
+     {
+      "type": "minecraft:condition",
+      "if_true": {
+       "type": "minecraft:above_preliminary_surface"
+      },
+      "then_run": {
+       "type": "minecraft:sequence",
+       "sequence": [
+        {
+         "type": "minecraft:condition",
+         "if_true": {
+          "type": "minecraft:stone_depth",
+          "offset": 0,
+          "add_surface_depth": false,
+          "secondary_depth_range": 0,
+          "surface_type": "floor"
+         },
+         "then_run": {
+          "type": "minecraft:sequence",
+          "sequence": [
+           {
+            "type": "minecraft:condition",
+            "if_true": {
+             "type": "minecraft:not",
+             "invert": {
+              "type": "minecraft:water",
+              "offset": -1,
+              "surface_depth_multiplier": 0,
+              "add_stone_depth": false
+             }
+            },
+            "then_run": {
+             "type": "minecraft:block",
+             "result_state": "minecraft:basalt"
+            }
+           },
+           {
+            "type": "minecraft:condition",
+            "if_true": {
+             "type": "minecraft:steep"
+            },
+            "then_run": {
+             "type": "orbisnovus_terrain:mix",
+             "salt": 4,
+             "blocks": [
+              {
+               "state": "minecraft:end_stone",
+               "weight": 3.0
+              },
+              {
+               "state": "minecraft:smooth_basalt",
+               "weight": 1.0
+              }
+             ]
+            }
+           },
+           {
+            "type": "orbisnovus_terrain:mix",
+            "salt": 7,
+            "blocks": [
+             {
+              "state": "minecraft:light_gray_concrete_powder",
+              "weight": 4.0
+             },
+             {
+              "state": "minecraft:gravel",
+              "weight": 1.0
+             }
+            ]
+           }
+          ]
+         }
+        },
+        {
+         "type": "minecraft:condition",
+         "if_true": {
+          "type": "minecraft:stone_depth",
+          "offset": 0,
+          "add_surface_depth": true,
+          "secondary_depth_range": 0,
+          "surface_type": "floor"
+         },
+         "then_run": {
+          "type": "minecraft:block",
+          "result_state": "minecraft:smooth_basalt"
+         }
+        }
+       ]
+      }
+     },
+     {
+      "type": "minecraft:condition",
+      "if_true": {
+       "type": "minecraft:vertical_gradient",
+       "random_name": "minecraft:deepslate",
+       "true_at_and_below": {
+        "absolute": 0
+       },
+       "false_at_and_above": {
+        "absolute": 8
+       }
+      },
+      "then_run": {
+       "type": "minecraft:block",
+       "result_state": {
+        "id": "minecraft:deepslate",
+        "properties": {
+         "axis": "y"
+        }
+       }
+      }
+     }
+    ]
+   },
+   {
+    "type": "minecraft:sequence",
+    "sequence": [
+     {
+      "type": "minecraft:condition",
+      "if_true": {
+       "type": "minecraft:vertical_gradient",
+       "random_name": "minecraft:bedrock_floor",
+       "true_at_and_below": {
+        "above_bottom": 0
+       },
+       "false_at_and_above": {
+        "above_bottom": 5
+       }
+      },
+      "then_run": {
+       "type": "minecraft:block",
+       "result_state": "minecraft:bedrock"
+      }
+     },
+     "minecraft:overworld/copper_ore_vein",
+     "minecraft:overworld/iron_ore_vein",
+     {
+      "type": "minecraft:condition",
+      "if_true": {
+       "type": "minecraft:above_preliminary_surface"
+      },
+      "then_run": {
+       "type": "minecraft:sequence",
+       "sequence": [
+        {
+         "type": "minecraft:condition",
+         "if_true": {
+          "type": "minecraft:stone_depth",
+          "offset": 0,
+          "add_surface_depth": false,
+          "secondary_depth_range": 0,
+          "surface_type": "floor"
+         },
+         "then_run": {
+          "type": "minecraft:sequence",
+          "sequence": [
+           {
+            "type": "minecraft:condition",
+            "if_true": {
+             "type": "minecraft:y_above",
+             "anchor": {
+              "absolute": 160
+             },
+             "surface_depth_multiplier": 0,
+             "add_stone_depth": false
+            },
+            "then_run": {
+             "type": "minecraft:block",
+             "result_state": "minecraft:pink_concrete"
+            }
+           },
+           {
+            "type": "minecraft:condition",
+            "if_true": {
+             "type": "minecraft:not",
+             "invert": {
+              "type": "minecraft:water",
+              "offset": -1,
+              "surface_depth_multiplier": 0,
+              "add_stone_depth": false
+             }
+            },
+            "then_run": {
+             "type": "minecraft:block",
+             "result_state": "minecraft:white_concrete"
+            }
+           },
+           {
+            "type": "minecraft:condition",
+            "if_true": {
+             "type": "minecraft:steep"
+            },
+            "then_run": {
+             "type": "minecraft:block",
+             "result_state": "minecraft:white_concrete"
+            }
+           },
+           {
+            "type": "minecraft:block",
+            "result_state": "minecraft:smooth_quartz"
+           }
+          ]
+         }
+        },
+        {
+         "type": "minecraft:condition",
+         "if_true": {
+          "type": "minecraft:stone_depth",
+          "offset": 0,
+          "add_surface_depth": true,
+          "secondary_depth_range": 0,
+          "surface_type": "floor"
+         },
+         "then_run": {
+          "type": "minecraft:block",
+          "result_state": "minecraft:quartz_block"
+         }
+        }
+       ]
+      }
+     },
+     {
+      "type": "orbisnovus_terrain:bands",
+      "blocks": [
+       "minecraft:white_concrete",
+       "minecraft:light_blue_concrete",
+       "minecraft:white_concrete",
+       "minecraft:pink_concrete",
+       "minecraft:yellow_concrete",
+       "minecraft:white_concrete",
+       "minecraft:cyan_concrete",
+       "minecraft:magenta_concrete"
+      ],
+      "thickness": 3,
+      "wave": 2.0,
+      "min_y": -68
+     },
+     {
+      "type": "minecraft:condition",
+      "if_true": {
+       "type": "minecraft:vertical_gradient",
+       "random_name": "minecraft:deepslate",
+       "true_at_and_below": {
+        "absolute": 0
+       },
+       "false_at_and_above": {
+        "absolute": 8
+       }
+      },
+      "then_run": {
+       "type": "minecraft:block",
+       "result_state": {
+        "id": "minecraft:deepslate",
+        "properties": {
+         "axis": "y"
+        }
+       }
+      }
+     }
+    ]
+   },
+   {
+    "type": "minecraft:sequence",
+    "sequence": [
+     {
+      "type": "minecraft:condition",
+      "if_true": {
+       "type": "minecraft:vertical_gradient",
+       "random_name": "minecraft:bedrock_floor",
+       "true_at_and_below": {
+        "above_bottom": 0
+       },
+       "false_at_and_above": {
+        "above_bottom": 5
+       }
+      },
+      "then_run": {
+       "type": "minecraft:block",
+       "result_state": "minecraft:bedrock"
+      }
+     },
+     {
+      "type": "orbisnovus_terrain:modded_surfaces",
+      "fallback": "minecraft:overworld"
+     },
+     {
+      "type": "orbisnovus_terrain:strata",
+      "min_y": 0,
+      "layers": [
+       {
+        "state": "minecraft:stone",
+        "weight": 6
+       },
+       {
+        "state": "minecraft:tuff",
+        "weight": 4
+       },
+       {
+        "state": "minecraft:calcite",
+        "weight": 2
+       },
+       {
+        "state": {
+         "id": "minecraft:deepslate",
+         "properties": {
+          "axis": "y"
+         }
+        },
+        "weight": 5
+       },
+       {
+        "state": "minecraft:stone",
+        "weight": 3
+       },
+       {
+        "state": "minecraft:andesite",
+        "weight": 4
+       },
+       {
+        "state": "minecraft:terracotta",
+        "weight": 3
+       },
+       {
+        "state": "minecraft:brown_terracotta",
+        "weight": 2
+       },
+       {
+        "state": "minecraft:stone",
+        "weight": 5
+       },
+       {
+        "state": "minecraft:granite",
+        "weight": 3
+       },
+       {
+        "state": {
+         "id": "minecraft:deepslate",
+         "properties": {
+          "axis": "y"
+         }
+        },
+        "weight": 4
+       },
+       {
+        "state": "minecraft:smooth_basalt",
+        "weight": 2
+       },
+       {
+        "state": "minecraft:diorite",
+        "weight": 3
+       },
+       {
+        "state": "minecraft:red_terracotta",
+        "weight": 2
+       },
+       {
+        "state": "minecraft:dripstone_block",
+        "weight": 3
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "type": "minecraft:sequence",
+    "sequence": [
+     {
+      "type": "minecraft:condition",
+      "if_true": {
+       "type": "minecraft:vertical_gradient",
+       "random_name": "minecraft:bedrock_floor",
+       "true_at_and_below": {
+        "above_bottom": 0
+       },
+       "false_at_and_above": {
+        "above_bottom": 5
+       }
+      },
+      "then_run": {
+       "type": "minecraft:block",
+       "result_state": "minecraft:bedrock"
+      }
+     },
+     {
+      "type": "minecraft:condition",
+      "if_true": {
+       "type": "minecraft:above_preliminary_surface"
+      },
+      "then_run": {
+       "type": "minecraft:condition",
+       "if_true": {
+        "type": "minecraft:stone_depth",
+        "offset": 0,
+        "add_surface_depth": false,
+        "secondary_depth_range": 0,
+        "surface_type": "floor"
+       },
+       "then_run": {
+        "type": "minecraft:condition",
+        "if_true": {
+         "type": "minecraft:water",
+         "offset": -1,
+         "surface_depth_multiplier": 0,
+         "add_stone_depth": false
+        },
+        "then_run": {
+         "type": "minecraft:condition",
+         "if_true": {
+          "type": "minecraft:steep"
+         },
+         "then_run": {
+          "type": "minecraft:condition",
+          "if_true": {
+           "type": "minecraft:y_above",
+           "anchor": {
+            "absolute": 63
+           },
+           "surface_depth_multiplier": 0,
+           "add_stone_depth": false
+          },
+          "then_run": {
+           "type": "orbisnovus_terrain:mix",
+           "salt": 1,
+           "blocks": [
+            {
+             "state": "minecraft:stone",
+             "weight": 6.0
+            },
+            {
+             "state": "minecraft:andesite",
+             "weight": 2.0
+            },
+            {
+             "state": "minecraft:cobblestone",
+             "weight": 1.0
+            },
+            {
+             "state": "minecraft:mossy_cobblestone",
+             "weight": 0.5
+            }
+           ]
+          }
+         }
+        }
+       }
+      }
+     },
+     {
+      "type": "orbisnovus_terrain:modded_surfaces",
+      "fallback": "minecraft:overworld"
+     }
+    ]
+   },
+   {
+    "type": "minecraft:sequence",
+    "sequence": [
+     {
+      "type": "minecraft:condition",
+      "if_true": {
+       "type": "minecraft:vertical_gradient",
+       "random_name": "minecraft:bedrock_floor",
+       "true_at_and_below": {
+        "above_bottom": 0
+       },
+       "false_at_and_above": {
+        "above_bottom": 5
+       }
+      },
+      "then_run": {
+       "type": "minecraft:block",
+       "result_state": "minecraft:bedrock"
+      }
+     },
+     {
+      "type": "orbisnovus_terrain:lava_cracks",
+      "state": {
+       "id": "minecraft:lava",
+       "properties": {
+        "level": "0"
+       }
+      },
+      "depth": 2
+     },
+     {
+      "type": "minecraft:condition",
+      "if_true": {
+       "type": "minecraft:above_preliminary_surface"
+      },
+      "then_run": {
+       "type": "minecraft:condition",
+       "if_true": {
+        "type": "minecraft:stone_depth",
+        "offset": 0,
+        "add_surface_depth": false,
+        "secondary_depth_range": 0,
+        "surface_type": "floor"
+       },
+       "then_run": {
+        "type": "minecraft:condition",
+        "if_true": {
+         "type": "minecraft:water",
+         "offset": -1,
+         "surface_depth_multiplier": 0,
+         "add_stone_depth": false
+        },
+        "then_run": {
+         "type": "minecraft:condition",
+         "if_true": {
+          "type": "minecraft:steep"
+         },
+         "then_run": {
+          "type": "minecraft:condition",
+          "if_true": {
+           "type": "minecraft:y_above",
+           "anchor": {
+            "absolute": 63
+           },
+           "surface_depth_multiplier": 0,
+           "add_stone_depth": false
+          },
+          "then_run": {
+           "type": "orbisnovus_terrain:mix",
+           "salt": 1,
+           "blocks": [
+            {
+             "state": "minecraft:stone",
+             "weight": 6.0
+            },
+            {
+             "state": "minecraft:andesite",
+             "weight": 2.0
+            },
+            {
+             "state": "minecraft:cobblestone",
+             "weight": 1.0
+            },
+            {
+             "state": "minecraft:mossy_cobblestone",
+             "weight": 0.5
+            }
+           ]
+          }
+         }
+        }
+       }
+      }
+     },
+     {
+      "type": "orbisnovus_terrain:modded_surfaces",
+      "fallback": "minecraft:overworld"
+     }
+    ]
+   },
+   {
+    "type": "minecraft:sequence",
+    "sequence": [
+     {
+      "type": "minecraft:condition",
+      "if_true": {
+       "type": "minecraft:vertical_gradient",
+       "random_name": "minecraft:bedrock_floor",
+       "true_at_and_below": {
+        "above_bottom": 0
+       },
+       "false_at_and_above": {
+        "above_bottom": 5
+       }
+      },
+      "then_run": {
+       "type": "minecraft:block",
+       "result_state": "minecraft:bedrock"
+      }
+     },
+     {
+      "type": "minecraft:condition",
+      "if_true": {
+       "type": "minecraft:above_preliminary_surface"
+      },
+      "then_run": {
+       "type": "minecraft:condition",
+       "if_true": {
+        "type": "minecraft:stone_depth",
+        "offset": 0,
+        "add_surface_depth": false,
+        "secondary_depth_range": 0,
+        "surface_type": "floor"
+       },
+       "then_run": {
+        "type": "minecraft:condition",
+        "if_true": {
+         "type": "minecraft:water",
+         "offset": -1,
+         "surface_depth_multiplier": 0,
+         "add_stone_depth": false
+        },
+        "then_run": {
+         "type": "minecraft:condition",
+         "if_true": {
+          "type": "minecraft:steep"
+         },
+         "then_run": {
+          "type": "minecraft:condition",
+          "if_true": {
+           "type": "minecraft:y_above",
+           "anchor": {
+            "absolute": -64
+           },
+           "surface_depth_multiplier": 0,
+           "add_stone_depth": false
+          },
+          "then_run": {
+           "type": "orbisnovus_terrain:mix",
+           "salt": 1,
+           "blocks": [
+            {
+             "state": "minecraft:stone",
+             "weight": 6.0
+            },
+            {
+             "state": "minecraft:andesite",
+             "weight": 2.0
+            },
+            {
+             "state": "minecraft:cobblestone",
+             "weight": 1.0
+            },
+            {
+             "state": "minecraft:mossy_cobblestone",
+             "weight": 0.5
+            }
+           ]
+          }
+         }
+        }
+       }
+      }
+     },
+     {
+      "type": "orbisnovus_terrain:modded_surfaces",
+      "fallback": "minecraft:overworld"
+     }
+    ]
+   },
+   {
+    "type": "minecraft:sequence",
+    "sequence": [
+     {
+      "type": "minecraft:condition",
+      "if_true": {
+       "type": "minecraft:vertical_gradient",
+       "random_name": "minecraft:bedrock_floor",
+       "true_at_and_below": {
+        "above_bottom": 0
+       },
+       "false_at_and_above": {
+        "above_bottom": 5
+       }
+      },
+      "then_run": {
+       "type": "minecraft:block",
+       "result_state": "minecraft:bedrock"
+      }
+     },
+     {
+      "type": "minecraft:condition",
+      "if_true": {
+       "type": "minecraft:above_preliminary_surface"
+      },
+      "then_run": {
+       "type": "minecraft:condition",
+       "if_true": {
+        "type": "minecraft:stone_depth",
+        "offset": 0,
+        "add_surface_depth": false,
+        "secondary_depth_range": 0,
+        "surface_type": "floor"
+       },
+       "then_run": {
+        "type": "minecraft:condition",
+        "if_true": {
+         "type": "minecraft:water",
+         "offset": -1,
+         "surface_depth_multiplier": 0,
+         "add_stone_depth": false
+        },
+        "then_run": {
+         "type": "minecraft:condition",
+         "if_true": {
+          "type": "minecraft:steep"
+         },
+         "then_run": {
+          "type": "minecraft:condition",
+          "if_true": {
+           "type": "minecraft:y_above",
+           "anchor": {
+            "absolute": 63
+           },
+           "surface_depth_multiplier": 0,
+           "add_stone_depth": false
+          },
+          "then_run": {
+           "type": "orbisnovus_terrain:mix",
+           "salt": 1,
+           "blocks": [
+            {
+             "state": "minecraft:stone",
+             "weight": 6.0
+            },
+            {
+             "state": "minecraft:andesite",
+             "weight": 2.0
+            },
+            {
+             "state": "minecraft:cobblestone",
+             "weight": 1.0
+            },
+            {
+             "state": "minecraft:mossy_cobblestone",
+             "weight": 0.5
+            }
+           ]
+          }
+         }
+        }
+       }
+      }
+     },
+     {
+      "type": "orbisnovus_terrain:modded_surfaces",
+      "fallback": "minecraft:overworld"
+     }
+    ]
+   },
+   {
+    "type": "minecraft:sequence",
+    "sequence": [
+     {
+      "type": "minecraft:condition",
+      "if_true": {
+       "type": "minecraft:vertical_gradient",
+       "random_name": "minecraft:bedrock_floor",
+       "true_at_and_below": {
+        "above_bottom": 0
+       },
+       "false_at_and_above": {
+        "above_bottom": 5
+       }
+      },
+      "then_run": {
+       "type": "minecraft:block",
+       "result_state": "minecraft:bedrock"
+      }
+     },
+     {
+      "type": "minecraft:condition",
+      "if_true": {
+       "type": "minecraft:above_preliminary_surface"
+      },
+      "then_run": {
+       "type": "minecraft:condition",
+       "if_true": {
+        "type": "minecraft:stone_depth",
+        "offset": 0,
+        "add_surface_depth": false,
+        "secondary_depth_range": 0,
+        "surface_type": "floor"
+       },
+       "then_run": {
+        "type": "minecraft:condition",
+        "if_true": {
+         "type": "minecraft:water",
+         "offset": -1,
+         "surface_depth_multiplier": 0,
+         "add_stone_depth": false
+        },
+        "then_run": {
+         "type": "minecraft:condition",
+         "if_true": {
+          "type": "minecraft:steep"
+         },
+         "then_run": {
+          "type": "minecraft:condition",
+          "if_true": {
+           "type": "minecraft:y_above",
+           "anchor": {
+            "absolute": 63
+           },
+           "surface_depth_multiplier": 0,
+           "add_stone_depth": false
+          },
+          "then_run": {
+           "type": "orbisnovus_terrain:mix",
+           "salt": 1,
+           "blocks": [
+            {
+             "state": "minecraft:stone",
+             "weight": 6.0
+            },
+            {
+             "state": "minecraft:andesite",
+             "weight": 2.0
+            },
+            {
+             "state": "minecraft:cobblestone",
+             "weight": 1.0
+            },
+            {
+             "state": "minecraft:mossy_cobblestone",
+             "weight": 0.5
+            }
+           ]
+          }
+         }
+        }
+       }
+      }
+     },
+     {
+      "type": "orbisnovus_terrain:modded_surfaces",
+      "fallback": "minecraft:overworld"
+     }
+    ]
+   }
+  ]
+ },
+ "aquifers": {
+  "barrier": {
+   "type": "minecraft:noise",
+   "noise": "minecraft:aquifer_barrier",
+   "xz_scale": 1.0,
+   "y_scale": 0.5
+  },
+  "fluid_level_floodedness": {
+   "type": "minecraft:noise",
+   "noise": "minecraft:aquifer_fluid_level_floodedness",
+   "xz_scale": 1.0,
+   "y_scale": 0.67
+  },
+  "fluid_level_spread": {
+   "type": "minecraft:noise",
+   "noise": "minecraft:aquifer_fluid_level_spread",
+   "xz_scale": 1.0,
+   "y_scale": 0.7142857142857143
+  },
+  "lava": {
+   "type": "minecraft:noise",
+   "noise": "minecraft:aquifer_lava",
+   "xz_scale": 1.0,
+   "y_scale": 1.0
+  },
+  "exclusion": -1.0,
+  "surface_level": "orbisnovus_terrain:custom_mix/surface_level"
+ }
+}

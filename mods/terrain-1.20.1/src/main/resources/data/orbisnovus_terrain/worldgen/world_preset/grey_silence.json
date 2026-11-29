@@ -1,0 +1,41 @@
+{
+ "dimensions": {
+  "minecraft:overworld": {
+   "type": "minecraft:overworld",
+   "generator": {
+    "type": "orbisnovus_terrain:engine",
+    "settings": "orbisnovus_terrain:grey_silence",
+    "biome_source": {
+     "type": "orbisnovus_terrain:terrain",
+     "sea_level": -64,
+     "rules": [
+      {
+       "biome": "minecraft:end_barrens"
+      }
+     ]
+    }
+   }
+  },
+  "minecraft:the_nether": {
+   "type": "minecraft:the_nether",
+   "generator": {
+    "type": "minecraft:noise",
+    "settings": "minecraft:nether",
+    "biome_source": {
+     "type": "minecraft:multi_noise",
+     "preset": "minecraft:nether"
+    }
+   }
+  },
+  "minecraft:the_end": {
+   "type": "minecraft:the_end",
+   "generator": {
+    "type": "minecraft:noise",
+    "settings": "minecraft:end",
+    "biome_source": {
+     "type": "minecraft:the_end"
+    }
+   }
+  }
+ }
+}

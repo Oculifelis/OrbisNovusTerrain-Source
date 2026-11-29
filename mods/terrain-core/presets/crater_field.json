@@ -1,0 +1,19 @@
+{
+ "scale": 260,
+ "octaves": 5,
+ "warp": 0.2,
+ "ridge": 0.3,
+ "base": 80,
+ "amp": 30,
+ "power": 1.0,
+ "erosion": 0,
+ "k": 0.0,
+ "talus": 3.0,
+ "trees": 0.0,
+ "forest": 0.0,
+ "snowline": 999,
+ "river": 1.0,
+ "craters": 40,
+ "dry": true,
+ "desc": "dry grey moon plain pocked with craters"
+}

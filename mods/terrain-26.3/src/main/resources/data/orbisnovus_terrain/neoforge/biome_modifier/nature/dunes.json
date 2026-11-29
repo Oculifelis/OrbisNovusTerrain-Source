@@ -1,0 +1,6 @@
+{
+ "type": "neoforge:add_features",
+ "biomes": "#orbisnovus_terrain:nature/dunes",
+ "features": "orbisnovus_terrain:nature/dunes",
+ "step": "local_modifications"
+}

@@ -1,0 +1,18 @@
+{
+ "scale": 380,
+ "octaves": 5,
+ "warp": 0.2,
+ "ridge": 0.1,
+ "base": 86,
+ "amp": 40,
+ "power": 1.0,
+ "erosion": 0,
+ "k": 0.0,
+ "talus": 2.0,
+ "trees": 0.01,
+ "forest": 0.4,
+ "snowline": 999,
+ "river": 1.0,
+ "plates": 150,
+ "desc": "flat slabs of land, each tilted its own way, lava in the cracks"
+}

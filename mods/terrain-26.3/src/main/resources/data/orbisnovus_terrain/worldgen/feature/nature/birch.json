@@ -1,0 +1,70 @@
+{
+ "type": "orbisnovus_terrain:template",
+ "templates": [
+  {
+   "id": "orbisnovus_terrain:nature/birch/birch_0",
+   "ground": 1,
+   "weight": 1
+  },
+  {
+   "id": "orbisnovus_terrain:nature/birch/birch_1",
+   "ground": 1,
+   "weight": 1
+  },
+  {
+   "id": "orbisnovus_terrain:nature/birch/birch_2",
+   "ground": 1,
+   "weight": 1
+  },
+  {
+   "id": "orbisnovus_terrain:nature/birch/birch_3",
+   "ground": 1,
+   "weight": 1
+  },
+  {
+   "id": "orbisnovus_terrain:nature/birch/birch_4",
+   "ground": 1,
+   "weight": 1
+  },
+  {
+   "id": "orbisnovus_terrain:nature/birch/birch_5",
+   "ground": 1,
+   "weight": 1
+  },
+  {
+   "id": "orbisnovus_terrain:nature/birch/birch_6",
+   "ground": 1,
+   "weight": 1
+  },
+  {
+   "id": "orbisnovus_terrain:nature/birch/birch_7",
+   "ground": 1,
+   "weight": 1
+  },
+  {
+   "id": "orbisnovus_terrain:nature/birch/birch_8",
+   "ground": 1,
+   "weight": 1
+  },
+  {
+   "id": "orbisnovus_terrain:nature/birch/birch_9",
+   "ground": 1,
+   "weight": 1
+  },
+  {
+   "id": "orbisnovus_terrain:nature/birch/birch_10",
+   "ground": 1,
+   "weight": 1
+  },
+  {
+   "id": "orbisnovus_terrain:nature/birch/birch_11",
+   "ground": 1,
+   "weight": 1
+  }
+ ],
+ "mode": "surface",
+ "max_slope": 4,
+ "skirt": false,
+ "wood": "minecraft:birch",
+ "woods": []
+}

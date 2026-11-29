@@ -1,0 +1,72 @@
+{
+ "type": "orbisnovus_terrain:template",
+ "config": {
+  "templates": [
+   {
+    "id": "orbisnovus_terrain:nature/cherry/cherry_0",
+    "ground": 1,
+    "weight": 1
+   },
+   {
+    "id": "orbisnovus_terrain:nature/cherry/cherry_1",
+    "ground": 1,
+    "weight": 1
+   },
+   {
+    "id": "orbisnovus_terrain:nature/cherry/cherry_2",
+    "ground": 1,
+    "weight": 1
+   },
+   {
+    "id": "orbisnovus_terrain:nature/cherry/cherry_3",
+    "ground": 1,
+    "weight": 1
+   },
+   {
+    "id": "orbisnovus_terrain:nature/cherry/cherry_4",
+    "ground": 1,
+    "weight": 1
+   },
+   {
+    "id": "orbisnovus_terrain:nature/cherry/cherry_5",
+    "ground": 1,
+    "weight": 1
+   },
+   {
+    "id": "orbisnovus_terrain:nature/cherry/cherry_6",
+    "ground": 1,
+    "weight": 1
+   },
+   {
+    "id": "orbisnovus_terrain:nature/cherry/cherry_7",
+    "ground": 1,
+    "weight": 1
+   },
+   {
+    "id": "orbisnovus_terrain:nature/cherry/cherry_8",
+    "ground": 1,
+    "weight": 1
+   },
+   {
+    "id": "orbisnovus_terrain:nature/cherry/cherry_9",
+    "ground": 1,
+    "weight": 1
+   },
+   {
+    "id": "orbisnovus_terrain:nature/cherry/cherry_10",
+    "ground": 1,
+    "weight": 1
+   },
+   {
+    "id": "orbisnovus_terrain:nature/cherry/cherry_11",
+    "ground": 1,
+    "weight": 1
+   }
+  ],
+  "mode": "surface",
+  "max_slope": 4,
+  "skirt": false,
+  "wood": "minecraft:cherry",
+  "woods": []
+ }
+}

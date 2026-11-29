@@ -1,0 +1,102 @@
+{
+ "dimensions": {
+  "minecraft:overworld": {
+   "type": "minecraft:overworld",
+   "generator": {
+    "type": "orbisnovus_terrain:engine",
+    "settings": "orbisnovus_terrain:verdigris_reach",
+    "biome_source": {
+     "type": "orbisnovus_terrain:terrain",
+     "sea_level": 63,
+     "rules": [
+      {
+       "biome": "minecraft:crimson_forest",
+       "temperature": [
+        0.5,
+        9
+       ],
+       "depth": [
+        -999,
+        -24
+       ]
+      },
+      {
+       "biome": "minecraft:warped_forest",
+       "depth": [
+        -999,
+        -24
+       ]
+      },
+      {
+       "biome": "minecraft:soul_sand_valley",
+       "river": [
+        0,
+        0.6
+       ],
+       "above_sea": [
+        -12,
+        4
+       ]
+      },
+      {
+       "biome": "minecraft:deep_lukewarm_ocean",
+       "above_sea": [
+        -999,
+        -12
+       ]
+      },
+      {
+       "biome": "minecraft:warm_ocean",
+       "above_sea": [
+        -999,
+        0
+       ]
+      },
+      {
+       "biome": "minecraft:soul_sand_valley",
+       "above_sea": [
+        0,
+        3
+       ],
+       "river": [
+        0.95,
+        9
+       ]
+      },
+      {
+       "biome": "minecraft:crimson_forest",
+       "temperature": [
+        0.5,
+        9
+       ]
+      },
+      {
+       "biome": "minecraft:warped_forest"
+      }
+     ]
+    }
+   }
+  },
+  "minecraft:the_nether": {
+   "type": "minecraft:the_nether",
+   "generator": {
+    "type": "minecraft:noise",
+    "settings": "minecraft:nether",
+    "biome_source": {
+     "type": "minecraft:multi_noise",
+     "preset": "minecraft:nether"
+    }
+   }
+  },
+  "minecraft:the_end": {
+   "type": "minecraft:the_end",
+   "generator": {
+    "type": "minecraft:noise",
+    "settings": "minecraft:end",
+    "biome_source": {
+     "type": "minecraft:the_end"
+    }
+   }
+  }
+ }
+}

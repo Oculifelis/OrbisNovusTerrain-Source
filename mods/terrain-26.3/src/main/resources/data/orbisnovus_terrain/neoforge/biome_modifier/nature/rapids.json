@@ -1,0 +1,6 @@
+{
+ "type": "neoforge:add_features",
+ "biomes": "#orbisnovus_terrain:nature/rapids",
+ "features": "orbisnovus_terrain:nature/rapids",
+ "step": "local_modifications"
+}

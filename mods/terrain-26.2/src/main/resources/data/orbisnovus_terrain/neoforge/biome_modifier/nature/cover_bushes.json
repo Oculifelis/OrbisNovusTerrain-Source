@@ -1,0 +1,8 @@
+{
+ "type": "neoforge:add_features",
+ "biomes": "#orbisnovus_terrain:nature/cover_bushes",
+ "features": [
+  "orbisnovus_terrain:nature/cover_bushes_0"
+ ],
+ "step": "vegetal_decoration"
+}

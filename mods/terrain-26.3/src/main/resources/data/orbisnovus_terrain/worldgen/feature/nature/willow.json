@@ -1,0 +1,73 @@
+{
+ "type": "orbisnovus_terrain:template",
+ "templates": [
+  {
+   "id": "orbisnovus_terrain:nature/willow/willow_0",
+   "ground": 1,
+   "weight": 1
+  },
+  {
+   "id": "orbisnovus_terrain:nature/willow/willow_1",
+   "ground": 1,
+   "weight": 1
+  },
+  {
+   "id": "orbisnovus_terrain:nature/willow/willow_2",
+   "ground": 1,
+   "weight": 1
+  },
+  {
+   "id": "orbisnovus_terrain:nature/willow/willow_3",
+   "ground": 1,
+   "weight": 1
+  },
+  {
+   "id": "orbisnovus_terrain:nature/willow/willow_4",
+   "ground": 1,
+   "weight": 1
+  },
+  {
+   "id": "orbisnovus_terrain:nature/willow/willow_5",
+   "ground": 1,
+   "weight": 1
+  },
+  {
+   "id": "orbisnovus_terrain:nature/willow/willow_6",
+   "ground": 1,
+   "weight": 1
+  },
+  {
+   "id": "orbisnovus_terrain:nature/willow/willow_7",
+   "ground": 1,
+   "weight": 1
+  },
+  {
+   "id": "orbisnovus_terrain:nature/willow/willow_8",
+   "ground": 1,
+   "weight": 1
+  },
+  {
+   "id": "orbisnovus_terrain:nature/willow/willow_9",
+   "ground": 1,
+   "weight": 1
+  },
+  {
+   "id": "orbisnovus_terrain:nature/willow/willow_10",
+   "ground": 1,
+   "weight": 1
+  },
+  {
+   "id": "orbisnovus_terrain:nature/willow/willow_11",
+   "ground": 1,
+   "weight": 1
+  }
+ ],
+ "mode": "surface",
+ "max_slope": 3,
+ "skirt": false,
+ "wood": "minecraft:oak",
+ "woods": [
+  "biomesoplenty:willow",
+  "regions_unexplored:willow"
+ ]
+}

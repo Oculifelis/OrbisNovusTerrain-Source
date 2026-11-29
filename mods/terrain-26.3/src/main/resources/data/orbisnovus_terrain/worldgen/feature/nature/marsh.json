@@ -1,0 +1,40 @@
+{
+ "type": "orbisnovus_terrain:template",
+ "templates": [
+  {
+   "id": "orbisnovus_terrain:nature/marsh/marsh_0",
+   "ground": 2,
+   "weight": 1
+  },
+  {
+   "id": "orbisnovus_terrain:nature/marsh/marsh_1",
+   "ground": 2,
+   "weight": 1
+  },
+  {
+   "id": "orbisnovus_terrain:nature/marsh/marsh_2",
+   "ground": 2,
+   "weight": 1
+  },
+  {
+   "id": "orbisnovus_terrain:nature/marsh/marsh_3",
+   "ground": 2,
+   "weight": 1
+  },
+  {
+   "id": "orbisnovus_terrain:nature/marsh/marsh_4",
+   "ground": 2,
+   "weight": 1
+  },
+  {
+   "id": "orbisnovus_terrain:nature/marsh/marsh_5",
+   "ground": 2,
+   "weight": 1
+  }
+ ],
+ "mode": "surface",
+ "max_slope": 2,
+ "skirt": false,
+ "dry": false,
+ "clear": true
+}

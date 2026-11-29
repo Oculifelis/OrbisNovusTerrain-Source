@@ -1,0 +1,11 @@
+{
+ "feature": "orbisnovus_terrain:nature/sea_stack_cold",
+ "placement": [
+  {
+   "type": "minecraft:in_square"
+  },
+  {
+   "type": "minecraft:biome"
+  }
+ ]
+}

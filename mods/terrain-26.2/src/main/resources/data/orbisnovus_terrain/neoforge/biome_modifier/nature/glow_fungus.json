@@ -1,0 +1,6 @@
+{
+ "type": "neoforge:add_features",
+ "biomes": "#orbisnovus_terrain:nature/glow_fungus",
+ "features": "orbisnovus_terrain:nature/glow_fungus",
+ "step": "vegetal_decoration"
+}

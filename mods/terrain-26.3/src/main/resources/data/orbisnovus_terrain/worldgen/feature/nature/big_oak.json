@@ -1,0 +1,70 @@
+{
+ "type": "orbisnovus_terrain:template",
+ "templates": [
+  {
+   "id": "orbisnovus_terrain:nature/big_oak/big_oak_0",
+   "ground": 1,
+   "weight": 1
+  },
+  {
+   "id": "orbisnovus_terrain:nature/big_oak/big_oak_1",
+   "ground": 1,
+   "weight": 1
+  },
+  {
+   "id": "orbisnovus_terrain:nature/big_oak/big_oak_2",
+   "ground": 1,
+   "weight": 1
+  },
+  {
+   "id": "orbisnovus_terrain:nature/big_oak/big_oak_3",
+   "ground": 1,
+   "weight": 1
+  },
+  {
+   "id": "orbisnovus_terrain:nature/big_oak/big_oak_4",
+   "ground": 1,
+   "weight": 1
+  },
+  {
+   "id": "orbisnovus_terrain:nature/big_oak/big_oak_5",
+   "ground": 1,
+   "weight": 1
+  },
+  {
+   "id": "orbisnovus_terrain:nature/big_oak/big_oak_6",
+   "ground": 1,
+   "weight": 1
+  },
+  {
+   "id": "orbisnovus_terrain:nature/big_oak/big_oak_7",
+   "ground": 1,
+   "weight": 1
+  },
+  {
+   "id": "orbisnovus_terrain:nature/big_oak/big_oak_8",
+   "ground": 1,
+   "weight": 1
+  },
+  {
+   "id": "orbisnovus_terrain:nature/big_oak/big_oak_9",
+   "ground": 1,
+   "weight": 1
+  },
+  {
+   "id": "orbisnovus_terrain:nature/big_oak/big_oak_10",
+   "ground": 1,
+   "weight": 1
+  },
+  {
+   "id": "orbisnovus_terrain:nature/big_oak/big_oak_11",
+   "ground": 1,
+   "weight": 1
+  }
+ ],
+ "mode": "surface",
+ "max_slope": 4,
+ "skirt": false,
+ "wood": "minecraft:oak",
+ "woods": []
+}

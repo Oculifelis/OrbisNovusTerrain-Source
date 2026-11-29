@@ -1,0 +1,6 @@
+{
+ "type": "neoforge:add_features",
+ "biomes": "#orbisnovus_terrain:nature/big_oak",
+ "features": "orbisnovus_terrain:nature/big_oak",
+ "step": "vegetal_decoration"
+}

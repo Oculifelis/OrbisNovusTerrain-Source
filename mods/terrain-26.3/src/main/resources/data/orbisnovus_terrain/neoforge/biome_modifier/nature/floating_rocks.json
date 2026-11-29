@@ -1,0 +1,6 @@
+{
+ "type": "neoforge:add_features",
+ "biomes": "#orbisnovus_terrain:nature/floating_rocks",
+ "features": "orbisnovus_terrain:nature/floating_rocks",
+ "step": "local_modifications"
+}

@@ -1,0 +1,25 @@
+{
+ "mix": [
+  {
+   "preset": "rolling",
+   "weight": 3.0
+  },
+  {
+   "preset": "alpine",
+   "weight": 2.0
+  },
+  {
+   "preset": "mesa",
+   "weight": 1.0
+  },
+  {
+   "preset": "archipelago",
+   "weight": 1.0
+  },
+  {
+   "preset": "amplified",
+   "weight": 1.0
+  }
+ ],
+ "region": 2400.0
+}

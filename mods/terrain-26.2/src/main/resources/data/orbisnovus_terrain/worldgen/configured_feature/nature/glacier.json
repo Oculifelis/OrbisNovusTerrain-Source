@@ -1,0 +1,42 @@
+{
+ "type": "orbisnovus_terrain:template",
+ "config": {
+  "templates": [
+   {
+    "id": "orbisnovus_terrain:nature/glacier/glacier_0",
+    "ground": 2,
+    "weight": 1
+   },
+   {
+    "id": "orbisnovus_terrain:nature/glacier/glacier_1",
+    "ground": 2,
+    "weight": 1
+   },
+   {
+    "id": "orbisnovus_terrain:nature/glacier/glacier_2",
+    "ground": 2,
+    "weight": 1
+   },
+   {
+    "id": "orbisnovus_terrain:nature/glacier/glacier_3",
+    "ground": 2,
+    "weight": 1
+   },
+   {
+    "id": "orbisnovus_terrain:nature/glacier/glacier_4",
+    "ground": 2,
+    "weight": 1
+   },
+   {
+    "id": "orbisnovus_terrain:nature/glacier/glacier_5",
+    "ground": 2,
+    "weight": 1
+   }
+  ],
+  "mode": "surface",
+  "max_slope": 8,
+  "skirt": true,
+  "spacing": 8,
+  "clear": true
+ }
+}

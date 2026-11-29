@@ -1,0 +1,25 @@
+{
+ "scale": 160,
+ "octaves": 4,
+ "warp": 0.6,
+ "ridge": 0.2,
+ "base": 70,
+ "amp": 90,
+ "power": 1.0,
+ "erosion": 0,
+ "k": 0.0,
+ "talus": 9.0,
+ "trees": 0.0,
+ "forest": 0.0,
+ "snowline": 999,
+ "river": 1.0,
+ "cells": 14,
+ "bands": true,
+ "dry": true,
+ "floaters": 0.6,
+ "float_y": [
+  150,
+  230
+ ],
+ "desc": "flat-topped colour-banded columns, like a sculpture"
+}

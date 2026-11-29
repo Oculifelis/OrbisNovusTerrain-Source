@@ -1,0 +1,40 @@
+{
+ "type": "orbisnovus_terrain:template",
+ "templates": [
+  {
+   "id": "orbisnovus_terrain:nature/reef/reef_0",
+   "ground": 0,
+   "weight": 1
+  },
+  {
+   "id": "orbisnovus_terrain:nature/reef/reef_1",
+   "ground": 0,
+   "weight": 1
+  },
+  {
+   "id": "orbisnovus_terrain:nature/reef/reef_2",
+   "ground": 0,
+   "weight": 1
+  },
+  {
+   "id": "orbisnovus_terrain:nature/reef/reef_3",
+   "ground": 0,
+   "weight": 1
+  },
+  {
+   "id": "orbisnovus_terrain:nature/reef/reef_4",
+   "ground": 0,
+   "weight": 1
+  },
+  {
+   "id": "orbisnovus_terrain:nature/reef/reef_5",
+   "ground": 0,
+   "weight": 1
+  }
+ ],
+ "mode": "floor",
+ "max_slope": 4,
+ "skirt": false,
+ "min_depth": 3,
+ "max_depth": 14
+}

@@ -1,0 +1,6 @@
+{
+ "type": "neoforge:add_features",
+ "biomes": "#orbisnovus_terrain:nature/fallen_logs",
+ "features": "orbisnovus_terrain:nature/fallen_logs",
+ "step": "vegetal_decoration"
+}

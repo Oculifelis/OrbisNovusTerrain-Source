@@ -1,0 +1,55 @@
+{
+ "type": "orbisnovus_terrain:template",
+ "templates": [
+  {
+   "id": "orbisnovus_terrain:nature/crystal_spires/crystal_spires_0",
+   "ground": 2,
+   "weight": 1
+  },
+  {
+   "id": "orbisnovus_terrain:nature/crystal_spires/crystal_spires_1",
+   "ground": 2,
+   "weight": 1
+  },
+  {
+   "id": "orbisnovus_terrain:nature/crystal_spires/crystal_spires_2",
+   "ground": 2,
+   "weight": 1
+  },
+  {
+   "id": "orbisnovus_terrain:nature/crystal_spires/crystal_spires_3",
+   "ground": 2,
+   "weight": 1
+  },
+  {
+   "id": "orbisnovus_terrain:nature/crystal_spires/crystal_spires_4",
+   "ground": 2,
+   "weight": 1
+  },
+  {
+   "id": "orbisnovus_terrain:nature/crystal_spires/crystal_spires_5",
+   "ground": 2,
+   "weight": 1
+  },
+  {
+   "id": "orbisnovus_terrain:nature/crystal_spires/crystal_spires_6",
+   "ground": 2,
+   "weight": 1
+  },
+  {
+   "id": "orbisnovus_terrain:nature/crystal_spires/crystal_spires_7",
+   "ground": 2,
+   "weight": 1
+  },
+  {
+   "id": "orbisnovus_terrain:nature/crystal_spires/crystal_spires_8",
+   "ground": 2,
+   "weight": 1
+  }
+ ],
+ "mode": "surface",
+ "max_slope": 5,
+ "skirt": false,
+ "spacing": 8,
+ "clear": true
+}

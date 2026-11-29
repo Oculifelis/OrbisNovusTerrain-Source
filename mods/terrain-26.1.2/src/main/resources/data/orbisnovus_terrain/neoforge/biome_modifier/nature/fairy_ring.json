@@ -1,0 +1,6 @@
+{
+ "type": "neoforge:add_features",
+ "biomes": "#orbisnovus_terrain:nature/fairy_ring",
+ "features": "orbisnovus_terrain:nature/fairy_ring",
+ "step": "vegetal_decoration"
+}

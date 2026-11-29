@@ -1,0 +1,15 @@
+{
+ "feature": "orbisnovus_terrain:nature/giant_red_mushroom",
+ "placement": [
+  {
+   "type": "minecraft:rarity_filter",
+   "chance": 6
+  },
+  {
+   "type": "minecraft:in_square"
+  },
+  {
+   "type": "minecraft:biome"
+  }
+ ]
+}

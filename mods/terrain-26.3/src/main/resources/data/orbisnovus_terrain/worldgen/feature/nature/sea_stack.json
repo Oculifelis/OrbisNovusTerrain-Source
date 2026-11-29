@@ -1,0 +1,103 @@
+{
+ "type": "orbisnovus_terrain:template",
+ "templates": [
+  {
+   "id": "orbisnovus_terrain:nature/sea_stack/sea_stack_0",
+   "ground": 3,
+   "weight": 1
+  },
+  {
+   "id": "orbisnovus_terrain:nature/sea_stack/sea_stack_1",
+   "ground": 3,
+   "weight": 1
+  },
+  {
+   "id": "orbisnovus_terrain:nature/sea_stack/sea_stack_2",
+   "ground": 3,
+   "weight": 1
+  },
+  {
+   "id": "orbisnovus_terrain:nature/sea_stack/sea_stack_3",
+   "ground": 3,
+   "weight": 1
+  },
+  {
+   "id": "orbisnovus_terrain:nature/sea_stack/sea_stack_4",
+   "ground": 3,
+   "weight": 1
+  },
+  {
+   "id": "orbisnovus_terrain:nature/sea_stack/sea_stack_5",
+   "ground": 3,
+   "weight": 1
+  },
+  {
+   "id": "orbisnovus_terrain:nature/sea_stack/sea_stack_6",
+   "ground": 3,
+   "weight": 1
+  },
+  {
+   "id": "orbisnovus_terrain:nature/sea_stack/sea_stack_7",
+   "ground": 3,
+   "weight": 1
+  },
+  {
+   "id": "orbisnovus_terrain:nature/sea_stack/sea_stack_8",
+   "ground": 3,
+   "weight": 1
+  },
+  {
+   "id": "orbisnovus_terrain:nature/sea_stack/sea_stack_9",
+   "ground": 3,
+   "weight": 1
+  },
+  {
+   "id": "orbisnovus_terrain:nature/sea_stack/sea_stack_10",
+   "ground": 3,
+   "weight": 1
+  },
+  {
+   "id": "orbisnovus_terrain:nature/sea_stack/sea_stack_11",
+   "ground": 3,
+   "weight": 1
+  },
+  {
+   "id": "orbisnovus_terrain:nature/sea_stack/sea_stack_12",
+   "ground": 3,
+   "weight": 1
+  },
+  {
+   "id": "orbisnovus_terrain:nature/sea_stack/sea_stack_13",
+   "ground": 3,
+   "weight": 1
+  },
+  {
+   "id": "orbisnovus_terrain:nature/sea_stack/sea_stack_14",
+   "ground": 3,
+   "weight": 1
+  },
+  {
+   "id": "orbisnovus_terrain:nature/sea_stack/sea_stack_15",
+   "ground": 3,
+   "weight": 1
+  },
+  {
+   "id": "orbisnovus_terrain:nature/sea_stack/sea_stack_16",
+   "ground": 3,
+   "weight": 1
+  },
+  {
+   "id": "orbisnovus_terrain:nature/sea_stack/sea_stack_17",
+   "ground": 3,
+   "weight": 1
+  }
+ ],
+ "mode": "floor",
+ "max_slope": 4,
+ "skirt": false,
+ "min_depth": 3,
+ "max_depth": 10,
+ "spacing": 16,
+ "open_water": 20,
+ "coast": 64
+}

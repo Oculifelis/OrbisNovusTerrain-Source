@@ -1,0 +1,6 @@
+{
+ "type": "neoforge:add_features",
+ "biomes": "#orbisnovus_terrain:nature/hot_spring",
+ "features": "orbisnovus_terrain:nature/hot_spring",
+ "step": "local_modifications"
+}

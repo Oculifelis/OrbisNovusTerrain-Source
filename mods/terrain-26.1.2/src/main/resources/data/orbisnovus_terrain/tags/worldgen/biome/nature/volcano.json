@@ -1,0 +1,16 @@
+{
+ "values": [
+  {
+   "id": "#c:is_volcanic",
+   "required": false
+  },
+  {
+   "id": "minecraft:windswept_savanna",
+   "required": false
+  },
+  {
+   "id": "minecraft:eroded_badlands",
+   "required": false
+  }
+ ]
+}

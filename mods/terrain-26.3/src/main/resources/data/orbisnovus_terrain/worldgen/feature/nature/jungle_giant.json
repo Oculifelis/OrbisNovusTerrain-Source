@@ -1,0 +1,70 @@
+{
+ "type": "orbisnovus_terrain:template",
+ "templates": [
+  {
+   "id": "orbisnovus_terrain:nature/jungle_giant/jungle_giant_0",
+   "ground": 1,
+   "weight": 1
+  },
+  {
+   "id": "orbisnovus_terrain:nature/jungle_giant/jungle_giant_1",
+   "ground": 1,
+   "weight": 1
+  },
+  {
+   "id": "orbisnovus_terrain:nature/jungle_giant/jungle_giant_2",
+   "ground": 1,
+   "weight": 1
+  },
+  {
+   "id": "orbisnovus_terrain:nature/jungle_giant/jungle_giant_3",
+   "ground": 1,
+   "weight": 1
+  },
+  {
+   "id": "orbisnovus_terrain:nature/jungle_giant/jungle_giant_4",
+   "ground": 1,
+   "weight": 1
+  },
+  {
+   "id": "orbisnovus_terrain:nature/jungle_giant/jungle_giant_5",
+   "ground": 1,
+   "weight": 1
+  },
+  {
+   "id": "orbisnovus_terrain:nature/jungle_giant/jungle_giant_6",
+   "ground": 1,
+   "weight": 1
+  },
+  {
+   "id": "orbisnovus_terrain:nature/jungle_giant/jungle_giant_7",
+   "ground": 1,
+   "weight": 1
+  },
+  {
+   "id": "orbisnovus_terrain:nature/jungle_giant/jungle_giant_8",
+   "ground": 1,
+   "weight": 1
+  },
+  {
+   "id": "orbisnovus_terrain:nature/jungle_giant/jungle_giant_9",
+   "ground": 1,
+   "weight": 1
+  },
+  {
+   "id": "orbisnovus_terrain:nature/jungle_giant/jungle_giant_10",
+   "ground": 1,
+   "weight": 1
+  },
+  {
+   "id": "orbisnovus_terrain:nature/jungle_giant/jungle_giant_11",
+   "ground": 1,
+   "weight": 1
+  }
+ ],
+ "mode": "surface",
+ "max_slope": 5,
+ "skirt": false,
+ "wood": "minecraft:jungle",
+ "woods": []
+}

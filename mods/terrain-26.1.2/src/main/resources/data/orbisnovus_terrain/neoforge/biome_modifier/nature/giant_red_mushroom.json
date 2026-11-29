@@ -1,0 +1,6 @@
+{
+ "type": "neoforge:add_features",
+ "biomes": "#orbisnovus_terrain:nature/giant_red_mushroom",
+ "features": "orbisnovus_terrain:nature/giant_red_mushroom",
+ "step": "vegetal_decoration"
+}

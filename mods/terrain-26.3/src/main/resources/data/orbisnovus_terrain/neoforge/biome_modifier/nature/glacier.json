@@ -1,0 +1,6 @@
+{
+ "type": "neoforge:add_features",
+ "biomes": "#orbisnovus_terrain:nature/glacier",
+ "features": "orbisnovus_terrain:nature/glacier",
+ "step": "local_modifications"
+}

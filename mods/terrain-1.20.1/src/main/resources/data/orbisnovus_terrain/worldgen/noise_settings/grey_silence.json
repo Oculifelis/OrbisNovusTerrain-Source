@@ -1,0 +1,467 @@
+{
+ "sea_level": -64,
+ "disable_mob_generation": false,
+ "aquifers_enabled": false,
+ "ore_veins_enabled": true,
+ "legacy_random_source": false,
+ "default_block": {
+  "Name": "minecraft:smooth_basalt"
+ },
+ "default_fluid": {
+  "Name": "minecraft:water",
+  "Properties": {
+   "level": "0"
+  }
+ },
+ "noise": {
+  "height": 384,
+  "min_y": -64,
+  "size_horizontal": 1,
+  "size_vertical": 2
+ },
+ "noise_router": {
+  "barrier": {
+   "type": "minecraft:noise",
+   "noise": "minecraft:aquifer_barrier",
+   "xz_scale": 1.0,
+   "y_scale": 0.5
+  },
+  "fluid_level_floodedness": {
+   "type": "minecraft:noise",
+   "noise": "minecraft:aquifer_fluid_level_floodedness",
+   "xz_scale": 1.0,
+   "y_scale": 0.67
+  },
+  "fluid_level_spread": {
+   "type": "minecraft:noise",
+   "noise": "minecraft:aquifer_fluid_level_spread",
+   "xz_scale": 1.0,
+   "y_scale": 0.7142857142857143
+  },
+  "lava": {
+   "type": "minecraft:noise",
+   "noise": "minecraft:aquifer_lava",
+   "xz_scale": 1.0,
+   "y_scale": 1.0
+  },
+  "temperature": {
+   "type": "minecraft:shifted_noise",
+   "noise": "minecraft:temperature",
+   "shift_x": "minecraft:shift_x",
+   "shift_y": 0.0,
+   "shift_z": "minecraft:shift_z",
+   "xz_scale": 0.25,
+   "y_scale": 0.0
+  },
+  "vegetation": {
+   "type": "minecraft:shifted_noise",
+   "noise": "minecraft:vegetation",
+   "shift_x": "minecraft:shift_x",
+   "shift_y": 0.0,
+   "shift_z": "minecraft:shift_z",
+   "xz_scale": 0.25,
+   "y_scale": 0.0
+  },
+  "vein_toggle": {
+   "type": "minecraft:interpolated",
+   "argument": {
+    "type": "minecraft:range_choice",
+    "input": "minecraft:y",
+    "max_exclusive": 51.0,
+    "min_inclusive": -60.0,
+    "when_in_range": {
+     "type": "minecraft:noise",
+     "noise": "minecraft:ore_veininess",
+     "xz_scale": 1.5,
+     "y_scale": 1.5
+    },
+    "when_out_of_range": 0.0
+   }
+  },
+  "vein_ridged": {
+   "type": "minecraft:add",
+   "argument1": -0.07999999821186066,
+   "argument2": {
+    "type": "minecraft:max",
+    "argument1": {
+     "type": "minecraft:abs",
+     "argument": {
+      "type": "minecraft:interpolated",
+      "argument": {
+       "type": "minecraft:range_choice",
+       "input": "minecraft:y",
+       "max_exclusive": 51.0,
+       "min_inclusive": -60.0,
+       "when_in_range": {
+        "type": "minecraft:noise",
+        "noise": "minecraft:ore_vein_a",
+        "xz_scale": 4.0,
+        "y_scale": 4.0
+       },
+       "when_out_of_range": 0.0
+      }
+     }
+    },
+    "argument2": {
+     "type": "minecraft:abs",
+     "argument": {
+      "type": "minecraft:interpolated",
+      "argument": {
+       "type": "minecraft:range_choice",
+       "input": "minecraft:y",
+       "max_exclusive": 51.0,
+       "min_inclusive": -60.0,
+       "when_in_range": {
+        "type": "minecraft:noise",
+        "noise": "minecraft:ore_vein_b",
+        "xz_scale": 4.0,
+        "y_scale": 4.0
+       },
+       "when_out_of_range": 0.0
+      }
+     }
+    }
+   }
+  },
+  "vein_gap": {
+   "type": "minecraft:noise",
+   "noise": "minecraft:ore_gap",
+   "xz_scale": 1.0,
+   "y_scale": 1.0
+  },
+  "continents": {
+   "type": "minecraft:mul",
+   "argument1": 0.0078125,
+   "argument2": {
+    "type": "minecraft:add",
+    "argument1": 64.0,
+    "argument2": {
+     "type": "orbisnovus_terrain:engine",
+     "output": "height",
+     "seed": "orbisnovus_terrain:seed",
+     "preset": {
+      "scale": 260.0,
+      "octaves": 5.0,
+      "warp": 0.2,
+      "ridge": 0.3,
+      "base": 80.0,
+      "amp": 30.0,
+      "power": 1.0,
+      "erosion": 0.0,
+      "k": 0.0,
+      "talus": 3.0,
+      "trees": 0.0,
+      "forest": 0.0,
+      "snowline": 999.0,
+      "river": 1.0,
+      "craters": 40.0,
+      "dry": 1.0,
+      "sea_level": -64.0,
+      "id": 7.0
+     }
+    }
+   }
+  },
+  "erosion": {
+   "type": "orbisnovus_terrain:engine",
+   "output": "river",
+   "seed": "orbisnovus_terrain:seed",
+   "preset": {
+    "scale": 260.0,
+    "octaves": 5.0,
+    "warp": 0.2,
+    "ridge": 0.3,
+    "base": 80.0,
+    "amp": 30.0,
+    "power": 1.0,
+    "erosion": 0.0,
+    "k": 0.0,
+    "talus": 3.0,
+    "trees": 0.0,
+    "forest": 0.0,
+    "snowline": 999.0,
+    "river": 1.0,
+    "craters": 40.0,
+    "dry": 1.0,
+    "sea_level": -64.0,
+    "id": 7.0
+   }
+  },
+  "depth": 0.0,
+  "ridges": {
+   "type": "orbisnovus_terrain:engine",
+   "output": "preset",
+   "seed": "orbisnovus_terrain:seed",
+   "preset": {
+    "scale": 260.0,
+    "octaves": 5.0,
+    "warp": 0.2,
+    "ridge": 0.3,
+    "base": 80.0,
+    "amp": 30.0,
+    "power": 1.0,
+    "erosion": 0.0,
+    "k": 0.0,
+    "talus": 3.0,
+    "trees": 0.0,
+    "forest": 0.0,
+    "snowline": 999.0,
+    "river": 1.0,
+    "craters": 40.0,
+    "dry": 1.0,
+    "sea_level": -64.0,
+    "id": 7.0
+   }
+  },
+  "final_density": {
+   "type": "minecraft:min",
+   "argument1": {
+    "type": "orbisnovus_terrain:engine",
+    "output": "density",
+    "seed": "orbisnovus_terrain:seed",
+    "preset": {
+     "scale": 260.0,
+     "octaves": 5.0,
+     "warp": 0.2,
+     "ridge": 0.3,
+     "base": 80.0,
+     "amp": 30.0,
+     "power": 1.0,
+     "erosion": 0.0,
+     "k": 0.0,
+     "talus": 3.0,
+     "trees": 0.0,
+     "forest": 0.0,
+     "snowline": 999.0,
+     "river": 1.0,
+     "craters": 40.0,
+     "dry": 1.0,
+     "sea_level": -64.0,
+     "id": 7.0
+    }
+   },
+   "argument2": {
+    "type": "minecraft:mul",
+    "argument1": 5.0,
+    "argument2": "minecraft:overworld/caves/entrances"
+   }
+  },
+  "initial_density_without_jaggedness": {
+   "type": "minecraft:add",
+   "argument1": {
+    "type": "minecraft:mul",
+    "argument1": 0.125,
+    "argument2": {
+     "type": "minecraft:add",
+     "argument1": -8.0,
+     "argument2": {
+      "type": "orbisnovus_terrain:engine",
+      "output": "height",
+      "seed": "orbisnovus_terrain:seed",
+      "preset": {
+       "scale": 260.0,
+       "octaves": 5.0,
+       "warp": 0.2,
+       "ridge": 0.3,
+       "base": 80.0,
+       "amp": 30.0,
+       "power": 1.0,
+       "erosion": 0.0,
+       "k": 0.0,
+       "talus": 3.0,
+       "trees": 0.0,
+       "forest": 0.0,
+       "snowline": 999.0,
+       "river": 1.0,
+       "craters": 40.0,
+       "dry": 1.0,
+       "sea_level": -64.0,
+       "id": 7.0
+      }
+     }
+    }
+   },
+   "argument2": {
+    "type": "minecraft:y_clamped_gradient",
+    "from_y": -64,
+    "to_y": 320,
+    "from_value": 8.0,
+    "to_value": -40.0
+   }
+  }
+ },
+ "spawn_target": [
+  {
+   "temperature": [
+    -1.0,
+    1.0
+   ],
+   "humidity": [
+    -1.0,
+    1.0
+   ],
+   "continentalness": [
+    0.0234375,
+    0.3515625
+   ],
+   "erosion": [
+    0.5,
+    1.0
+   ],
+   "depth": 0.0,
+   "weirdness": [
+    -1.0,
+    1.0
+   ],
+   "offset": 0.0
+  }
+ ],
+ "surface_rule": {
+  "type": "minecraft:sequence",
+  "sequence": [
+   {
+    "type": "minecraft:condition",
+    "if_true": {
+     "type": "minecraft:vertical_gradient",
+     "random_name": "minecraft:bedrock_floor",
+     "true_at_and_below": {
+      "above_bottom": 0
+     },
+     "false_at_and_above": {
+      "above_bottom": 5
+     }
+    },
+    "then_run": {
+     "type": "minecraft:block",
+     "result_state": {
+      "Name": "minecraft:bedrock"
+     }
+    }
+   },
+   {
+    "type": "minecraft:condition",
+    "if_true": {
+     "type": "minecraft:above_preliminary_surface"
+    },
+    "then_run": {
+     "type": "minecraft:sequence",
+     "sequence": [
+      {
+       "type": "minecraft:condition",
+       "if_true": {
+        "type": "minecraft:stone_depth",
+        "offset": 0,
+        "add_surface_depth": false,
+        "secondary_depth_range": 0,
+        "surface_type": "floor"
+       },
+       "then_run": {
+        "type": "minecraft:sequence",
+        "sequence": [
+         {
+          "type": "minecraft:condition",
+          "if_true": {
+           "type": "minecraft:not",
+           "invert": {
+            "type": "minecraft:water",
+            "offset": -1,
+            "surface_depth_multiplier": 0,
+            "add_stone_depth": false
+           }
+          },
+          "then_run": {
+           "type": "minecraft:block",
+           "result_state": {
+            "Name": "minecraft:basalt"
+           }
+          }
+         },
+         {
+          "type": "minecraft:condition",
+          "if_true": {
+           "type": "minecraft:steep"
+          },
+          "then_run": {
+           "type": "orbisnovus_terrain:mix",
+           "salt": 4,
+           "blocks": [
+            {
+             "state": {
+              "Name": "minecraft:end_stone"
+             },
+             "weight": 3.0
+            },
+            {
+             "state": {
+              "Name": "minecraft:smooth_basalt"
+             },
+             "weight": 1.0
+            }
+           ]
+          }
+         },
+         {
+          "type": "orbisnovus_terrain:mix",
+          "salt": 7,
+          "blocks": [
+           {
+            "state": {
+             "Name": "minecraft:light_gray_concrete_powder"
+            },
+            "weight": 4.0
+           },
+           {
+            "state": {
+             "Name": "minecraft:gravel"
+            },
+            "weight": 1.0
+           }
+          ]
+         }
+        ]
+       }
+      },
+      {
+       "type": "minecraft:condition",
+       "if_true": {
+        "type": "minecraft:stone_depth",
+        "offset": 0,
+        "add_surface_depth": true,
+        "secondary_depth_range": 0,
+        "surface_type": "floor"
+       },
+       "then_run": {
+        "type": "minecraft:block",
+        "result_state": {
+         "Name": "minecraft:smooth_basalt"
+        }
+       }
+      }
+     ]
+    }
+   },
+   {
+    "type": "minecraft:condition",
+    "if_true": {
+     "type": "minecraft:vertical_gradient",
+     "random_name": "minecraft:deepslate",
+     "true_at_and_below": {
+      "absolute": 0
+     },
+     "false_at_and_above": {
+      "absolute": 8
+     }
+    },
+    "then_run": {
+     "type": "minecraft:block",
+     "result_state": {
+      "Name": "minecraft:deepslate",
+      "Properties": {
+       "axis": "y"
+      }
+     }
+    }
+   }
+  ]
+ }
+}

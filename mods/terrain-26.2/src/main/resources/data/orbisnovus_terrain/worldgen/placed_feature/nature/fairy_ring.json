@@ -1,0 +1,11 @@
+{
+ "feature": "orbisnovus_terrain:nature/fairy_ring",
+ "placement": [
+  {
+   "type": "minecraft:in_square"
+  },
+  {
+   "type": "minecraft:biome"
+  }
+ ]
+}

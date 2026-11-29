@@ -1,0 +1,6 @@
+{
+ "type": "neoforge:add_features",
+ "biomes": "#orbisnovus_terrain:nature/sinkhole",
+ "features": "orbisnovus_terrain:nature/sinkhole",
+ "step": "local_modifications"
+}

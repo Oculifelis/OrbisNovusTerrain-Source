@@ -1,0 +1,22 @@
+{
+ "scale": 200,
+ "octaves": 5,
+ "warp": 0.4,
+ "ridge": 0.2,
+ "base": 48,
+ "amp": 45,
+ "power": 1.2,
+ "erosion": 4,
+ "k": 0.05,
+ "talus": 1.6,
+ "trees": 0.02,
+ "forest": 0.6,
+ "snowline": 999,
+ "river": 0.01,
+ "floaters": 2.2,
+ "float_y": [
+  110,
+  210
+ ],
+ "desc": "grassy islands drifting high over a shallow sea"
+}

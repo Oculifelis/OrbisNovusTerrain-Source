@@ -1,0 +1,5 @@
+{
+  "blocks": ["minecraft:cut_sandstone", "minecraft:smooth_sandstone", "minecraft:sandstone", "minecraft:chiseled_sandstone",
+    "minecraft:cut_sandstone"],
+  "ground": ["minecraft:sand", "minecraft:sandstone"]
+}

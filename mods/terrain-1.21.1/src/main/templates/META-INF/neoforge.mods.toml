@@ -1,0 +1,35 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="${mod_license}"
+issueTrackerURL="https://www.curseforge.com/minecraft/mc-mods/orbis-novus-terrain/comments"
+
+[[mods]]
+modId="${mod_id}"
+version="${mod_version}"
+displayName="${mod_name}"
+displayURL="https://www.curseforge.com/minecraft/mc-mods/orbis-novus-terrain"
+authors="Oculifelis"
+description='''
+New world types for the Create World screen: rolling vales, alpine teeth, badland steps, island shoals, far spires,
+floating isles, an alien fungal reach, a cratered moon, a painted sculpture field, folded rock layers, tidal continents, shattered plates over lava, sinkhole karst, raised ribbon rivers, a giant bowl of a valley, Patchwork Earth, which mixes
+several of them region by region, and Custom Mix, which mixes any of them by the weights you set. Infinite and seeded, with eroded valleys and river networks, built on the game's
+own noise generator, so caves, ores, structures and other mods' features still generate. Every world type is
+datapack JSON, so packs can tune them or add their own.
+'''
+
+[[dependencies.${mod_id}]]
+    modId="neoforge"
+    type="required"
+    versionRange="[21.1.0,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.${mod_id}]]
+    modId="minecraft"
+    type="required"
+    versionRange="${minecraft_version_range}"
+    ordering="NONE"
+    side="BOTH"
+
+[[accessTransformers]]
+file="META-INF/accesstransformer.cfg"

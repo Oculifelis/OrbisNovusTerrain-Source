@@ -1,0 +1,32 @@
+{
+ "type": "minecraft:min",
+ "left": {
+  "type": "orbisnovus_terrain:engine",
+  "output": "density",
+  "seed": "orbisnovus_terrain:seed",
+  "preset": {
+   "scale": 230.0,
+   "octaves": 7.0,
+   "warp": 1.5,
+   "ridge": 0.85,
+   "base": 60.0,
+   "amp": 250.0,
+   "power": 1.05,
+   "erosion": 3.0,
+   "k": 0.05,
+   "talus": 2.2,
+   "trees": 0.012,
+   "forest": 0.35,
+   "snowline": 210.0,
+   "treeline": 190.0,
+   "river": 0.012,
+   "sea_level": 63.0,
+   "id": 4.0
+  }
+ },
+ "right": {
+  "type": "minecraft:mul",
+  "left": 5.0,
+  "right": "minecraft:overworld/caves/entrances"
+ }
+}

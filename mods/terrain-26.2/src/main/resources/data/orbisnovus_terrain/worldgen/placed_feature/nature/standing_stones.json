@@ -1,0 +1,11 @@
+{
+ "feature": "orbisnovus_terrain:nature/standing_stones",
+ "placement": [
+  {
+   "type": "minecraft:in_square"
+  },
+  {
+   "type": "minecraft:biome"
+  }
+ ]
+}

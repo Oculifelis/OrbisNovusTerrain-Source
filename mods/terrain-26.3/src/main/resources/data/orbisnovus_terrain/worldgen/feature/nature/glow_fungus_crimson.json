@@ -1,0 +1,48 @@
+{
+ "type": "orbisnovus_terrain:template",
+ "templates": [
+  {
+   "id": "orbisnovus_terrain:nature/glow_fungus_crimson/glow_fungus_crimson_0",
+   "ground": 1,
+   "weight": 1
+  },
+  {
+   "id": "orbisnovus_terrain:nature/glow_fungus_crimson/glow_fungus_crimson_1",
+   "ground": 1,
+   "weight": 1
+  },
+  {
+   "id": "orbisnovus_terrain:nature/glow_fungus_crimson/glow_fungus_crimson_2",
+   "ground": 1,
+   "weight": 1
+  },
+  {
+   "id": "orbisnovus_terrain:nature/glow_fungus_crimson/glow_fungus_crimson_3",
+   "ground": 1,
+   "weight": 1
+  },
+  {
+   "id": "orbisnovus_terrain:nature/glow_fungus_crimson/glow_fungus_crimson_4",
+   "ground": 1,
+   "weight": 1
+  },
+  {
+   "id": "orbisnovus_terrain:nature/glow_fungus_crimson/glow_fungus_crimson_5",
+   "ground": 1,
+   "weight": 1
+  },
+  {
+   "id": "orbisnovus_terrain:nature/glow_fungus_crimson/glow_fungus_crimson_6",
+   "ground": 1,
+   "weight": 1
+  },
+  {
+   "id": "orbisnovus_terrain:nature/glow_fungus_crimson/glow_fungus_crimson_7",
+   "ground": 1,
+   "weight": 1
+  }
+ ],
+ "mode": "surface",
+ "max_slope": 4,
+ "skirt": false
+}

@@ -1,0 +1,6 @@
+{
+ "type": "neoforge:add_features",
+ "biomes": "#orbisnovus_terrain:nature/redwood",
+ "features": "orbisnovus_terrain:nature/redwood",
+ "step": "vegetal_decoration"
+}

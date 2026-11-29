@@ -1,0 +1,6 @@
+{
+ "type": "neoforge:add_features",
+ "biomes": "#orbisnovus_terrain:nature/stumps",
+ "features": "orbisnovus_terrain:nature/stumps",
+ "step": "vegetal_decoration"
+}

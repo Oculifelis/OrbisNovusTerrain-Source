@@ -1,0 +1,11 @@
+{
+ "feature": "orbisnovus_terrain:nature/floating_rocks",
+ "placement": [
+  {
+   "type": "minecraft:in_square"
+  },
+  {
+   "type": "minecraft:biome"
+  }
+ ]
+}

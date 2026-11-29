@@ -1,0 +1,57 @@
+{
+ "type": "orbisnovus_terrain:template",
+ "config": {
+  "templates": [
+   {
+    "id": "orbisnovus_terrain:nature/arch/arch_0",
+    "ground": 6,
+    "weight": 1
+   },
+   {
+    "id": "orbisnovus_terrain:nature/arch/arch_1",
+    "ground": 6,
+    "weight": 1
+   },
+   {
+    "id": "orbisnovus_terrain:nature/arch/arch_2",
+    "ground": 6,
+    "weight": 1
+   },
+   {
+    "id": "orbisnovus_terrain:nature/arch/arch_3",
+    "ground": 6,
+    "weight": 1
+   },
+   {
+    "id": "orbisnovus_terrain:nature/arch/arch_4",
+    "ground": 6,
+    "weight": 1
+   },
+   {
+    "id": "orbisnovus_terrain:nature/arch/arch_5",
+    "ground": 6,
+    "weight": 1
+   },
+   {
+    "id": "orbisnovus_terrain:nature/arch/arch_6",
+    "ground": 6,
+    "weight": 1
+   },
+   {
+    "id": "orbisnovus_terrain:nature/arch/arch_7",
+    "ground": 5,
+    "weight": 1
+   },
+   {
+    "id": "orbisnovus_terrain:nature/arch/arch_8",
+    "ground": 6,
+    "weight": 1
+   }
+  ],
+  "mode": "surface",
+  "max_slope": 5,
+  "skirt": false,
+  "spacing": 10,
+  "clear": true
+ }
+}

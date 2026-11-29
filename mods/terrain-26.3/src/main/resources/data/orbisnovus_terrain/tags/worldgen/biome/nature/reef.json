@@ -1,0 +1,16 @@
+{
+ "values": [
+  {
+   "id": "minecraft:warm_ocean",
+   "required": false
+  },
+  {
+   "id": "minecraft:lukewarm_ocean",
+   "required": false
+  },
+  {
+   "id": "#c:is_tropical",
+   "required": false
+  }
+ ]
+}

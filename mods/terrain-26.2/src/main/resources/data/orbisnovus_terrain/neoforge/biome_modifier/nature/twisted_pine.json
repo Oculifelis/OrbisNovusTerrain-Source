@@ -1,0 +1,6 @@
+{
+ "type": "neoforge:add_features",
+ "biomes": "#orbisnovus_terrain:nature/twisted_pine",
+ "features": "orbisnovus_terrain:nature/twisted_pine",
+ "step": "vegetal_decoration"
+}

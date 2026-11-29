@@ -1,0 +1,6 @@
+{
+ "type": "neoforge:add_features",
+ "biomes": "#orbisnovus_terrain:nature/rocks_sandstone",
+ "features": "orbisnovus_terrain:nature/rocks_sandstone",
+ "step": "local_modifications"
+}

@@ -1,0 +1,50 @@
+{
+ "type": "orbisnovus_terrain:template",
+ "config": {
+  "templates": [
+   {
+    "id": "orbisnovus_terrain:nature/giant_red_mushroom/giant_red_mushroom_0",
+    "ground": 1,
+    "weight": 1
+   },
+   {
+    "id": "orbisnovus_terrain:nature/giant_red_mushroom/giant_red_mushroom_1",
+    "ground": 1,
+    "weight": 1
+   },
+   {
+    "id": "orbisnovus_terrain:nature/giant_red_mushroom/giant_red_mushroom_2",
+    "ground": 1,
+    "weight": 1
+   },
+   {
+    "id": "orbisnovus_terrain:nature/giant_red_mushroom/giant_red_mushroom_3",
+    "ground": 1,
+    "weight": 1
+   },
+   {
+    "id": "orbisnovus_terrain:nature/giant_red_mushroom/giant_red_mushroom_4",
+    "ground": 1,
+    "weight": 1
+   },
+   {
+    "id": "orbisnovus_terrain:nature/giant_red_mushroom/giant_red_mushroom_5",
+    "ground": 1,
+    "weight": 1
+   },
+   {
+    "id": "orbisnovus_terrain:nature/giant_red_mushroom/giant_red_mushroom_6",
+    "ground": 1,
+    "weight": 1
+   },
+   {
+    "id": "orbisnovus_terrain:nature/giant_red_mushroom/giant_red_mushroom_7",
+    "ground": 1,
+    "weight": 1
+   }
+  ],
+  "mode": "surface",
+  "max_slope": 4,
+  "skirt": false
+ }
+}

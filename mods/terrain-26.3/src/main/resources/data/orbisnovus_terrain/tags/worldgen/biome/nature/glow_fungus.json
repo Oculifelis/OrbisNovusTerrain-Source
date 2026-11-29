@@ -1,0 +1,20 @@
+{
+ "values": [
+  {
+   "id": "minecraft:mushroom_fields",
+   "required": false
+  },
+  {
+   "id": "#c:is_mushroom",
+   "required": false
+  },
+  {
+   "id": "#c:is_magical",
+   "required": false
+  },
+  {
+   "id": "minecraft:warped_forest",
+   "required": false
+  }
+ ]
+}

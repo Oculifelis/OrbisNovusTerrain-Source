@@ -1,0 +1,8 @@
+{
+ "type": "neoforge:add_features",
+ "biomes": "#orbisnovus_terrain:nature/cover_dry_grass",
+ "features": [
+  "orbisnovus_terrain:nature/cover_dry_grass_0"
+ ],
+ "step": "vegetal_decoration"
+}

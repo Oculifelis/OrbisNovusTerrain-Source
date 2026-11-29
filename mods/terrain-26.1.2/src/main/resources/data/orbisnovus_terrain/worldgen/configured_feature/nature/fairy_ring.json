@@ -1,0 +1,42 @@
+{
+ "type": "orbisnovus_terrain:template",
+ "config": {
+  "templates": [
+   {
+    "id": "orbisnovus_terrain:nature/fairy_ring/fairy_ring_0",
+    "ground": 0,
+    "weight": 1
+   },
+   {
+    "id": "orbisnovus_terrain:nature/fairy_ring/fairy_ring_1",
+    "ground": 0,
+    "weight": 1
+   },
+   {
+    "id": "orbisnovus_terrain:nature/fairy_ring/fairy_ring_2",
+    "ground": 0,
+    "weight": 1
+   },
+   {
+    "id": "orbisnovus_terrain:nature/fairy_ring/fairy_ring_3",
+    "ground": 0,
+    "weight": 1
+   },
+   {
+    "id": "orbisnovus_terrain:nature/fairy_ring/fairy_ring_4",
+    "ground": 0,
+    "weight": 1
+   },
+   {
+    "id": "orbisnovus_terrain:nature/fairy_ring/fairy_ring_5",
+    "ground": 0,
+    "weight": 1
+   }
+  ],
+  "mode": "surface",
+  "max_slope": 1,
+  "skirt": false,
+  "spacing": 8,
+  "clear": true
+ }
+}

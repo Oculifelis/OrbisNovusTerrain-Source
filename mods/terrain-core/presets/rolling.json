@@ -1,0 +1,17 @@
+{
+ "scale": 220,
+ "octaves": 6,
+ "warp": 0.25,
+ "ridge": 0.1,
+ "base": 58,
+ "amp": 70,
+ "power": 1.3,
+ "erosion": 8,
+ "k": 0.06,
+ "talus": 1.6,
+ "trees": 0.018,
+ "forest": 0.55,
+ "snowline": 999,
+ "river": 0.008,
+ "desc": "green rolling hills, forests and rivers"
+}

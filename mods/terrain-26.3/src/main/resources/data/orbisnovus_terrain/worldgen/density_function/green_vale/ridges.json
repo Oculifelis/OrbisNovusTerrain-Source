@@ -1,0 +1,23 @@
+{
+ "type": "orbisnovus_terrain:engine",
+ "output": "preset",
+ "seed": "orbisnovus_terrain:seed",
+ "preset": {
+  "scale": 220.0,
+  "octaves": 6.0,
+  "warp": 0.25,
+  "ridge": 0.1,
+  "base": 58.0,
+  "amp": 70.0,
+  "power": 1.3,
+  "erosion": 8.0,
+  "k": 0.06,
+  "talus": 1.6,
+  "trees": 0.018,
+  "forest": 0.55,
+  "snowline": 999.0,
+  "river": 0.008,
+  "sea_level": 63.0,
+  "id": 0.0
+ }
+}

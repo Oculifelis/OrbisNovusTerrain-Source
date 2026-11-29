@@ -1,0 +1,32 @@
+{
+ "values": [
+  {
+   "id": "#c:is_swamp",
+   "required": false
+  },
+  {
+   "id": "minecraft:pale_garden",
+   "required": false
+  },
+  {
+   "id": "minecraft:wooded_badlands",
+   "required": false
+  },
+  {
+   "id": "#c:is_dead",
+   "required": false
+  },
+  {
+   "id": "#c:is_wasteland",
+   "required": false
+  },
+  {
+   "id": "#c:is_spooky",
+   "required": false
+  },
+  {
+   "id": "#minecraft:is_savanna",
+   "required": false
+  }
+ ]
+}

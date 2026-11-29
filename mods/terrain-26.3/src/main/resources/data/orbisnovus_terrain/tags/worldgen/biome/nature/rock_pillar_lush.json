@@ -1,0 +1,16 @@
+{
+ "values": [
+  {
+   "id": "#minecraft:is_jungle",
+   "required": false
+  },
+  {
+   "id": "minecraft:lush_caves",
+   "required": false
+  },
+  {
+   "id": "minecraft:swamp",
+   "required": false
+  }
+ ]
+}

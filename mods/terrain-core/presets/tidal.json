@@ -1,0 +1,19 @@
+{
+ "scale": 240,
+ "octaves": 6,
+ "warp": 0.35,
+ "ridge": 0.1,
+ "base": 50,
+ "amp": 48,
+ "power": 1.6,
+ "erosion": 6,
+ "k": 0.05,
+ "talus": 1.6,
+ "islands": true,
+ "trees": 0.015,
+ "forest": 0.5,
+ "snowline": 999,
+ "river": 0.01,
+ "tide": 3,
+ "desc": "continents joined by wide tide flats that flood and drain"
+}

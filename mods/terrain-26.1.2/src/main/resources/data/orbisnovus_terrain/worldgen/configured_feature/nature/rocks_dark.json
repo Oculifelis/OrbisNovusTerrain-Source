@@ -1,0 +1,71 @@
+{
+ "type": "orbisnovus_terrain:template",
+ "config": {
+  "templates": [
+   {
+    "id": "orbisnovus_terrain:nature/rocks_dark/rocks_dark_0",
+    "ground": 1,
+    "weight": 1
+   },
+   {
+    "id": "orbisnovus_terrain:nature/rocks_dark/rocks_dark_1",
+    "ground": 0,
+    "weight": 1
+   },
+   {
+    "id": "orbisnovus_terrain:nature/rocks_dark/rocks_dark_2",
+    "ground": 0,
+    "weight": 1
+   },
+   {
+    "id": "orbisnovus_terrain:nature/rocks_dark/rocks_dark_3",
+    "ground": 1,
+    "weight": 1
+   },
+   {
+    "id": "orbisnovus_terrain:nature/rocks_dark/rocks_dark_4",
+    "ground": 1,
+    "weight": 1
+   },
+   {
+    "id": "orbisnovus_terrain:nature/rocks_dark/rocks_dark_5",
+    "ground": 0,
+    "weight": 1
+   },
+   {
+    "id": "orbisnovus_terrain:nature/rocks_dark/rocks_dark_6",
+    "ground": 1,
+    "weight": 1
+   },
+   {
+    "id": "orbisnovus_terrain:nature/rocks_dark/rocks_dark_7",
+    "ground": 0,
+    "weight": 1
+   },
+   {
+    "id": "orbisnovus_terrain:nature/rocks_dark/rocks_dark_8",
+    "ground": 0,
+    "weight": 1
+   },
+   {
+    "id": "orbisnovus_terrain:nature/rocks_dark/rocks_dark_9",
+    "ground": 0,
+    "weight": 1
+   },
+   {
+    "id": "orbisnovus_terrain:nature/rocks_dark/rocks_dark_10",
+    "ground": 0,
+    "weight": 1
+   },
+   {
+    "id": "orbisnovus_terrain:nature/rocks_dark/rocks_dark_11",
+    "ground": 1,
+    "weight": 1
+   }
+  ],
+  "mode": "surface",
+  "max_slope": 4,
+  "skirt": false,
+  "clear": true
+ }
+}

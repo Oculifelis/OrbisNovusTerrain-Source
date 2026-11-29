@@ -1,0 +1,8 @@
+{
+ "type": "neoforge:add_features",
+ "biomes": "#orbisnovus_terrain:nature/cover_leaf_litter",
+ "features": [
+  "orbisnovus_terrain:nature/cover_leaf_litter_0"
+ ],
+ "step": "vegetal_decoration"
+}

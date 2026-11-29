@@ -1,0 +1,6 @@
+{
+ "type": "neoforge:add_features",
+ "biomes": "#orbisnovus_terrain:nature/standing_stones",
+ "features": "orbisnovus_terrain:nature/standing_stones",
+ "step": "surface_structures"
+}

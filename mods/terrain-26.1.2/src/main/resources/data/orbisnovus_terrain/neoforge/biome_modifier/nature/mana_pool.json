@@ -1,0 +1,6 @@
+{
+ "type": "neoforge:add_features",
+ "biomes": "#orbisnovus_terrain:nature/mana_pool",
+ "features": "orbisnovus_terrain:nature/mana_pool",
+ "step": "local_modifications"
+}

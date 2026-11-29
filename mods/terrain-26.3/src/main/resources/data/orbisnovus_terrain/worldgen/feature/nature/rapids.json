@@ -1,0 +1,40 @@
+{
+ "type": "orbisnovus_terrain:template",
+ "templates": [
+  {
+   "id": "orbisnovus_terrain:nature/rapids/rapids_0",
+   "ground": 0,
+   "weight": 1
+  },
+  {
+   "id": "orbisnovus_terrain:nature/rapids/rapids_1",
+   "ground": 0,
+   "weight": 1
+  },
+  {
+   "id": "orbisnovus_terrain:nature/rapids/rapids_2",
+   "ground": 0,
+   "weight": 1
+  },
+  {
+   "id": "orbisnovus_terrain:nature/rapids/rapids_3",
+   "ground": 0,
+   "weight": 1
+  },
+  {
+   "id": "orbisnovus_terrain:nature/rapids/rapids_4",
+   "ground": 0,
+   "weight": 1
+  },
+  {
+   "id": "orbisnovus_terrain:nature/rapids/rapids_5",
+   "ground": 0,
+   "weight": 1
+  }
+ ],
+ "mode": "floor",
+ "max_slope": 3,
+ "skirt": false,
+ "min_depth": 1,
+ "max_depth": 4
+}

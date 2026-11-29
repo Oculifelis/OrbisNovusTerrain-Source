@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "minVersion": "0.8.5",
+  "package": "com.orbisnovus.terrain.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "TerrainSlabsFluidMixin"
+  ],
+  "client": [],
+  "server": [],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}

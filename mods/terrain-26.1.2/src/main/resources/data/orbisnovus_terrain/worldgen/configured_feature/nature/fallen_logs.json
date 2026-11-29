@@ -1,0 +1,61 @@
+{
+ "type": "orbisnovus_terrain:template",
+ "config": {
+  "templates": [
+   {
+    "id": "orbisnovus_terrain:nature/fallen_logs/fallen_logs_0",
+    "ground": 0,
+    "weight": 1
+   },
+   {
+    "id": "orbisnovus_terrain:nature/fallen_logs/fallen_logs_1",
+    "ground": 0,
+    "weight": 1
+   },
+   {
+    "id": "orbisnovus_terrain:nature/fallen_logs/fallen_logs_2",
+    "ground": 0,
+    "weight": 1
+   },
+   {
+    "id": "orbisnovus_terrain:nature/fallen_logs/fallen_logs_3",
+    "ground": 0,
+    "weight": 1
+   },
+   {
+    "id": "orbisnovus_terrain:nature/fallen_logs/fallen_logs_4",
+    "ground": 1,
+    "weight": 1
+   },
+   {
+    "id": "orbisnovus_terrain:nature/fallen_logs/fallen_logs_5",
+    "ground": 0,
+    "weight": 1
+   },
+   {
+    "id": "orbisnovus_terrain:nature/fallen_logs/fallen_logs_6",
+    "ground": 0,
+    "weight": 1
+   },
+   {
+    "id": "orbisnovus_terrain:nature/fallen_logs/fallen_logs_7",
+    "ground": 0,
+    "weight": 1
+   },
+   {
+    "id": "orbisnovus_terrain:nature/fallen_logs/fallen_logs_8",
+    "ground": 1,
+    "weight": 1
+   },
+   {
+    "id": "orbisnovus_terrain:nature/fallen_logs/fallen_logs_9",
+    "ground": 1,
+    "weight": 1
+   }
+  ],
+  "mode": "surface",
+  "max_slope": 1,
+  "skirt": false,
+  "clear": true
+ }
+}

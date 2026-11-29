@@ -1,0 +1,6 @@
+{
+ "type": "neoforge:add_features",
+ "biomes": "#orbisnovus_terrain:nature/waterfall",
+ "features": "orbisnovus_terrain:nature/waterfall",
+ "step": "local_modifications"
+}

@@ -1,0 +1,42 @@
+{
+ "type": "orbisnovus_terrain:template",
+ "config": {
+  "templates": [
+   {
+    "id": "orbisnovus_terrain:nature/floating_rocks/floating_rocks_0",
+    "ground": 0,
+    "weight": 1
+   },
+   {
+    "id": "orbisnovus_terrain:nature/floating_rocks/floating_rocks_1",
+    "ground": 0,
+    "weight": 1
+   },
+   {
+    "id": "orbisnovus_terrain:nature/floating_rocks/floating_rocks_2",
+    "ground": 0,
+    "weight": 1
+   },
+   {
+    "id": "orbisnovus_terrain:nature/floating_rocks/floating_rocks_3",
+    "ground": 0,
+    "weight": 1
+   },
+   {
+    "id": "orbisnovus_terrain:nature/floating_rocks/floating_rocks_4",
+    "ground": 0,
+    "weight": 1
+   },
+   {
+    "id": "orbisnovus_terrain:nature/floating_rocks/floating_rocks_5",
+    "ground": 0,
+    "weight": 1
+   }
+  ],
+  "mode": "surface",
+  "max_slope": 20,
+  "skirt": false,
+  "spacing": 10,
+  "clear": true
+ }
+}

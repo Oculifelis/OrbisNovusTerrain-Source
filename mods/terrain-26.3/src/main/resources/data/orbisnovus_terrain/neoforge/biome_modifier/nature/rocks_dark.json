@@ -1,0 +1,6 @@
+{
+ "type": "neoforge:add_features",
+ "biomes": "#orbisnovus_terrain:nature/rocks_dark",
+ "features": "orbisnovus_terrain:nature/rocks_dark",
+ "step": "local_modifications"
+}

@@ -1,0 +1,6 @@
+{
+ "type": "neoforge:add_features",
+ "biomes": "#orbisnovus_terrain:nature/rock_pillar",
+ "features": "orbisnovus_terrain:nature/rock_pillar",
+ "step": "local_modifications"
+}

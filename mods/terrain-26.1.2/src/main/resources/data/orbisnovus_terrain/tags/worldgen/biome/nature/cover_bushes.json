@@ -1,0 +1,16 @@
+{
+ "values": [
+  {
+   "id": "#c:is_plains",
+   "required": false
+  },
+  {
+   "id": "#minecraft:is_forest",
+   "required": false
+  },
+  {
+   "id": "minecraft:meadow",
+   "required": false
+  }
+ ]
+}

@@ -1,0 +1,8 @@
+{
+ "type": "neoforge:add_features",
+ "biomes": "#orbisnovus_terrain:nature/cover_fireflies",
+ "features": [
+  "orbisnovus_terrain:nature/cover_fireflies_0"
+ ],
+ "step": "vegetal_decoration"
+}

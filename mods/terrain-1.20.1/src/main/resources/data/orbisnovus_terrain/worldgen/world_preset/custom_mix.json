@@ -1,0 +1,9465 @@
+{
+ "dimensions": {
+  "minecraft:overworld": {
+   "type": "minecraft:overworld",
+   "generator": {
+    "type": "orbisnovus_terrain:engine",
+    "settings": "orbisnovus_terrain:custom_mix",
+    "biome_source": {
+     "type": "orbisnovus_terrain:terrain",
+     "sea_level": 63,
+     "rules": [
+      {
+       "biome": "minecraft:snowy_taiga",
+       "temperature": [
+        -99,
+        -9
+       ],
+       "humidity": [
+        0,
+        9
+       ],
+       "depth": [
+        -999,
+        -24
+       ],
+       "preset": [
+        -0.5,
+        0.5
+       ]
+      },
+      {
+       "biome": "minecraft:snowy_plains",
+       "temperature": [
+        -99,
+        -9
+       ],
+       "depth": [
+        -999,
+        -24
+       ],
+       "preset": [
+        -0.5,
+        0.5
+       ]
+      },
+      {
+       "biome": "minecraft:jungle",
+       "temperature": [
+        9,
+        99
+       ],
+       "humidity": [
+        0.3,
+        9
+       ],
+       "depth": [
+        -999,
+        -24
+       ],
+       "preset": [
+        -0.5,
+        0.5
+       ]
+      },
+      {
+       "biome": "minecraft:desert",
+       "temperature": [
+        9,
+        99
+       ],
+       "humidity": [
+        -9,
+        -0.2
+       ],
+       "depth": [
+        -999,
+        -24
+       ],
+       "preset": [
+        -0.5,
+        0.5
+       ]
+      },
+      {
+       "biome": "minecraft:savanna",
+       "temperature": [
+        9,
+        99
+       ],
+       "depth": [
+        -999,
+        -24
+       ],
+       "preset": [
+        -0.5,
+        0.5
+       ]
+      },
+      {
+       "biome": "#minecraft:is_taiga",
+       "require": [
+        "#minecraft:is_overworld"
+       ],
+       "patch": 384,
+       "exclude": [
+        "#c:is_cave",
+        "#c:is_underground",
+        "#minecraft:is_ocean",
+        "#minecraft:is_deep_ocean",
+        "#minecraft:is_river",
+        "#minecraft:is_beach",
+        "#c:is_mushroom",
+        "#minecraft:is_nether",
+        "#minecraft:is_end",
+        "#c:is_void",
+        "#c:is_hot"
+       ],
+       "temperature": [
+        -9,
+        -0.3
+       ],
+       "depth": [
+        -999,
+        -24
+       ],
+       "preset": [
+        -0.5,
+        0.5
+       ]
+      },
+      {
+       "biome": "#minecraft:is_forest",
+       "require": [
+        "#minecraft:is_overworld"
+       ],
+       "patch": 384,
+       "exclude": [
+        "#c:is_cave",
+        "#c:is_underground",
+        "#minecraft:is_ocean",
+        "#minecraft:is_deep_ocean",
+        "#minecraft:is_river",
+        "#minecraft:is_beach",
+        "#c:is_mushroom",
+        "#minecraft:is_nether",
+        "#minecraft:is_end",
+        "#c:is_void",
+        "#c:is_hot",
+        "#c:is_cold",
+        "#c:is_snowy",
+        "#minecraft:is_jungle",
+        "#minecraft:is_badlands",
+        "#minecraft:is_taiga"
+       ],
+       "humidity": [
+        0.0,
+        9
+       ],
+       "depth": [
+        -999,
+        -24
+       ],
+       "preset": [
+        -0.5,
+        0.5
+       ]
+      },
+      {
+       "biome": "#c:is_plains",
+       "require": [
+        "#minecraft:is_overworld"
+       ],
+       "patch": 384,
+       "exclude": [
+        "#c:is_cave",
+        "#c:is_underground",
+        "#minecraft:is_ocean",
+        "#minecraft:is_deep_ocean",
+        "#minecraft:is_river",
+        "#minecraft:is_beach",
+        "#c:is_mushroom",
+        "#minecraft:is_nether",
+        "#minecraft:is_end",
+        "#c:is_void",
+        "#c:is_hot",
+        "#c:is_cold",
+        "#c:is_snowy",
+        "#minecraft:is_jungle",
+        "#minecraft:is_badlands",
+        "#c:is_desert",
+        "#minecraft:is_savanna"
+       ],
+       "depth": [
+        -999,
+        -24
+       ],
+       "preset": [
+        -0.5,
+        0.5
+       ]
+      },
+      {
+       "biome": "minecraft:plains",
+       "depth": [
+        -999,
+        -24
+       ],
+       "preset": [
+        -0.5,
+        0.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        108,
+        128
+       ],
+       "depth": [
+        148,
+        9999
+       ],
+       "preset": [
+        -0.5,
+        0.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        128,
+        148
+       ],
+       "depth": [
+        168,
+        9999
+       ],
+       "preset": [
+        -0.5,
+        0.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        148,
+        168
+       ],
+       "depth": [
+        188,
+        9999
+       ],
+       "preset": [
+        -0.5,
+        0.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        168,
+        188
+       ],
+       "depth": [
+        208,
+        9999
+       ],
+       "preset": [
+        -0.5,
+        0.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        188,
+        208
+       ],
+       "depth": [
+        228,
+        9999
+       ],
+       "preset": [
+        -0.5,
+        0.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        208,
+        228
+       ],
+       "depth": [
+        248,
+        9999
+       ],
+       "preset": [
+        -0.5,
+        0.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        228,
+        248
+       ],
+       "depth": [
+        268,
+        9999
+       ],
+       "preset": [
+        -0.5,
+        0.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        248,
+        268
+       ],
+       "depth": [
+        288,
+        9999
+       ],
+       "preset": [
+        -0.5,
+        0.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        268,
+        288
+       ],
+       "depth": [
+        308,
+        9999
+       ],
+       "preset": [
+        -0.5,
+        0.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        288,
+        308
+       ],
+       "depth": [
+        328,
+        9999
+       ],
+       "preset": [
+        -0.5,
+        0.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        308,
+        328
+       ],
+       "depth": [
+        348,
+        9999
+       ],
+       "preset": [
+        -0.5,
+        0.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        328,
+        348
+       ],
+       "depth": [
+        368,
+        9999
+       ],
+       "preset": [
+        -0.5,
+        0.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        348,
+        368
+       ],
+       "depth": [
+        388,
+        9999
+       ],
+       "preset": [
+        -0.5,
+        0.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        368,
+        388
+       ],
+       "depth": [
+        408,
+        9999
+       ],
+       "preset": [
+        -0.5,
+        0.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        388,
+        408
+       ],
+       "depth": [
+        428,
+        9999
+       ],
+       "preset": [
+        -0.5,
+        0.5
+       ]
+      },
+      {
+       "biome": "#c:is_cave",
+       "require": [
+        "#minecraft:is_overworld"
+       ],
+       "patch": 256,
+       "exclude": [
+        "#minecraft:is_nether",
+        "#minecraft:is_end",
+        "minecraft:deep_dark"
+       ],
+       "depth": [
+        32,
+        999
+       ],
+       "preset": [
+        -0.5,
+        0.5
+       ]
+      },
+      {
+       "biome": "minecraft:frozen_river",
+       "river": [
+        0,
+        0.6
+       ],
+       "above_sea": [
+        -12,
+        4
+       ],
+       "temperature": [
+        -99,
+        -9
+       ],
+       "preset": [
+        -0.5,
+        0.5
+       ]
+      },
+      {
+       "biome": "minecraft:river",
+       "river": [
+        0,
+        0.6
+       ],
+       "above_sea": [
+        -12,
+        4
+       ],
+       "preset": [
+        -0.5,
+        0.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_frozen_ocean",
+       "above_sea": [
+        -999,
+        -12
+       ],
+       "temperature": [
+        -99,
+        -9
+       ],
+       "preset": [
+        -0.5,
+        0.5
+       ]
+      },
+      {
+       "biome": "minecraft:frozen_ocean",
+       "above_sea": [
+        -999,
+        0
+       ],
+       "temperature": [
+        -99,
+        -9
+       ],
+       "preset": [
+        -0.5,
+        0.5
+       ]
+      },
+      {
+       "biome": "minecraft:warm_ocean",
+       "above_sea": [
+        -999,
+        0
+       ],
+       "temperature": [
+        9,
+        99
+       ],
+       "preset": [
+        -0.5,
+        0.5
+       ]
+      },
+      {
+       "biome": "minecraft:snowy_beach",
+       "above_sea": [
+        0,
+        3
+       ],
+       "river": [
+        0.95,
+        9
+       ],
+       "temperature": [
+        -99,
+        -9
+       ],
+       "preset": [
+        -0.5,
+        0.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_cold_ocean",
+       "above_sea": [
+        -999,
+        -12
+       ],
+       "temperature": [
+        -9,
+        -0.4
+       ],
+       "preset": [
+        -0.5,
+        0.5
+       ]
+      },
+      {
+       "biome": "minecraft:cold_ocean",
+       "above_sea": [
+        -999,
+        0
+       ],
+       "temperature": [
+        -9,
+        -0.4
+       ],
+       "preset": [
+        -0.5,
+        0.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_ocean",
+       "above_sea": [
+        -999,
+        -12
+       ],
+       "preset": [
+        -0.5,
+        0.5
+       ]
+      },
+      {
+       "biome": "minecraft:ocean",
+       "above_sea": [
+        -999,
+        0
+       ],
+       "preset": [
+        -0.5,
+        0.5
+       ]
+      },
+      {
+       "biome": "minecraft:mushroom_fields",
+       "above_sea": [
+        0,
+        12
+       ],
+       "humidity": [
+        0.5,
+        9
+       ],
+       "temperature": [
+        -0.55,
+        0.55
+       ],
+       "river": [
+        0.95,
+        9
+       ],
+       "preset": [
+        -0.5,
+        0.5
+       ]
+      },
+      {
+       "biome": "minecraft:beach",
+       "above_sea": [
+        0,
+        3
+       ],
+       "river": [
+        0.95,
+        9
+       ],
+       "preset": [
+        -0.5,
+        0.5
+       ]
+      },
+      {
+       "biome": "minecraft:snowy_taiga",
+       "temperature": [
+        -99,
+        -9
+       ],
+       "humidity": [
+        0,
+        9
+       ],
+       "preset": [
+        -0.5,
+        0.5
+       ]
+      },
+      {
+       "biome": "minecraft:snowy_plains",
+       "temperature": [
+        -99,
+        -9
+       ],
+       "preset": [
+        -0.5,
+        0.5
+       ]
+      },
+      {
+       "biome": "minecraft:jungle",
+       "temperature": [
+        9,
+        99
+       ],
+       "humidity": [
+        0.3,
+        9
+       ],
+       "preset": [
+        -0.5,
+        0.5
+       ]
+      },
+      {
+       "biome": "minecraft:desert",
+       "temperature": [
+        9,
+        99
+       ],
+       "humidity": [
+        -9,
+        -0.2
+       ],
+       "preset": [
+        -0.5,
+        0.5
+       ]
+      },
+      {
+       "biome": "minecraft:savanna",
+       "temperature": [
+        9,
+        99
+       ],
+       "preset": [
+        -0.5,
+        0.5
+       ]
+      },
+      {
+       "biome": "#minecraft:is_taiga",
+       "require": [
+        "#minecraft:is_overworld"
+       ],
+       "patch": 384,
+       "exclude": [
+        "#c:is_cave",
+        "#c:is_underground",
+        "#minecraft:is_ocean",
+        "#minecraft:is_deep_ocean",
+        "#minecraft:is_river",
+        "#minecraft:is_beach",
+        "#c:is_mushroom",
+        "#minecraft:is_nether",
+        "#minecraft:is_end",
+        "#c:is_void",
+        "#c:is_hot"
+       ],
+       "temperature": [
+        -9,
+        -0.3
+       ],
+       "preset": [
+        -0.5,
+        0.5
+       ]
+      },
+      {
+       "biome": "minecraft:meadow",
+       "height": [
+        118,
+        999
+       ],
+       "humidity": [
+        -9,
+        0.1
+       ],
+       "preset": [
+        -0.5,
+        0.5
+       ]
+      },
+      {
+       "biome": "#c:is_swamp",
+       "require": [
+        "#minecraft:is_overworld"
+       ],
+       "patch": 384,
+       "exclude": [
+        "#c:is_cave",
+        "#c:is_underground",
+        "#minecraft:is_ocean",
+        "#minecraft:is_deep_ocean",
+        "#minecraft:is_river",
+        "#minecraft:is_beach",
+        "#c:is_mushroom",
+        "#minecraft:is_nether",
+        "#minecraft:is_end",
+        "#c:is_void",
+        "#c:is_hot"
+       ],
+       "humidity": [
+        0.55,
+        9
+       ],
+       "height": [
+        -999,
+        77
+       ],
+       "preset": [
+        -0.5,
+        0.5
+       ]
+      },
+      {
+       "biome": "#minecraft:is_forest",
+       "require": [
+        "#minecraft:is_overworld"
+       ],
+       "patch": 384,
+       "exclude": [
+        "#c:is_cave",
+        "#c:is_underground",
+        "#minecraft:is_ocean",
+        "#minecraft:is_deep_ocean",
+        "#minecraft:is_river",
+        "#minecraft:is_beach",
+        "#c:is_mushroom",
+        "#minecraft:is_nether",
+        "#minecraft:is_end",
+        "#c:is_void",
+        "#c:is_hot",
+        "#c:is_cold",
+        "#c:is_snowy",
+        "#minecraft:is_jungle",
+        "#minecraft:is_badlands",
+        "#minecraft:is_taiga"
+       ],
+       "humidity": [
+        0.0,
+        9
+       ],
+       "preset": [
+        -0.5,
+        0.5
+       ]
+      },
+      {
+       "biome": "#c:is_plains",
+       "require": [
+        "#minecraft:is_overworld"
+       ],
+       "patch": 384,
+       "exclude": [
+        "#c:is_cave",
+        "#c:is_underground",
+        "#minecraft:is_ocean",
+        "#minecraft:is_deep_ocean",
+        "#minecraft:is_river",
+        "#minecraft:is_beach",
+        "#c:is_mushroom",
+        "#minecraft:is_nether",
+        "#minecraft:is_end",
+        "#c:is_void",
+        "#c:is_hot",
+        "#c:is_cold",
+        "#c:is_snowy",
+        "#minecraft:is_jungle",
+        "#minecraft:is_badlands",
+        "#c:is_desert",
+        "#minecraft:is_savanna"
+       ],
+       "preset": [
+        -0.5,
+        0.5
+       ]
+      },
+      {
+       "biome": "minecraft:plains",
+       "preset": [
+        -0.5,
+        0.5
+       ]
+      },
+      {
+       "biome": "minecraft:snowy_taiga",
+       "temperature": [
+        -99,
+        -9
+       ],
+       "humidity": [
+        0,
+        9
+       ],
+       "depth": [
+        -999,
+        -24
+       ],
+       "preset": [
+        0.5,
+        1.5
+       ]
+      },
+      {
+       "biome": "minecraft:snowy_plains",
+       "temperature": [
+        -99,
+        -9
+       ],
+       "depth": [
+        -999,
+        -24
+       ],
+       "preset": [
+        0.5,
+        1.5
+       ]
+      },
+      {
+       "biome": "minecraft:jungle",
+       "temperature": [
+        9,
+        99
+       ],
+       "humidity": [
+        0.3,
+        9
+       ],
+       "depth": [
+        -999,
+        -24
+       ],
+       "preset": [
+        0.5,
+        1.5
+       ]
+      },
+      {
+       "biome": "minecraft:desert",
+       "temperature": [
+        9,
+        99
+       ],
+       "humidity": [
+        -9,
+        -0.2
+       ],
+       "depth": [
+        -999,
+        -24
+       ],
+       "preset": [
+        0.5,
+        1.5
+       ]
+      },
+      {
+       "biome": "minecraft:savanna",
+       "temperature": [
+        9,
+        99
+       ],
+       "depth": [
+        -999,
+        -24
+       ],
+       "preset": [
+        0.5,
+        1.5
+       ]
+      },
+      {
+       "biome": "#minecraft:is_taiga",
+       "require": [
+        "#minecraft:is_overworld"
+       ],
+       "patch": 384,
+       "exclude": [
+        "#c:is_cave",
+        "#c:is_underground",
+        "#minecraft:is_ocean",
+        "#minecraft:is_deep_ocean",
+        "#minecraft:is_river",
+        "#minecraft:is_beach",
+        "#c:is_mushroom",
+        "#minecraft:is_nether",
+        "#minecraft:is_end",
+        "#c:is_void",
+        "#c:is_hot"
+       ],
+       "temperature": [
+        -9,
+        -0.3
+       ],
+       "depth": [
+        -999,
+        -24
+       ],
+       "preset": [
+        0.5,
+        1.5
+       ]
+      },
+      {
+       "biome": "#minecraft:is_forest",
+       "require": [
+        "#minecraft:is_overworld"
+       ],
+       "patch": 384,
+       "exclude": [
+        "#c:is_cave",
+        "#c:is_underground",
+        "#minecraft:is_ocean",
+        "#minecraft:is_deep_ocean",
+        "#minecraft:is_river",
+        "#minecraft:is_beach",
+        "#c:is_mushroom",
+        "#minecraft:is_nether",
+        "#minecraft:is_end",
+        "#c:is_void",
+        "#c:is_hot",
+        "#c:is_cold",
+        "#c:is_snowy",
+        "#minecraft:is_jungle",
+        "#minecraft:is_badlands",
+        "#minecraft:is_taiga"
+       ],
+       "humidity": [
+        0.0,
+        9
+       ],
+       "depth": [
+        -999,
+        -24
+       ],
+       "preset": [
+        0.5,
+        1.5
+       ]
+      },
+      {
+       "biome": "#c:is_plains",
+       "require": [
+        "#minecraft:is_overworld"
+       ],
+       "patch": 384,
+       "exclude": [
+        "#c:is_cave",
+        "#c:is_underground",
+        "#minecraft:is_ocean",
+        "#minecraft:is_deep_ocean",
+        "#minecraft:is_river",
+        "#minecraft:is_beach",
+        "#c:is_mushroom",
+        "#minecraft:is_nether",
+        "#minecraft:is_end",
+        "#c:is_void",
+        "#c:is_hot",
+        "#c:is_cold",
+        "#c:is_snowy",
+        "#minecraft:is_jungle",
+        "#minecraft:is_badlands",
+        "#c:is_desert",
+        "#minecraft:is_savanna"
+       ],
+       "depth": [
+        -999,
+        -24
+       ],
+       "preset": [
+        0.5,
+        1.5
+       ]
+      },
+      {
+       "biome": "minecraft:plains",
+       "depth": [
+        -999,
+        -24
+       ],
+       "preset": [
+        0.5,
+        1.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        108,
+        128
+       ],
+       "depth": [
+        148,
+        9999
+       ],
+       "preset": [
+        0.5,
+        1.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        128,
+        148
+       ],
+       "depth": [
+        168,
+        9999
+       ],
+       "preset": [
+        0.5,
+        1.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        148,
+        168
+       ],
+       "depth": [
+        188,
+        9999
+       ],
+       "preset": [
+        0.5,
+        1.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        168,
+        188
+       ],
+       "depth": [
+        208,
+        9999
+       ],
+       "preset": [
+        0.5,
+        1.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        188,
+        208
+       ],
+       "depth": [
+        228,
+        9999
+       ],
+       "preset": [
+        0.5,
+        1.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        208,
+        228
+       ],
+       "depth": [
+        248,
+        9999
+       ],
+       "preset": [
+        0.5,
+        1.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        228,
+        248
+       ],
+       "depth": [
+        268,
+        9999
+       ],
+       "preset": [
+        0.5,
+        1.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        248,
+        268
+       ],
+       "depth": [
+        288,
+        9999
+       ],
+       "preset": [
+        0.5,
+        1.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        268,
+        288
+       ],
+       "depth": [
+        308,
+        9999
+       ],
+       "preset": [
+        0.5,
+        1.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        288,
+        308
+       ],
+       "depth": [
+        328,
+        9999
+       ],
+       "preset": [
+        0.5,
+        1.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        308,
+        328
+       ],
+       "depth": [
+        348,
+        9999
+       ],
+       "preset": [
+        0.5,
+        1.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        328,
+        348
+       ],
+       "depth": [
+        368,
+        9999
+       ],
+       "preset": [
+        0.5,
+        1.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        348,
+        368
+       ],
+       "depth": [
+        388,
+        9999
+       ],
+       "preset": [
+        0.5,
+        1.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        368,
+        388
+       ],
+       "depth": [
+        408,
+        9999
+       ],
+       "preset": [
+        0.5,
+        1.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        388,
+        408
+       ],
+       "depth": [
+        428,
+        9999
+       ],
+       "preset": [
+        0.5,
+        1.5
+       ]
+      },
+      {
+       "biome": "#c:is_cave",
+       "require": [
+        "#minecraft:is_overworld"
+       ],
+       "patch": 256,
+       "exclude": [
+        "#minecraft:is_nether",
+        "#minecraft:is_end",
+        "minecraft:deep_dark"
+       ],
+       "depth": [
+        32,
+        999
+       ],
+       "preset": [
+        0.5,
+        1.5
+       ]
+      },
+      {
+       "biome": "minecraft:frozen_river",
+       "river": [
+        0,
+        0.6
+       ],
+       "above_sea": [
+        -12,
+        4
+       ],
+       "temperature": [
+        -99,
+        -9
+       ],
+       "preset": [
+        0.5,
+        1.5
+       ]
+      },
+      {
+       "biome": "minecraft:river",
+       "river": [
+        0,
+        0.6
+       ],
+       "above_sea": [
+        -12,
+        4
+       ],
+       "preset": [
+        0.5,
+        1.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_frozen_ocean",
+       "above_sea": [
+        -999,
+        -12
+       ],
+       "temperature": [
+        -99,
+        -9
+       ],
+       "preset": [
+        0.5,
+        1.5
+       ]
+      },
+      {
+       "biome": "minecraft:frozen_ocean",
+       "above_sea": [
+        -999,
+        0
+       ],
+       "temperature": [
+        -99,
+        -9
+       ],
+       "preset": [
+        0.5,
+        1.5
+       ]
+      },
+      {
+       "biome": "minecraft:warm_ocean",
+       "above_sea": [
+        -999,
+        0
+       ],
+       "temperature": [
+        9,
+        99
+       ],
+       "preset": [
+        0.5,
+        1.5
+       ]
+      },
+      {
+       "biome": "minecraft:snowy_beach",
+       "above_sea": [
+        0,
+        3
+       ],
+       "river": [
+        0.95,
+        9
+       ],
+       "temperature": [
+        -99,
+        -9
+       ],
+       "preset": [
+        0.5,
+        1.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_cold_ocean",
+       "above_sea": [
+        -999,
+        -12
+       ],
+       "temperature": [
+        -9,
+        -0.4
+       ],
+       "preset": [
+        0.5,
+        1.5
+       ]
+      },
+      {
+       "biome": "minecraft:cold_ocean",
+       "above_sea": [
+        -999,
+        0
+       ],
+       "temperature": [
+        -9,
+        -0.4
+       ],
+       "preset": [
+        0.5,
+        1.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_ocean",
+       "above_sea": [
+        -999,
+        -12
+       ],
+       "preset": [
+        0.5,
+        1.5
+       ]
+      },
+      {
+       "biome": "minecraft:ocean",
+       "above_sea": [
+        -999,
+        0
+       ],
+       "preset": [
+        0.5,
+        1.5
+       ]
+      },
+      {
+       "biome": "minecraft:mushroom_fields",
+       "above_sea": [
+        0,
+        12
+       ],
+       "humidity": [
+        0.5,
+        9
+       ],
+       "temperature": [
+        -0.55,
+        0.55
+       ],
+       "river": [
+        0.95,
+        9
+       ],
+       "preset": [
+        0.5,
+        1.5
+       ]
+      },
+      {
+       "biome": "minecraft:beach",
+       "above_sea": [
+        0,
+        3
+       ],
+       "river": [
+        0.95,
+        9
+       ],
+       "preset": [
+        0.5,
+        1.5
+       ]
+      },
+      {
+       "biome": "minecraft:frozen_peaks",
+       "height": [
+        185,
+        999
+       ],
+       "preset": [
+        0.5,
+        1.5
+       ]
+      },
+      {
+       "biome": "minecraft:snowy_slopes",
+       "height": [
+        150,
+        999
+       ],
+       "preset": [
+        0.5,
+        1.5
+       ]
+      },
+      {
+       "biome": "minecraft:windswept_hills",
+       "height": [
+        135,
+        999
+       ],
+       "preset": [
+        0.5,
+        1.5
+       ]
+      },
+      {
+       "biome": "minecraft:snowy_taiga",
+       "temperature": [
+        -99,
+        -9
+       ],
+       "humidity": [
+        0,
+        9
+       ],
+       "preset": [
+        0.5,
+        1.5
+       ]
+      },
+      {
+       "biome": "minecraft:snowy_plains",
+       "temperature": [
+        -99,
+        -9
+       ],
+       "preset": [
+        0.5,
+        1.5
+       ]
+      },
+      {
+       "biome": "minecraft:jungle",
+       "temperature": [
+        9,
+        99
+       ],
+       "humidity": [
+        0.3,
+        9
+       ],
+       "preset": [
+        0.5,
+        1.5
+       ]
+      },
+      {
+       "biome": "minecraft:desert",
+       "temperature": [
+        9,
+        99
+       ],
+       "humidity": [
+        -9,
+        -0.2
+       ],
+       "preset": [
+        0.5,
+        1.5
+       ]
+      },
+      {
+       "biome": "minecraft:savanna",
+       "temperature": [
+        9,
+        99
+       ],
+       "preset": [
+        0.5,
+        1.5
+       ]
+      },
+      {
+       "biome": "#minecraft:is_taiga",
+       "require": [
+        "#minecraft:is_overworld"
+       ],
+       "patch": 384,
+       "exclude": [
+        "#c:is_cave",
+        "#c:is_underground",
+        "#minecraft:is_ocean",
+        "#minecraft:is_deep_ocean",
+        "#minecraft:is_river",
+        "#minecraft:is_beach",
+        "#c:is_mushroom",
+        "#minecraft:is_nether",
+        "#minecraft:is_end",
+        "#c:is_void",
+        "#c:is_hot"
+       ],
+       "temperature": [
+        -9,
+        -0.3
+       ],
+       "preset": [
+        0.5,
+        1.5
+       ]
+      },
+      {
+       "biome": "minecraft:meadow",
+       "height": [
+        118,
+        999
+       ],
+       "humidity": [
+        -9,
+        0.1
+       ],
+       "preset": [
+        0.5,
+        1.5
+       ]
+      },
+      {
+       "biome": "#c:is_swamp",
+       "require": [
+        "#minecraft:is_overworld"
+       ],
+       "patch": 384,
+       "exclude": [
+        "#c:is_cave",
+        "#c:is_underground",
+        "#minecraft:is_ocean",
+        "#minecraft:is_deep_ocean",
+        "#minecraft:is_river",
+        "#minecraft:is_beach",
+        "#c:is_mushroom",
+        "#minecraft:is_nether",
+        "#minecraft:is_end",
+        "#c:is_void",
+        "#c:is_hot"
+       ],
+       "humidity": [
+        0.55,
+        9
+       ],
+       "height": [
+        -999,
+        77
+       ],
+       "preset": [
+        0.5,
+        1.5
+       ]
+      },
+      {
+       "biome": "#minecraft:is_forest",
+       "require": [
+        "#minecraft:is_overworld"
+       ],
+       "patch": 384,
+       "exclude": [
+        "#c:is_cave",
+        "#c:is_underground",
+        "#minecraft:is_ocean",
+        "#minecraft:is_deep_ocean",
+        "#minecraft:is_river",
+        "#minecraft:is_beach",
+        "#c:is_mushroom",
+        "#minecraft:is_nether",
+        "#minecraft:is_end",
+        "#c:is_void",
+        "#c:is_hot",
+        "#c:is_cold",
+        "#c:is_snowy",
+        "#minecraft:is_jungle",
+        "#minecraft:is_badlands",
+        "#minecraft:is_taiga"
+       ],
+       "humidity": [
+        0.0,
+        9
+       ],
+       "preset": [
+        0.5,
+        1.5
+       ]
+      },
+      {
+       "biome": "#c:is_plains",
+       "require": [
+        "#minecraft:is_overworld"
+       ],
+       "patch": 384,
+       "exclude": [
+        "#c:is_cave",
+        "#c:is_underground",
+        "#minecraft:is_ocean",
+        "#minecraft:is_deep_ocean",
+        "#minecraft:is_river",
+        "#minecraft:is_beach",
+        "#c:is_mushroom",
+        "#minecraft:is_nether",
+        "#minecraft:is_end",
+        "#c:is_void",
+        "#c:is_hot",
+        "#c:is_cold",
+        "#c:is_snowy",
+        "#minecraft:is_jungle",
+        "#minecraft:is_badlands",
+        "#c:is_desert",
+        "#minecraft:is_savanna"
+       ],
+       "preset": [
+        0.5,
+        1.5
+       ]
+      },
+      {
+       "biome": "minecraft:plains",
+       "preset": [
+        0.5,
+        1.5
+       ]
+      },
+      {
+       "biome": "minecraft:snowy_taiga",
+       "temperature": [
+        -99,
+        -9
+       ],
+       "humidity": [
+        0,
+        9
+       ],
+       "depth": [
+        -999,
+        -24
+       ],
+       "preset": [
+        1.5,
+        2.5
+       ]
+      },
+      {
+       "biome": "minecraft:snowy_plains",
+       "temperature": [
+        -99,
+        -9
+       ],
+       "depth": [
+        -999,
+        -24
+       ],
+       "preset": [
+        1.5,
+        2.5
+       ]
+      },
+      {
+       "biome": "minecraft:jungle",
+       "temperature": [
+        9,
+        99
+       ],
+       "humidity": [
+        0.3,
+        9
+       ],
+       "depth": [
+        -999,
+        -24
+       ],
+       "preset": [
+        1.5,
+        2.5
+       ]
+      },
+      {
+       "biome": "minecraft:desert",
+       "temperature": [
+        9,
+        99
+       ],
+       "humidity": [
+        -9,
+        -0.2
+       ],
+       "depth": [
+        -999,
+        -24
+       ],
+       "preset": [
+        1.5,
+        2.5
+       ]
+      },
+      {
+       "biome": "minecraft:savanna",
+       "temperature": [
+        9,
+        99
+       ],
+       "depth": [
+        -999,
+        -24
+       ],
+       "preset": [
+        1.5,
+        2.5
+       ]
+      },
+      {
+       "biome": "minecraft:wooded_badlands",
+       "humidity": [
+        0.3,
+        9
+       ],
+       "depth": [
+        -999,
+        -24
+       ],
+       "preset": [
+        1.5,
+        2.5
+       ]
+      },
+      {
+       "biome": "#minecraft:is_badlands",
+       "require": [
+        "#minecraft:is_overworld"
+       ],
+       "patch": 384,
+       "exclude": [
+        "#c:is_cave",
+        "#c:is_underground",
+        "#minecraft:is_ocean",
+        "#minecraft:is_deep_ocean",
+        "#minecraft:is_river",
+        "#minecraft:is_beach",
+        "#c:is_mushroom",
+        "#minecraft:is_nether",
+        "#minecraft:is_end",
+        "#c:is_void"
+       ],
+       "depth": [
+        -999,
+        -24
+       ],
+       "preset": [
+        1.5,
+        2.5
+       ]
+      },
+      {
+       "biome": "minecraft:badlands",
+       "depth": [
+        -999,
+        -24
+       ],
+       "preset": [
+        1.5,
+        2.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        108,
+        128
+       ],
+       "depth": [
+        148,
+        9999
+       ],
+       "preset": [
+        1.5,
+        2.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        128,
+        148
+       ],
+       "depth": [
+        168,
+        9999
+       ],
+       "preset": [
+        1.5,
+        2.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        148,
+        168
+       ],
+       "depth": [
+        188,
+        9999
+       ],
+       "preset": [
+        1.5,
+        2.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        168,
+        188
+       ],
+       "depth": [
+        208,
+        9999
+       ],
+       "preset": [
+        1.5,
+        2.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        188,
+        208
+       ],
+       "depth": [
+        228,
+        9999
+       ],
+       "preset": [
+        1.5,
+        2.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        208,
+        228
+       ],
+       "depth": [
+        248,
+        9999
+       ],
+       "preset": [
+        1.5,
+        2.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        228,
+        248
+       ],
+       "depth": [
+        268,
+        9999
+       ],
+       "preset": [
+        1.5,
+        2.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        248,
+        268
+       ],
+       "depth": [
+        288,
+        9999
+       ],
+       "preset": [
+        1.5,
+        2.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        268,
+        288
+       ],
+       "depth": [
+        308,
+        9999
+       ],
+       "preset": [
+        1.5,
+        2.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        288,
+        308
+       ],
+       "depth": [
+        328,
+        9999
+       ],
+       "preset": [
+        1.5,
+        2.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        308,
+        328
+       ],
+       "depth": [
+        348,
+        9999
+       ],
+       "preset": [
+        1.5,
+        2.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        328,
+        348
+       ],
+       "depth": [
+        368,
+        9999
+       ],
+       "preset": [
+        1.5,
+        2.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        348,
+        368
+       ],
+       "depth": [
+        388,
+        9999
+       ],
+       "preset": [
+        1.5,
+        2.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        368,
+        388
+       ],
+       "depth": [
+        408,
+        9999
+       ],
+       "preset": [
+        1.5,
+        2.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        388,
+        408
+       ],
+       "depth": [
+        428,
+        9999
+       ],
+       "preset": [
+        1.5,
+        2.5
+       ]
+      },
+      {
+       "biome": "#c:is_cave",
+       "require": [
+        "#minecraft:is_overworld"
+       ],
+       "patch": 256,
+       "exclude": [
+        "#minecraft:is_nether",
+        "#minecraft:is_end",
+        "minecraft:deep_dark"
+       ],
+       "depth": [
+        32,
+        999
+       ],
+       "preset": [
+        1.5,
+        2.5
+       ]
+      },
+      {
+       "biome": "minecraft:frozen_river",
+       "river": [
+        0,
+        0.6
+       ],
+       "above_sea": [
+        -12,
+        4
+       ],
+       "temperature": [
+        -99,
+        -9
+       ],
+       "preset": [
+        1.5,
+        2.5
+       ]
+      },
+      {
+       "biome": "minecraft:river",
+       "river": [
+        0,
+        0.6
+       ],
+       "above_sea": [
+        -12,
+        4
+       ],
+       "preset": [
+        1.5,
+        2.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_frozen_ocean",
+       "above_sea": [
+        -999,
+        -12
+       ],
+       "temperature": [
+        -99,
+        -9
+       ],
+       "preset": [
+        1.5,
+        2.5
+       ]
+      },
+      {
+       "biome": "minecraft:frozen_ocean",
+       "above_sea": [
+        -999,
+        0
+       ],
+       "temperature": [
+        -99,
+        -9
+       ],
+       "preset": [
+        1.5,
+        2.5
+       ]
+      },
+      {
+       "biome": "minecraft:warm_ocean",
+       "above_sea": [
+        -999,
+        0
+       ],
+       "temperature": [
+        9,
+        99
+       ],
+       "preset": [
+        1.5,
+        2.5
+       ]
+      },
+      {
+       "biome": "minecraft:snowy_beach",
+       "above_sea": [
+        0,
+        3
+       ],
+       "river": [
+        0.95,
+        9
+       ],
+       "temperature": [
+        -99,
+        -9
+       ],
+       "preset": [
+        1.5,
+        2.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_lukewarm_ocean",
+       "above_sea": [
+        -999,
+        -12
+       ],
+       "preset": [
+        1.5,
+        2.5
+       ]
+      },
+      {
+       "biome": "minecraft:warm_ocean",
+       "above_sea": [
+        -999,
+        0
+       ],
+       "preset": [
+        1.5,
+        2.5
+       ]
+      },
+      {
+       "biome": "minecraft:beach",
+       "above_sea": [
+        0,
+        3
+       ],
+       "river": [
+        0.95,
+        9
+       ],
+       "preset": [
+        1.5,
+        2.5
+       ]
+      },
+      {
+       "biome": "minecraft:snowy_taiga",
+       "temperature": [
+        -99,
+        -9
+       ],
+       "humidity": [
+        0,
+        9
+       ],
+       "preset": [
+        1.5,
+        2.5
+       ]
+      },
+      {
+       "biome": "minecraft:snowy_plains",
+       "temperature": [
+        -99,
+        -9
+       ],
+       "preset": [
+        1.5,
+        2.5
+       ]
+      },
+      {
+       "biome": "minecraft:jungle",
+       "temperature": [
+        9,
+        99
+       ],
+       "humidity": [
+        0.3,
+        9
+       ],
+       "preset": [
+        1.5,
+        2.5
+       ]
+      },
+      {
+       "biome": "minecraft:desert",
+       "temperature": [
+        9,
+        99
+       ],
+       "humidity": [
+        -9,
+        -0.2
+       ],
+       "preset": [
+        1.5,
+        2.5
+       ]
+      },
+      {
+       "biome": "minecraft:savanna",
+       "temperature": [
+        9,
+        99
+       ],
+       "preset": [
+        1.5,
+        2.5
+       ]
+      },
+      {
+       "biome": "minecraft:eroded_badlands",
+       "height": [
+        123,
+        999
+       ],
+       "preset": [
+        1.5,
+        2.5
+       ]
+      },
+      {
+       "biome": "minecraft:wooded_badlands",
+       "humidity": [
+        0.3,
+        9
+       ],
+       "preset": [
+        1.5,
+        2.5
+       ]
+      },
+      {
+       "biome": "#minecraft:is_badlands",
+       "require": [
+        "#minecraft:is_overworld"
+       ],
+       "patch": 384,
+       "exclude": [
+        "#c:is_cave",
+        "#c:is_underground",
+        "#minecraft:is_ocean",
+        "#minecraft:is_deep_ocean",
+        "#minecraft:is_river",
+        "#minecraft:is_beach",
+        "#c:is_mushroom",
+        "#minecraft:is_nether",
+        "#minecraft:is_end",
+        "#c:is_void"
+       ],
+       "preset": [
+        1.5,
+        2.5
+       ]
+      },
+      {
+       "biome": "minecraft:badlands",
+       "preset": [
+        1.5,
+        2.5
+       ]
+      },
+      {
+       "biome": "minecraft:snowy_taiga",
+       "temperature": [
+        -99,
+        -9
+       ],
+       "humidity": [
+        0,
+        9
+       ],
+       "depth": [
+        -999,
+        -24
+       ],
+       "preset": [
+        2.5,
+        3.5
+       ]
+      },
+      {
+       "biome": "minecraft:snowy_plains",
+       "temperature": [
+        -99,
+        -9
+       ],
+       "depth": [
+        -999,
+        -24
+       ],
+       "preset": [
+        2.5,
+        3.5
+       ]
+      },
+      {
+       "biome": "minecraft:jungle",
+       "temperature": [
+        9,
+        99
+       ],
+       "humidity": [
+        0.3,
+        9
+       ],
+       "depth": [
+        -999,
+        -24
+       ],
+       "preset": [
+        2.5,
+        3.5
+       ]
+      },
+      {
+       "biome": "minecraft:desert",
+       "temperature": [
+        9,
+        99
+       ],
+       "humidity": [
+        -9,
+        -0.2
+       ],
+       "depth": [
+        -999,
+        -24
+       ],
+       "preset": [
+        2.5,
+        3.5
+       ]
+      },
+      {
+       "biome": "minecraft:savanna",
+       "temperature": [
+        9,
+        99
+       ],
+       "depth": [
+        -999,
+        -24
+       ],
+       "preset": [
+        2.5,
+        3.5
+       ]
+      },
+      {
+       "biome": "#minecraft:is_jungle",
+       "require": [
+        "#minecraft:is_overworld"
+       ],
+       "patch": 384,
+       "exclude": [
+        "#c:is_cave",
+        "#c:is_underground",
+        "#minecraft:is_ocean",
+        "#minecraft:is_deep_ocean",
+        "#minecraft:is_river",
+        "#minecraft:is_beach",
+        "#c:is_mushroom",
+        "#minecraft:is_nether",
+        "#minecraft:is_end",
+        "#c:is_void"
+       ],
+       "humidity": [
+        0.1,
+        9
+       ],
+       "depth": [
+        -999,
+        -24
+       ],
+       "preset": [
+        2.5,
+        3.5
+       ]
+      },
+      {
+       "biome": "#minecraft:is_savanna",
+       "require": [
+        "#minecraft:is_overworld"
+       ],
+       "patch": 384,
+       "exclude": [
+        "#c:is_cave",
+        "#c:is_underground",
+        "#minecraft:is_ocean",
+        "#minecraft:is_deep_ocean",
+        "#minecraft:is_river",
+        "#minecraft:is_beach",
+        "#c:is_mushroom",
+        "#minecraft:is_nether",
+        "#minecraft:is_end",
+        "#c:is_void"
+       ],
+       "humidity": [
+        -9,
+        -0.35
+       ],
+       "depth": [
+        -999,
+        -24
+       ],
+       "preset": [
+        2.5,
+        3.5
+       ]
+      },
+      {
+       "biome": "minecraft:sparse_jungle",
+       "depth": [
+        -999,
+        -24
+       ],
+       "preset": [
+        2.5,
+        3.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        108,
+        128
+       ],
+       "depth": [
+        148,
+        9999
+       ],
+       "preset": [
+        2.5,
+        3.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        128,
+        148
+       ],
+       "depth": [
+        168,
+        9999
+       ],
+       "preset": [
+        2.5,
+        3.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        148,
+        168
+       ],
+       "depth": [
+        188,
+        9999
+       ],
+       "preset": [
+        2.5,
+        3.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        168,
+        188
+       ],
+       "depth": [
+        208,
+        9999
+       ],
+       "preset": [
+        2.5,
+        3.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        188,
+        208
+       ],
+       "depth": [
+        228,
+        9999
+       ],
+       "preset": [
+        2.5,
+        3.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        208,
+        228
+       ],
+       "depth": [
+        248,
+        9999
+       ],
+       "preset": [
+        2.5,
+        3.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        228,
+        248
+       ],
+       "depth": [
+        268,
+        9999
+       ],
+       "preset": [
+        2.5,
+        3.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        248,
+        268
+       ],
+       "depth": [
+        288,
+        9999
+       ],
+       "preset": [
+        2.5,
+        3.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        268,
+        288
+       ],
+       "depth": [
+        308,
+        9999
+       ],
+       "preset": [
+        2.5,
+        3.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        288,
+        308
+       ],
+       "depth": [
+        328,
+        9999
+       ],
+       "preset": [
+        2.5,
+        3.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        308,
+        328
+       ],
+       "depth": [
+        348,
+        9999
+       ],
+       "preset": [
+        2.5,
+        3.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        328,
+        348
+       ],
+       "depth": [
+        368,
+        9999
+       ],
+       "preset": [
+        2.5,
+        3.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        348,
+        368
+       ],
+       "depth": [
+        388,
+        9999
+       ],
+       "preset": [
+        2.5,
+        3.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        368,
+        388
+       ],
+       "depth": [
+        408,
+        9999
+       ],
+       "preset": [
+        2.5,
+        3.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        388,
+        408
+       ],
+       "depth": [
+        428,
+        9999
+       ],
+       "preset": [
+        2.5,
+        3.5
+       ]
+      },
+      {
+       "biome": "#c:is_cave",
+       "require": [
+        "#minecraft:is_overworld"
+       ],
+       "patch": 256,
+       "exclude": [
+        "#minecraft:is_nether",
+        "#minecraft:is_end",
+        "minecraft:deep_dark"
+       ],
+       "depth": [
+        32,
+        999
+       ],
+       "preset": [
+        2.5,
+        3.5
+       ]
+      },
+      {
+       "biome": "minecraft:frozen_river",
+       "river": [
+        0,
+        0.6
+       ],
+       "above_sea": [
+        -12,
+        4
+       ],
+       "temperature": [
+        -99,
+        -9
+       ],
+       "preset": [
+        2.5,
+        3.5
+       ]
+      },
+      {
+       "biome": "minecraft:river",
+       "river": [
+        0,
+        0.6
+       ],
+       "above_sea": [
+        -12,
+        4
+       ],
+       "preset": [
+        2.5,
+        3.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_frozen_ocean",
+       "above_sea": [
+        -999,
+        -12
+       ],
+       "temperature": [
+        -99,
+        -9
+       ],
+       "preset": [
+        2.5,
+        3.5
+       ]
+      },
+      {
+       "biome": "minecraft:frozen_ocean",
+       "above_sea": [
+        -999,
+        0
+       ],
+       "temperature": [
+        -99,
+        -9
+       ],
+       "preset": [
+        2.5,
+        3.5
+       ]
+      },
+      {
+       "biome": "minecraft:warm_ocean",
+       "above_sea": [
+        -999,
+        0
+       ],
+       "temperature": [
+        9,
+        99
+       ],
+       "preset": [
+        2.5,
+        3.5
+       ]
+      },
+      {
+       "biome": "minecraft:snowy_beach",
+       "above_sea": [
+        0,
+        3
+       ],
+       "river": [
+        0.95,
+        9
+       ],
+       "temperature": [
+        -99,
+        -9
+       ],
+       "preset": [
+        2.5,
+        3.5
+       ]
+      },
+      {
+       "biome": "minecraft:lukewarm_ocean",
+       "above_sea": [
+        -999,
+        -12
+       ],
+       "preset": [
+        2.5,
+        3.5
+       ]
+      },
+      {
+       "biome": "minecraft:warm_ocean",
+       "above_sea": [
+        -999,
+        0
+       ],
+       "preset": [
+        2.5,
+        3.5
+       ]
+      },
+      {
+       "biome": "minecraft:mushroom_fields",
+       "above_sea": [
+        0,
+        12
+       ],
+       "humidity": [
+        0.5,
+        9
+       ],
+       "temperature": [
+        -0.55,
+        0.55
+       ],
+       "river": [
+        0.95,
+        9
+       ],
+       "preset": [
+        2.5,
+        3.5
+       ]
+      },
+      {
+       "biome": "minecraft:beach",
+       "above_sea": [
+        0,
+        3
+       ],
+       "river": [
+        0.95,
+        9
+       ],
+       "preset": [
+        2.5,
+        3.5
+       ]
+      },
+      {
+       "biome": "minecraft:snowy_taiga",
+       "temperature": [
+        -99,
+        -9
+       ],
+       "humidity": [
+        0,
+        9
+       ],
+       "preset": [
+        2.5,
+        3.5
+       ]
+      },
+      {
+       "biome": "minecraft:snowy_plains",
+       "temperature": [
+        -99,
+        -9
+       ],
+       "preset": [
+        2.5,
+        3.5
+       ]
+      },
+      {
+       "biome": "minecraft:jungle",
+       "temperature": [
+        9,
+        99
+       ],
+       "humidity": [
+        0.3,
+        9
+       ],
+       "preset": [
+        2.5,
+        3.5
+       ]
+      },
+      {
+       "biome": "minecraft:desert",
+       "temperature": [
+        9,
+        99
+       ],
+       "humidity": [
+        -9,
+        -0.2
+       ],
+       "preset": [
+        2.5,
+        3.5
+       ]
+      },
+      {
+       "biome": "minecraft:savanna",
+       "temperature": [
+        9,
+        99
+       ],
+       "preset": [
+        2.5,
+        3.5
+       ]
+      },
+      {
+       "biome": "#minecraft:is_jungle",
+       "require": [
+        "#minecraft:is_overworld"
+       ],
+       "patch": 384,
+       "exclude": [
+        "#c:is_cave",
+        "#c:is_underground",
+        "#minecraft:is_ocean",
+        "#minecraft:is_deep_ocean",
+        "#minecraft:is_river",
+        "#minecraft:is_beach",
+        "#c:is_mushroom",
+        "#minecraft:is_nether",
+        "#minecraft:is_end",
+        "#c:is_void"
+       ],
+       "humidity": [
+        0.1,
+        9
+       ],
+       "preset": [
+        2.5,
+        3.5
+       ]
+      },
+      {
+       "biome": "#minecraft:is_savanna",
+       "require": [
+        "#minecraft:is_overworld"
+       ],
+       "patch": 384,
+       "exclude": [
+        "#c:is_cave",
+        "#c:is_underground",
+        "#minecraft:is_ocean",
+        "#minecraft:is_deep_ocean",
+        "#minecraft:is_river",
+        "#minecraft:is_beach",
+        "#c:is_mushroom",
+        "#minecraft:is_nether",
+        "#minecraft:is_end",
+        "#c:is_void"
+       ],
+       "humidity": [
+        -9,
+        -0.35
+       ],
+       "preset": [
+        2.5,
+        3.5
+       ]
+      },
+      {
+       "biome": "minecraft:sparse_jungle",
+       "preset": [
+        2.5,
+        3.5
+       ]
+      },
+      {
+       "biome": "minecraft:snowy_taiga",
+       "temperature": [
+        -99,
+        -9
+       ],
+       "humidity": [
+        0,
+        9
+       ],
+       "depth": [
+        -999,
+        -24
+       ],
+       "preset": [
+        3.5,
+        4.5
+       ]
+      },
+      {
+       "biome": "minecraft:snowy_plains",
+       "temperature": [
+        -99,
+        -9
+       ],
+       "depth": [
+        -999,
+        -24
+       ],
+       "preset": [
+        3.5,
+        4.5
+       ]
+      },
+      {
+       "biome": "minecraft:jungle",
+       "temperature": [
+        9,
+        99
+       ],
+       "humidity": [
+        0.3,
+        9
+       ],
+       "depth": [
+        -999,
+        -24
+       ],
+       "preset": [
+        3.5,
+        4.5
+       ]
+      },
+      {
+       "biome": "minecraft:desert",
+       "temperature": [
+        9,
+        99
+       ],
+       "humidity": [
+        -9,
+        -0.2
+       ],
+       "depth": [
+        -999,
+        -24
+       ],
+       "preset": [
+        3.5,
+        4.5
+       ]
+      },
+      {
+       "biome": "minecraft:savanna",
+       "temperature": [
+        9,
+        99
+       ],
+       "depth": [
+        -999,
+        -24
+       ],
+       "preset": [
+        3.5,
+        4.5
+       ]
+      },
+      {
+       "biome": "#minecraft:is_taiga",
+       "require": [
+        "#minecraft:is_overworld"
+       ],
+       "patch": 384,
+       "exclude": [
+        "#c:is_cave",
+        "#c:is_underground",
+        "#minecraft:is_ocean",
+        "#minecraft:is_deep_ocean",
+        "#minecraft:is_river",
+        "#minecraft:is_beach",
+        "#c:is_mushroom",
+        "#minecraft:is_nether",
+        "#minecraft:is_end",
+        "#c:is_void",
+        "#c:is_hot"
+       ],
+       "temperature": [
+        -9,
+        -0.3
+       ],
+       "depth": [
+        -999,
+        -24
+       ],
+       "preset": [
+        3.5,
+        4.5
+       ]
+      },
+      {
+       "biome": "#minecraft:is_forest",
+       "require": [
+        "#minecraft:is_overworld"
+       ],
+       "patch": 384,
+       "exclude": [
+        "#c:is_cave",
+        "#c:is_underground",
+        "#minecraft:is_ocean",
+        "#minecraft:is_deep_ocean",
+        "#minecraft:is_river",
+        "#minecraft:is_beach",
+        "#c:is_mushroom",
+        "#minecraft:is_nether",
+        "#minecraft:is_end",
+        "#c:is_void",
+        "#c:is_hot",
+        "#c:is_cold",
+        "#c:is_snowy",
+        "#minecraft:is_jungle",
+        "#minecraft:is_badlands",
+        "#minecraft:is_taiga"
+       ],
+       "humidity": [
+        0.0,
+        9
+       ],
+       "depth": [
+        -999,
+        -24
+       ],
+       "preset": [
+        3.5,
+        4.5
+       ]
+      },
+      {
+       "biome": "#c:is_plains",
+       "require": [
+        "#minecraft:is_overworld"
+       ],
+       "patch": 384,
+       "exclude": [
+        "#c:is_cave",
+        "#c:is_underground",
+        "#minecraft:is_ocean",
+        "#minecraft:is_deep_ocean",
+        "#minecraft:is_river",
+        "#minecraft:is_beach",
+        "#c:is_mushroom",
+        "#minecraft:is_nether",
+        "#minecraft:is_end",
+        "#c:is_void",
+        "#c:is_hot",
+        "#c:is_cold",
+        "#c:is_snowy",
+        "#minecraft:is_jungle",
+        "#minecraft:is_badlands",
+        "#c:is_desert",
+        "#minecraft:is_savanna"
+       ],
+       "depth": [
+        -999,
+        -24
+       ],
+       "preset": [
+        3.5,
+        4.5
+       ]
+      },
+      {
+       "biome": "minecraft:plains",
+       "depth": [
+        -999,
+        -24
+       ],
+       "preset": [
+        3.5,
+        4.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        108,
+        128
+       ],
+       "depth": [
+        148,
+        9999
+       ],
+       "preset": [
+        3.5,
+        4.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        128,
+        148
+       ],
+       "depth": [
+        168,
+        9999
+       ],
+       "preset": [
+        3.5,
+        4.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        148,
+        168
+       ],
+       "depth": [
+        188,
+        9999
+       ],
+       "preset": [
+        3.5,
+        4.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        168,
+        188
+       ],
+       "depth": [
+        208,
+        9999
+       ],
+       "preset": [
+        3.5,
+        4.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        188,
+        208
+       ],
+       "depth": [
+        228,
+        9999
+       ],
+       "preset": [
+        3.5,
+        4.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        208,
+        228
+       ],
+       "depth": [
+        248,
+        9999
+       ],
+       "preset": [
+        3.5,
+        4.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        228,
+        248
+       ],
+       "depth": [
+        268,
+        9999
+       ],
+       "preset": [
+        3.5,
+        4.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        248,
+        268
+       ],
+       "depth": [
+        288,
+        9999
+       ],
+       "preset": [
+        3.5,
+        4.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        268,
+        288
+       ],
+       "depth": [
+        308,
+        9999
+       ],
+       "preset": [
+        3.5,
+        4.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        288,
+        308
+       ],
+       "depth": [
+        328,
+        9999
+       ],
+       "preset": [
+        3.5,
+        4.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        308,
+        328
+       ],
+       "depth": [
+        348,
+        9999
+       ],
+       "preset": [
+        3.5,
+        4.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        328,
+        348
+       ],
+       "depth": [
+        368,
+        9999
+       ],
+       "preset": [
+        3.5,
+        4.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        348,
+        368
+       ],
+       "depth": [
+        388,
+        9999
+       ],
+       "preset": [
+        3.5,
+        4.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        368,
+        388
+       ],
+       "depth": [
+        408,
+        9999
+       ],
+       "preset": [
+        3.5,
+        4.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        388,
+        408
+       ],
+       "depth": [
+        428,
+        9999
+       ],
+       "preset": [
+        3.5,
+        4.5
+       ]
+      },
+      {
+       "biome": "#c:is_cave",
+       "require": [
+        "#minecraft:is_overworld"
+       ],
+       "patch": 256,
+       "exclude": [
+        "#minecraft:is_nether",
+        "#minecraft:is_end",
+        "minecraft:deep_dark"
+       ],
+       "depth": [
+        32,
+        999
+       ],
+       "preset": [
+        3.5,
+        4.5
+       ]
+      },
+      {
+       "biome": "minecraft:frozen_river",
+       "river": [
+        0,
+        0.6
+       ],
+       "above_sea": [
+        -12,
+        4
+       ],
+       "temperature": [
+        -99,
+        -9
+       ],
+       "preset": [
+        3.5,
+        4.5
+       ]
+      },
+      {
+       "biome": "minecraft:river",
+       "river": [
+        0,
+        0.6
+       ],
+       "above_sea": [
+        -12,
+        4
+       ],
+       "preset": [
+        3.5,
+        4.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_frozen_ocean",
+       "above_sea": [
+        -999,
+        -12
+       ],
+       "temperature": [
+        -99,
+        -9
+       ],
+       "preset": [
+        3.5,
+        4.5
+       ]
+      },
+      {
+       "biome": "minecraft:frozen_ocean",
+       "above_sea": [
+        -999,
+        0
+       ],
+       "temperature": [
+        -99,
+        -9
+       ],
+       "preset": [
+        3.5,
+        4.5
+       ]
+      },
+      {
+       "biome": "minecraft:warm_ocean",
+       "above_sea": [
+        -999,
+        0
+       ],
+       "temperature": [
+        9,
+        99
+       ],
+       "preset": [
+        3.5,
+        4.5
+       ]
+      },
+      {
+       "biome": "minecraft:snowy_beach",
+       "above_sea": [
+        0,
+        3
+       ],
+       "river": [
+        0.95,
+        9
+       ],
+       "temperature": [
+        -99,
+        -9
+       ],
+       "preset": [
+        3.5,
+        4.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_cold_ocean",
+       "above_sea": [
+        -999,
+        -12
+       ],
+       "temperature": [
+        -9,
+        -0.4
+       ],
+       "preset": [
+        3.5,
+        4.5
+       ]
+      },
+      {
+       "biome": "minecraft:cold_ocean",
+       "above_sea": [
+        -999,
+        0
+       ],
+       "temperature": [
+        -9,
+        -0.4
+       ],
+       "preset": [
+        3.5,
+        4.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_ocean",
+       "above_sea": [
+        -999,
+        -12
+       ],
+       "preset": [
+        3.5,
+        4.5
+       ]
+      },
+      {
+       "biome": "minecraft:ocean",
+       "above_sea": [
+        -999,
+        0
+       ],
+       "preset": [
+        3.5,
+        4.5
+       ]
+      },
+      {
+       "biome": "minecraft:mushroom_fields",
+       "above_sea": [
+        0,
+        12
+       ],
+       "humidity": [
+        0.5,
+        9
+       ],
+       "temperature": [
+        -0.55,
+        0.55
+       ],
+       "river": [
+        0.95,
+        9
+       ],
+       "preset": [
+        3.5,
+        4.5
+       ]
+      },
+      {
+       "biome": "minecraft:beach",
+       "above_sea": [
+        0,
+        3
+       ],
+       "river": [
+        0.95,
+        9
+       ],
+       "preset": [
+        3.5,
+        4.5
+       ]
+      },
+      {
+       "biome": "minecraft:frozen_peaks",
+       "height": [
+        245,
+        999
+       ],
+       "preset": [
+        3.5,
+        4.5
+       ]
+      },
+      {
+       "biome": "minecraft:snowy_slopes",
+       "height": [
+        210,
+        999
+       ],
+       "preset": [
+        3.5,
+        4.5
+       ]
+      },
+      {
+       "biome": "minecraft:windswept_hills",
+       "height": [
+        190,
+        999
+       ],
+       "preset": [
+        3.5,
+        4.5
+       ]
+      },
+      {
+       "biome": "minecraft:snowy_taiga",
+       "temperature": [
+        -99,
+        -9
+       ],
+       "humidity": [
+        0,
+        9
+       ],
+       "preset": [
+        3.5,
+        4.5
+       ]
+      },
+      {
+       "biome": "minecraft:snowy_plains",
+       "temperature": [
+        -99,
+        -9
+       ],
+       "preset": [
+        3.5,
+        4.5
+       ]
+      },
+      {
+       "biome": "minecraft:jungle",
+       "temperature": [
+        9,
+        99
+       ],
+       "humidity": [
+        0.3,
+        9
+       ],
+       "preset": [
+        3.5,
+        4.5
+       ]
+      },
+      {
+       "biome": "minecraft:desert",
+       "temperature": [
+        9,
+        99
+       ],
+       "humidity": [
+        -9,
+        -0.2
+       ],
+       "preset": [
+        3.5,
+        4.5
+       ]
+      },
+      {
+       "biome": "minecraft:savanna",
+       "temperature": [
+        9,
+        99
+       ],
+       "preset": [
+        3.5,
+        4.5
+       ]
+      },
+      {
+       "biome": "#minecraft:is_taiga",
+       "require": [
+        "#minecraft:is_overworld"
+       ],
+       "patch": 384,
+       "exclude": [
+        "#c:is_cave",
+        "#c:is_underground",
+        "#minecraft:is_ocean",
+        "#minecraft:is_deep_ocean",
+        "#minecraft:is_river",
+        "#minecraft:is_beach",
+        "#c:is_mushroom",
+        "#minecraft:is_nether",
+        "#minecraft:is_end",
+        "#c:is_void",
+        "#c:is_hot"
+       ],
+       "temperature": [
+        -9,
+        -0.3
+       ],
+       "preset": [
+        3.5,
+        4.5
+       ]
+      },
+      {
+       "biome": "minecraft:meadow",
+       "height": [
+        118,
+        999
+       ],
+       "humidity": [
+        -9,
+        0.1
+       ],
+       "preset": [
+        3.5,
+        4.5
+       ]
+      },
+      {
+       "biome": "#c:is_swamp",
+       "require": [
+        "#minecraft:is_overworld"
+       ],
+       "patch": 384,
+       "exclude": [
+        "#c:is_cave",
+        "#c:is_underground",
+        "#minecraft:is_ocean",
+        "#minecraft:is_deep_ocean",
+        "#minecraft:is_river",
+        "#minecraft:is_beach",
+        "#c:is_mushroom",
+        "#minecraft:is_nether",
+        "#minecraft:is_end",
+        "#c:is_void",
+        "#c:is_hot"
+       ],
+       "humidity": [
+        0.55,
+        9
+       ],
+       "height": [
+        -999,
+        77
+       ],
+       "preset": [
+        3.5,
+        4.5
+       ]
+      },
+      {
+       "biome": "#minecraft:is_forest",
+       "require": [
+        "#minecraft:is_overworld"
+       ],
+       "patch": 384,
+       "exclude": [
+        "#c:is_cave",
+        "#c:is_underground",
+        "#minecraft:is_ocean",
+        "#minecraft:is_deep_ocean",
+        "#minecraft:is_river",
+        "#minecraft:is_beach",
+        "#c:is_mushroom",
+        "#minecraft:is_nether",
+        "#minecraft:is_end",
+        "#c:is_void",
+        "#c:is_hot",
+        "#c:is_cold",
+        "#c:is_snowy",
+        "#minecraft:is_jungle",
+        "#minecraft:is_badlands",
+        "#minecraft:is_taiga"
+       ],
+       "humidity": [
+        0.0,
+        9
+       ],
+       "preset": [
+        3.5,
+        4.5
+       ]
+      },
+      {
+       "biome": "#c:is_plains",
+       "require": [
+        "#minecraft:is_overworld"
+       ],
+       "patch": 384,
+       "exclude": [
+        "#c:is_cave",
+        "#c:is_underground",
+        "#minecraft:is_ocean",
+        "#minecraft:is_deep_ocean",
+        "#minecraft:is_river",
+        "#minecraft:is_beach",
+        "#c:is_mushroom",
+        "#minecraft:is_nether",
+        "#minecraft:is_end",
+        "#c:is_void",
+        "#c:is_hot",
+        "#c:is_cold",
+        "#c:is_snowy",
+        "#minecraft:is_jungle",
+        "#minecraft:is_badlands",
+        "#c:is_desert",
+        "#minecraft:is_savanna"
+       ],
+       "preset": [
+        3.5,
+        4.5
+       ]
+      },
+      {
+       "biome": "minecraft:plains",
+       "preset": [
+        3.5,
+        4.5
+       ]
+      },
+      {
+       "biome": "minecraft:snowy_taiga",
+       "temperature": [
+        -99,
+        -9
+       ],
+       "humidity": [
+        0,
+        9
+       ],
+       "depth": [
+        -999,
+        -24
+       ],
+       "preset": [
+        4.5,
+        5.5
+       ]
+      },
+      {
+       "biome": "minecraft:snowy_plains",
+       "temperature": [
+        -99,
+        -9
+       ],
+       "depth": [
+        -999,
+        -24
+       ],
+       "preset": [
+        4.5,
+        5.5
+       ]
+      },
+      {
+       "biome": "minecraft:jungle",
+       "temperature": [
+        9,
+        99
+       ],
+       "humidity": [
+        0.3,
+        9
+       ],
+       "depth": [
+        -999,
+        -24
+       ],
+       "preset": [
+        4.5,
+        5.5
+       ]
+      },
+      {
+       "biome": "minecraft:desert",
+       "temperature": [
+        9,
+        99
+       ],
+       "humidity": [
+        -9,
+        -0.2
+       ],
+       "depth": [
+        -999,
+        -24
+       ],
+       "preset": [
+        4.5,
+        5.5
+       ]
+      },
+      {
+       "biome": "minecraft:savanna",
+       "temperature": [
+        9,
+        99
+       ],
+       "depth": [
+        -999,
+        -24
+       ],
+       "preset": [
+        4.5,
+        5.5
+       ]
+      },
+      {
+       "biome": "#minecraft:is_taiga",
+       "require": [
+        "#minecraft:is_overworld"
+       ],
+       "patch": 384,
+       "exclude": [
+        "#c:is_cave",
+        "#c:is_underground",
+        "#minecraft:is_ocean",
+        "#minecraft:is_deep_ocean",
+        "#minecraft:is_river",
+        "#minecraft:is_beach",
+        "#c:is_mushroom",
+        "#minecraft:is_nether",
+        "#minecraft:is_end",
+        "#c:is_void",
+        "#c:is_hot"
+       ],
+       "temperature": [
+        -9,
+        -0.3
+       ],
+       "depth": [
+        -999,
+        -24
+       ],
+       "preset": [
+        4.5,
+        5.5
+       ]
+      },
+      {
+       "biome": "#minecraft:is_forest",
+       "require": [
+        "#minecraft:is_overworld"
+       ],
+       "patch": 384,
+       "exclude": [
+        "#c:is_cave",
+        "#c:is_underground",
+        "#minecraft:is_ocean",
+        "#minecraft:is_deep_ocean",
+        "#minecraft:is_river",
+        "#minecraft:is_beach",
+        "#c:is_mushroom",
+        "#minecraft:is_nether",
+        "#minecraft:is_end",
+        "#c:is_void",
+        "#c:is_hot",
+        "#c:is_cold",
+        "#c:is_snowy",
+        "#minecraft:is_jungle",
+        "#minecraft:is_badlands",
+        "#minecraft:is_taiga"
+       ],
+       "humidity": [
+        0.0,
+        9
+       ],
+       "depth": [
+        -999,
+        -24
+       ],
+       "preset": [
+        4.5,
+        5.5
+       ]
+      },
+      {
+       "biome": "#c:is_plains",
+       "require": [
+        "#minecraft:is_overworld"
+       ],
+       "patch": 384,
+       "exclude": [
+        "#c:is_cave",
+        "#c:is_underground",
+        "#minecraft:is_ocean",
+        "#minecraft:is_deep_ocean",
+        "#minecraft:is_river",
+        "#minecraft:is_beach",
+        "#c:is_mushroom",
+        "#minecraft:is_nether",
+        "#minecraft:is_end",
+        "#c:is_void",
+        "#c:is_hot",
+        "#c:is_cold",
+        "#c:is_snowy",
+        "#minecraft:is_jungle",
+        "#minecraft:is_badlands",
+        "#c:is_desert",
+        "#minecraft:is_savanna"
+       ],
+       "depth": [
+        -999,
+        -24
+       ],
+       "preset": [
+        4.5,
+        5.5
+       ]
+      },
+      {
+       "biome": "minecraft:plains",
+       "depth": [
+        -999,
+        -24
+       ],
+       "preset": [
+        4.5,
+        5.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        108,
+        128
+       ],
+       "depth": [
+        148,
+        9999
+       ],
+       "preset": [
+        4.5,
+        5.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        128,
+        148
+       ],
+       "depth": [
+        168,
+        9999
+       ],
+       "preset": [
+        4.5,
+        5.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        148,
+        168
+       ],
+       "depth": [
+        188,
+        9999
+       ],
+       "preset": [
+        4.5,
+        5.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        168,
+        188
+       ],
+       "depth": [
+        208,
+        9999
+       ],
+       "preset": [
+        4.5,
+        5.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        188,
+        208
+       ],
+       "depth": [
+        228,
+        9999
+       ],
+       "preset": [
+        4.5,
+        5.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        208,
+        228
+       ],
+       "depth": [
+        248,
+        9999
+       ],
+       "preset": [
+        4.5,
+        5.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        228,
+        248
+       ],
+       "depth": [
+        268,
+        9999
+       ],
+       "preset": [
+        4.5,
+        5.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        248,
+        268
+       ],
+       "depth": [
+        288,
+        9999
+       ],
+       "preset": [
+        4.5,
+        5.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        268,
+        288
+       ],
+       "depth": [
+        308,
+        9999
+       ],
+       "preset": [
+        4.5,
+        5.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        288,
+        308
+       ],
+       "depth": [
+        328,
+        9999
+       ],
+       "preset": [
+        4.5,
+        5.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        308,
+        328
+       ],
+       "depth": [
+        348,
+        9999
+       ],
+       "preset": [
+        4.5,
+        5.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        328,
+        348
+       ],
+       "depth": [
+        368,
+        9999
+       ],
+       "preset": [
+        4.5,
+        5.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        348,
+        368
+       ],
+       "depth": [
+        388,
+        9999
+       ],
+       "preset": [
+        4.5,
+        5.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        368,
+        388
+       ],
+       "depth": [
+        408,
+        9999
+       ],
+       "preset": [
+        4.5,
+        5.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        388,
+        408
+       ],
+       "depth": [
+        428,
+        9999
+       ],
+       "preset": [
+        4.5,
+        5.5
+       ]
+      },
+      {
+       "biome": "#c:is_cave",
+       "require": [
+        "#minecraft:is_overworld"
+       ],
+       "patch": 256,
+       "exclude": [
+        "#minecraft:is_nether",
+        "#minecraft:is_end",
+        "minecraft:deep_dark"
+       ],
+       "depth": [
+        32,
+        999
+       ],
+       "preset": [
+        4.5,
+        5.5
+       ]
+      },
+      {
+       "biome": "minecraft:frozen_river",
+       "river": [
+        0,
+        0.6
+       ],
+       "above_sea": [
+        -12,
+        4
+       ],
+       "temperature": [
+        -99,
+        -9
+       ],
+       "preset": [
+        4.5,
+        5.5
+       ]
+      },
+      {
+       "biome": "minecraft:river",
+       "river": [
+        0,
+        0.6
+       ],
+       "above_sea": [
+        -12,
+        4
+       ],
+       "preset": [
+        4.5,
+        5.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_frozen_ocean",
+       "above_sea": [
+        -999,
+        -12
+       ],
+       "temperature": [
+        -99,
+        -9
+       ],
+       "preset": [
+        4.5,
+        5.5
+       ]
+      },
+      {
+       "biome": "minecraft:frozen_ocean",
+       "above_sea": [
+        -999,
+        0
+       ],
+       "temperature": [
+        -99,
+        -9
+       ],
+       "preset": [
+        4.5,
+        5.5
+       ]
+      },
+      {
+       "biome": "minecraft:warm_ocean",
+       "above_sea": [
+        -999,
+        0
+       ],
+       "temperature": [
+        9,
+        99
+       ],
+       "preset": [
+        4.5,
+        5.5
+       ]
+      },
+      {
+       "biome": "minecraft:snowy_beach",
+       "above_sea": [
+        0,
+        3
+       ],
+       "river": [
+        0.95,
+        9
+       ],
+       "temperature": [
+        -99,
+        -9
+       ],
+       "preset": [
+        4.5,
+        5.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_cold_ocean",
+       "above_sea": [
+        -999,
+        -12
+       ],
+       "temperature": [
+        -9,
+        -0.4
+       ],
+       "preset": [
+        4.5,
+        5.5
+       ]
+      },
+      {
+       "biome": "minecraft:cold_ocean",
+       "above_sea": [
+        -999,
+        0
+       ],
+       "temperature": [
+        -9,
+        -0.4
+       ],
+       "preset": [
+        4.5,
+        5.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_ocean",
+       "above_sea": [
+        -999,
+        -12
+       ],
+       "preset": [
+        4.5,
+        5.5
+       ]
+      },
+      {
+       "biome": "minecraft:ocean",
+       "above_sea": [
+        -999,
+        0
+       ],
+       "preset": [
+        4.5,
+        5.5
+       ]
+      },
+      {
+       "biome": "minecraft:mushroom_fields",
+       "above_sea": [
+        0,
+        12
+       ],
+       "humidity": [
+        0.5,
+        9
+       ],
+       "temperature": [
+        -0.55,
+        0.55
+       ],
+       "river": [
+        0.95,
+        9
+       ],
+       "preset": [
+        4.5,
+        5.5
+       ]
+      },
+      {
+       "biome": "minecraft:beach",
+       "above_sea": [
+        0,
+        3
+       ],
+       "river": [
+        0.95,
+        9
+       ],
+       "preset": [
+        4.5,
+        5.5
+       ]
+      },
+      {
+       "biome": "minecraft:snowy_taiga",
+       "temperature": [
+        -99,
+        -9
+       ],
+       "humidity": [
+        0,
+        9
+       ],
+       "preset": [
+        4.5,
+        5.5
+       ]
+      },
+      {
+       "biome": "minecraft:snowy_plains",
+       "temperature": [
+        -99,
+        -9
+       ],
+       "preset": [
+        4.5,
+        5.5
+       ]
+      },
+      {
+       "biome": "minecraft:jungle",
+       "temperature": [
+        9,
+        99
+       ],
+       "humidity": [
+        0.3,
+        9
+       ],
+       "preset": [
+        4.5,
+        5.5
+       ]
+      },
+      {
+       "biome": "minecraft:desert",
+       "temperature": [
+        9,
+        99
+       ],
+       "humidity": [
+        -9,
+        -0.2
+       ],
+       "preset": [
+        4.5,
+        5.5
+       ]
+      },
+      {
+       "biome": "minecraft:savanna",
+       "temperature": [
+        9,
+        99
+       ],
+       "preset": [
+        4.5,
+        5.5
+       ]
+      },
+      {
+       "biome": "#minecraft:is_taiga",
+       "require": [
+        "#minecraft:is_overworld"
+       ],
+       "patch": 384,
+       "exclude": [
+        "#c:is_cave",
+        "#c:is_underground",
+        "#minecraft:is_ocean",
+        "#minecraft:is_deep_ocean",
+        "#minecraft:is_river",
+        "#minecraft:is_beach",
+        "#c:is_mushroom",
+        "#minecraft:is_nether",
+        "#minecraft:is_end",
+        "#c:is_void",
+        "#c:is_hot"
+       ],
+       "temperature": [
+        -9,
+        -0.3
+       ],
+       "preset": [
+        4.5,
+        5.5
+       ]
+      },
+      {
+       "biome": "minecraft:meadow",
+       "height": [
+        118,
+        999
+       ],
+       "humidity": [
+        -9,
+        0.1
+       ],
+       "preset": [
+        4.5,
+        5.5
+       ]
+      },
+      {
+       "biome": "#c:is_swamp",
+       "require": [
+        "#minecraft:is_overworld"
+       ],
+       "patch": 384,
+       "exclude": [
+        "#c:is_cave",
+        "#c:is_underground",
+        "#minecraft:is_ocean",
+        "#minecraft:is_deep_ocean",
+        "#minecraft:is_river",
+        "#minecraft:is_beach",
+        "#c:is_mushroom",
+        "#minecraft:is_nether",
+        "#minecraft:is_end",
+        "#c:is_void",
+        "#c:is_hot"
+       ],
+       "humidity": [
+        0.55,
+        9
+       ],
+       "height": [
+        -999,
+        77
+       ],
+       "preset": [
+        4.5,
+        5.5
+       ]
+      },
+      {
+       "biome": "#minecraft:is_forest",
+       "require": [
+        "#minecraft:is_overworld"
+       ],
+       "patch": 384,
+       "exclude": [
+        "#c:is_cave",
+        "#c:is_underground",
+        "#minecraft:is_ocean",
+        "#minecraft:is_deep_ocean",
+        "#minecraft:is_river",
+        "#minecraft:is_beach",
+        "#c:is_mushroom",
+        "#minecraft:is_nether",
+        "#minecraft:is_end",
+        "#c:is_void",
+        "#c:is_hot",
+        "#c:is_cold",
+        "#c:is_snowy",
+        "#minecraft:is_jungle",
+        "#minecraft:is_badlands",
+        "#minecraft:is_taiga"
+       ],
+       "humidity": [
+        0.0,
+        9
+       ],
+       "preset": [
+        4.5,
+        5.5
+       ]
+      },
+      {
+       "biome": "#c:is_plains",
+       "require": [
+        "#minecraft:is_overworld"
+       ],
+       "patch": 384,
+       "exclude": [
+        "#c:is_cave",
+        "#c:is_underground",
+        "#minecraft:is_ocean",
+        "#minecraft:is_deep_ocean",
+        "#minecraft:is_river",
+        "#minecraft:is_beach",
+        "#c:is_mushroom",
+        "#minecraft:is_nether",
+        "#minecraft:is_end",
+        "#c:is_void",
+        "#c:is_hot",
+        "#c:is_cold",
+        "#c:is_snowy",
+        "#minecraft:is_jungle",
+        "#minecraft:is_badlands",
+        "#c:is_desert",
+        "#minecraft:is_savanna"
+       ],
+       "preset": [
+        4.5,
+        5.5
+       ]
+      },
+      {
+       "biome": "minecraft:plains",
+       "preset": [
+        4.5,
+        5.5
+       ]
+      },
+      {
+       "biome": "minecraft:crimson_forest",
+       "temperature": [
+        0.5,
+        9
+       ],
+       "depth": [
+        -999,
+        -24
+       ],
+       "preset": [
+        5.5,
+        6.5
+       ]
+      },
+      {
+       "biome": "minecraft:warped_forest",
+       "depth": [
+        -999,
+        -24
+       ],
+       "preset": [
+        5.5,
+        6.5
+       ]
+      },
+      {
+       "biome": "minecraft:soul_sand_valley",
+       "river": [
+        0,
+        0.6
+       ],
+       "above_sea": [
+        -12,
+        4
+       ],
+       "preset": [
+        5.5,
+        6.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_lukewarm_ocean",
+       "above_sea": [
+        -999,
+        -12
+       ],
+       "preset": [
+        5.5,
+        6.5
+       ]
+      },
+      {
+       "biome": "minecraft:warm_ocean",
+       "above_sea": [
+        -999,
+        0
+       ],
+       "preset": [
+        5.5,
+        6.5
+       ]
+      },
+      {
+       "biome": "minecraft:soul_sand_valley",
+       "above_sea": [
+        0,
+        3
+       ],
+       "river": [
+        0.95,
+        9
+       ],
+       "preset": [
+        5.5,
+        6.5
+       ]
+      },
+      {
+       "biome": "minecraft:crimson_forest",
+       "temperature": [
+        0.5,
+        9
+       ],
+       "preset": [
+        5.5,
+        6.5
+       ]
+      },
+      {
+       "biome": "minecraft:warped_forest",
+       "preset": [
+        5.5,
+        6.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_ocean",
+       "above_sea": [
+        -999,
+        -12
+       ],
+       "preset": [
+        6.5,
+        7.5
+       ]
+      },
+      {
+       "biome": "minecraft:ocean",
+       "above_sea": [
+        -999,
+        0
+       ],
+       "preset": [
+        6.5,
+        7.5
+       ]
+      },
+      {
+       "biome": "minecraft:end_barrens",
+       "preset": [
+        6.5,
+        7.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_ocean",
+       "above_sea": [
+        -999,
+        -12
+       ],
+       "preset": [
+        7.5,
+        8.5
+       ]
+      },
+      {
+       "biome": "minecraft:ocean",
+       "above_sea": [
+        -999,
+        0
+       ],
+       "preset": [
+        7.5,
+        8.5
+       ]
+      },
+      {
+       "biome": "minecraft:end_barrens",
+       "preset": [
+        7.5,
+        8.5
+       ]
+      },
+      {
+       "biome": "minecraft:snowy_taiga",
+       "temperature": [
+        -99,
+        -9
+       ],
+       "humidity": [
+        0,
+        9
+       ],
+       "depth": [
+        -999,
+        -24
+       ],
+       "preset": [
+        8.5,
+        9.5
+       ]
+      },
+      {
+       "biome": "minecraft:snowy_plains",
+       "temperature": [
+        -99,
+        -9
+       ],
+       "depth": [
+        -999,
+        -24
+       ],
+       "preset": [
+        8.5,
+        9.5
+       ]
+      },
+      {
+       "biome": "minecraft:jungle",
+       "temperature": [
+        9,
+        99
+       ],
+       "humidity": [
+        0.3,
+        9
+       ],
+       "depth": [
+        -999,
+        -24
+       ],
+       "preset": [
+        8.5,
+        9.5
+       ]
+      },
+      {
+       "biome": "minecraft:desert",
+       "temperature": [
+        9,
+        99
+       ],
+       "humidity": [
+        -9,
+        -0.2
+       ],
+       "depth": [
+        -999,
+        -24
+       ],
+       "preset": [
+        8.5,
+        9.5
+       ]
+      },
+      {
+       "biome": "minecraft:savanna",
+       "temperature": [
+        9,
+        99
+       ],
+       "depth": [
+        -999,
+        -24
+       ],
+       "preset": [
+        8.5,
+        9.5
+       ]
+      },
+      {
+       "biome": "#minecraft:is_taiga",
+       "require": [
+        "#minecraft:is_overworld"
+       ],
+       "patch": 384,
+       "exclude": [
+        "#c:is_cave",
+        "#c:is_underground",
+        "#minecraft:is_ocean",
+        "#minecraft:is_deep_ocean",
+        "#minecraft:is_river",
+        "#minecraft:is_beach",
+        "#c:is_mushroom",
+        "#minecraft:is_nether",
+        "#minecraft:is_end",
+        "#c:is_void",
+        "#c:is_hot"
+       ],
+       "temperature": [
+        -9,
+        -0.3
+       ],
+       "depth": [
+        -999,
+        -24
+       ],
+       "preset": [
+        8.5,
+        9.5
+       ]
+      },
+      {
+       "biome": "#minecraft:is_forest",
+       "require": [
+        "#minecraft:is_overworld"
+       ],
+       "patch": 384,
+       "exclude": [
+        "#c:is_cave",
+        "#c:is_underground",
+        "#minecraft:is_ocean",
+        "#minecraft:is_deep_ocean",
+        "#minecraft:is_river",
+        "#minecraft:is_beach",
+        "#c:is_mushroom",
+        "#minecraft:is_nether",
+        "#minecraft:is_end",
+        "#c:is_void",
+        "#c:is_hot",
+        "#c:is_cold",
+        "#c:is_snowy",
+        "#minecraft:is_jungle",
+        "#minecraft:is_badlands",
+        "#minecraft:is_taiga"
+       ],
+       "humidity": [
+        0.0,
+        9
+       ],
+       "depth": [
+        -999,
+        -24
+       ],
+       "preset": [
+        8.5,
+        9.5
+       ]
+      },
+      {
+       "biome": "#c:is_plains",
+       "require": [
+        "#minecraft:is_overworld"
+       ],
+       "patch": 384,
+       "exclude": [
+        "#c:is_cave",
+        "#c:is_underground",
+        "#minecraft:is_ocean",
+        "#minecraft:is_deep_ocean",
+        "#minecraft:is_river",
+        "#minecraft:is_beach",
+        "#c:is_mushroom",
+        "#minecraft:is_nether",
+        "#minecraft:is_end",
+        "#c:is_void",
+        "#c:is_hot",
+        "#c:is_cold",
+        "#c:is_snowy",
+        "#minecraft:is_jungle",
+        "#minecraft:is_badlands",
+        "#c:is_desert",
+        "#minecraft:is_savanna"
+       ],
+       "depth": [
+        -999,
+        -24
+       ],
+       "preset": [
+        8.5,
+        9.5
+       ]
+      },
+      {
+       "biome": "minecraft:plains",
+       "depth": [
+        -999,
+        -24
+       ],
+       "preset": [
+        8.5,
+        9.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        108,
+        128
+       ],
+       "depth": [
+        148,
+        9999
+       ],
+       "preset": [
+        8.5,
+        9.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        128,
+        148
+       ],
+       "depth": [
+        168,
+        9999
+       ],
+       "preset": [
+        8.5,
+        9.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        148,
+        168
+       ],
+       "depth": [
+        188,
+        9999
+       ],
+       "preset": [
+        8.5,
+        9.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        168,
+        188
+       ],
+       "depth": [
+        208,
+        9999
+       ],
+       "preset": [
+        8.5,
+        9.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        188,
+        208
+       ],
+       "depth": [
+        228,
+        9999
+       ],
+       "preset": [
+        8.5,
+        9.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        208,
+        228
+       ],
+       "depth": [
+        248,
+        9999
+       ],
+       "preset": [
+        8.5,
+        9.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        228,
+        248
+       ],
+       "depth": [
+        268,
+        9999
+       ],
+       "preset": [
+        8.5,
+        9.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        248,
+        268
+       ],
+       "depth": [
+        288,
+        9999
+       ],
+       "preset": [
+        8.5,
+        9.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        268,
+        288
+       ],
+       "depth": [
+        308,
+        9999
+       ],
+       "preset": [
+        8.5,
+        9.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        288,
+        308
+       ],
+       "depth": [
+        328,
+        9999
+       ],
+       "preset": [
+        8.5,
+        9.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        308,
+        328
+       ],
+       "depth": [
+        348,
+        9999
+       ],
+       "preset": [
+        8.5,
+        9.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        328,
+        348
+       ],
+       "depth": [
+        368,
+        9999
+       ],
+       "preset": [
+        8.5,
+        9.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        348,
+        368
+       ],
+       "depth": [
+        388,
+        9999
+       ],
+       "preset": [
+        8.5,
+        9.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        368,
+        388
+       ],
+       "depth": [
+        408,
+        9999
+       ],
+       "preset": [
+        8.5,
+        9.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        388,
+        408
+       ],
+       "depth": [
+        428,
+        9999
+       ],
+       "preset": [
+        8.5,
+        9.5
+       ]
+      },
+      {
+       "biome": "#c:is_cave",
+       "require": [
+        "#minecraft:is_overworld"
+       ],
+       "patch": 256,
+       "exclude": [
+        "#minecraft:is_nether",
+        "#minecraft:is_end",
+        "minecraft:deep_dark"
+       ],
+       "depth": [
+        32,
+        999
+       ],
+       "preset": [
+        8.5,
+        9.5
+       ]
+      },
+      {
+       "biome": "minecraft:frozen_river",
+       "river": [
+        0,
+        0.6
+       ],
+       "above_sea": [
+        -12,
+        4
+       ],
+       "temperature": [
+        -99,
+        -9
+       ],
+       "preset": [
+        8.5,
+        9.5
+       ]
+      },
+      {
+       "biome": "minecraft:river",
+       "river": [
+        0,
+        0.6
+       ],
+       "above_sea": [
+        -12,
+        4
+       ],
+       "preset": [
+        8.5,
+        9.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_frozen_ocean",
+       "above_sea": [
+        -999,
+        -12
+       ],
+       "temperature": [
+        -99,
+        -9
+       ],
+       "preset": [
+        8.5,
+        9.5
+       ]
+      },
+      {
+       "biome": "minecraft:frozen_ocean",
+       "above_sea": [
+        -999,
+        0
+       ],
+       "temperature": [
+        -99,
+        -9
+       ],
+       "preset": [
+        8.5,
+        9.5
+       ]
+      },
+      {
+       "biome": "minecraft:warm_ocean",
+       "above_sea": [
+        -999,
+        0
+       ],
+       "temperature": [
+        9,
+        99
+       ],
+       "preset": [
+        8.5,
+        9.5
+       ]
+      },
+      {
+       "biome": "minecraft:snowy_beach",
+       "above_sea": [
+        0,
+        3
+       ],
+       "river": [
+        0.95,
+        9
+       ],
+       "temperature": [
+        -99,
+        -9
+       ],
+       "preset": [
+        8.5,
+        9.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_cold_ocean",
+       "above_sea": [
+        -999,
+        -12
+       ],
+       "temperature": [
+        -9,
+        -0.4
+       ],
+       "preset": [
+        8.5,
+        9.5
+       ]
+      },
+      {
+       "biome": "minecraft:cold_ocean",
+       "above_sea": [
+        -999,
+        0
+       ],
+       "temperature": [
+        -9,
+        -0.4
+       ],
+       "preset": [
+        8.5,
+        9.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_ocean",
+       "above_sea": [
+        -999,
+        -12
+       ],
+       "preset": [
+        8.5,
+        9.5
+       ]
+      },
+      {
+       "biome": "minecraft:ocean",
+       "above_sea": [
+        -999,
+        0
+       ],
+       "preset": [
+        8.5,
+        9.5
+       ]
+      },
+      {
+       "biome": "minecraft:mushroom_fields",
+       "above_sea": [
+        0,
+        12
+       ],
+       "humidity": [
+        0.5,
+        9
+       ],
+       "temperature": [
+        -0.55,
+        0.55
+       ],
+       "river": [
+        0.95,
+        9
+       ],
+       "preset": [
+        8.5,
+        9.5
+       ]
+      },
+      {
+       "biome": "minecraft:beach",
+       "above_sea": [
+        0,
+        3
+       ],
+       "river": [
+        0.95,
+        9
+       ],
+       "preset": [
+        8.5,
+        9.5
+       ]
+      },
+      {
+       "biome": "minecraft:snowy_taiga",
+       "temperature": [
+        -99,
+        -9
+       ],
+       "humidity": [
+        0,
+        9
+       ],
+       "preset": [
+        8.5,
+        9.5
+       ]
+      },
+      {
+       "biome": "minecraft:snowy_plains",
+       "temperature": [
+        -99,
+        -9
+       ],
+       "preset": [
+        8.5,
+        9.5
+       ]
+      },
+      {
+       "biome": "minecraft:jungle",
+       "temperature": [
+        9,
+        99
+       ],
+       "humidity": [
+        0.3,
+        9
+       ],
+       "preset": [
+        8.5,
+        9.5
+       ]
+      },
+      {
+       "biome": "minecraft:desert",
+       "temperature": [
+        9,
+        99
+       ],
+       "humidity": [
+        -9,
+        -0.2
+       ],
+       "preset": [
+        8.5,
+        9.5
+       ]
+      },
+      {
+       "biome": "minecraft:savanna",
+       "temperature": [
+        9,
+        99
+       ],
+       "preset": [
+        8.5,
+        9.5
+       ]
+      },
+      {
+       "biome": "#minecraft:is_taiga",
+       "require": [
+        "#minecraft:is_overworld"
+       ],
+       "patch": 384,
+       "exclude": [
+        "#c:is_cave",
+        "#c:is_underground",
+        "#minecraft:is_ocean",
+        "#minecraft:is_deep_ocean",
+        "#minecraft:is_river",
+        "#minecraft:is_beach",
+        "#c:is_mushroom",
+        "#minecraft:is_nether",
+        "#minecraft:is_end",
+        "#c:is_void",
+        "#c:is_hot"
+       ],
+       "temperature": [
+        -9,
+        -0.3
+       ],
+       "preset": [
+        8.5,
+        9.5
+       ]
+      },
+      {
+       "biome": "minecraft:meadow",
+       "height": [
+        118,
+        999
+       ],
+       "humidity": [
+        -9,
+        0.1
+       ],
+       "preset": [
+        8.5,
+        9.5
+       ]
+      },
+      {
+       "biome": "#c:is_swamp",
+       "require": [
+        "#minecraft:is_overworld"
+       ],
+       "patch": 384,
+       "exclude": [
+        "#c:is_cave",
+        "#c:is_underground",
+        "#minecraft:is_ocean",
+        "#minecraft:is_deep_ocean",
+        "#minecraft:is_river",
+        "#minecraft:is_beach",
+        "#c:is_mushroom",
+        "#minecraft:is_nether",
+        "#minecraft:is_end",
+        "#c:is_void",
+        "#c:is_hot"
+       ],
+       "humidity": [
+        0.55,
+        9
+       ],
+       "height": [
+        -999,
+        77
+       ],
+       "preset": [
+        8.5,
+        9.5
+       ]
+      },
+      {
+       "biome": "#minecraft:is_forest",
+       "require": [
+        "#minecraft:is_overworld"
+       ],
+       "patch": 384,
+       "exclude": [
+        "#c:is_cave",
+        "#c:is_underground",
+        "#minecraft:is_ocean",
+        "#minecraft:is_deep_ocean",
+        "#minecraft:is_river",
+        "#minecraft:is_beach",
+        "#c:is_mushroom",
+        "#minecraft:is_nether",
+        "#minecraft:is_end",
+        "#c:is_void",
+        "#c:is_hot",
+        "#c:is_cold",
+        "#c:is_snowy",
+        "#minecraft:is_jungle",
+        "#minecraft:is_badlands",
+        "#minecraft:is_taiga"
+       ],
+       "humidity": [
+        0.0,
+        9
+       ],
+       "preset": [
+        8.5,
+        9.5
+       ]
+      },
+      {
+       "biome": "#c:is_plains",
+       "require": [
+        "#minecraft:is_overworld"
+       ],
+       "patch": 384,
+       "exclude": [
+        "#c:is_cave",
+        "#c:is_underground",
+        "#minecraft:is_ocean",
+        "#minecraft:is_deep_ocean",
+        "#minecraft:is_river",
+        "#minecraft:is_beach",
+        "#c:is_mushroom",
+        "#minecraft:is_nether",
+        "#minecraft:is_end",
+        "#c:is_void",
+        "#c:is_hot",
+        "#c:is_cold",
+        "#c:is_snowy",
+        "#minecraft:is_jungle",
+        "#minecraft:is_badlands",
+        "#c:is_desert",
+        "#minecraft:is_savanna"
+       ],
+       "preset": [
+        8.5,
+        9.5
+       ]
+      },
+      {
+       "biome": "minecraft:plains",
+       "preset": [
+        8.5,
+        9.5
+       ]
+      },
+      {
+       "biome": "minecraft:snowy_taiga",
+       "temperature": [
+        -99,
+        -9
+       ],
+       "humidity": [
+        0,
+        9
+       ],
+       "depth": [
+        -999,
+        -24
+       ],
+       "preset": [
+        9.5,
+        10.5
+       ]
+      },
+      {
+       "biome": "minecraft:snowy_plains",
+       "temperature": [
+        -99,
+        -9
+       ],
+       "depth": [
+        -999,
+        -24
+       ],
+       "preset": [
+        9.5,
+        10.5
+       ]
+      },
+      {
+       "biome": "minecraft:jungle",
+       "temperature": [
+        9,
+        99
+       ],
+       "humidity": [
+        0.3,
+        9
+       ],
+       "depth": [
+        -999,
+        -24
+       ],
+       "preset": [
+        9.5,
+        10.5
+       ]
+      },
+      {
+       "biome": "minecraft:desert",
+       "temperature": [
+        9,
+        99
+       ],
+       "humidity": [
+        -9,
+        -0.2
+       ],
+       "depth": [
+        -999,
+        -24
+       ],
+       "preset": [
+        9.5,
+        10.5
+       ]
+      },
+      {
+       "biome": "minecraft:savanna",
+       "temperature": [
+        9,
+        99
+       ],
+       "depth": [
+        -999,
+        -24
+       ],
+       "preset": [
+        9.5,
+        10.5
+       ]
+      },
+      {
+       "biome": "#minecraft:is_taiga",
+       "require": [
+        "#minecraft:is_overworld"
+       ],
+       "patch": 384,
+       "exclude": [
+        "#c:is_cave",
+        "#c:is_underground",
+        "#minecraft:is_ocean",
+        "#minecraft:is_deep_ocean",
+        "#minecraft:is_river",
+        "#minecraft:is_beach",
+        "#c:is_mushroom",
+        "#minecraft:is_nether",
+        "#minecraft:is_end",
+        "#c:is_void",
+        "#c:is_hot"
+       ],
+       "temperature": [
+        -9,
+        -0.3
+       ],
+       "depth": [
+        -999,
+        -24
+       ],
+       "preset": [
+        9.5,
+        10.5
+       ]
+      },
+      {
+       "biome": "#minecraft:is_forest",
+       "require": [
+        "#minecraft:is_overworld"
+       ],
+       "patch": 384,
+       "exclude": [
+        "#c:is_cave",
+        "#c:is_underground",
+        "#minecraft:is_ocean",
+        "#minecraft:is_deep_ocean",
+        "#minecraft:is_river",
+        "#minecraft:is_beach",
+        "#c:is_mushroom",
+        "#minecraft:is_nether",
+        "#minecraft:is_end",
+        "#c:is_void",
+        "#c:is_hot",
+        "#c:is_cold",
+        "#c:is_snowy",
+        "#minecraft:is_jungle",
+        "#minecraft:is_badlands",
+        "#minecraft:is_taiga"
+       ],
+       "humidity": [
+        0.0,
+        9
+       ],
+       "depth": [
+        -999,
+        -24
+       ],
+       "preset": [
+        9.5,
+        10.5
+       ]
+      },
+      {
+       "biome": "#c:is_plains",
+       "require": [
+        "#minecraft:is_overworld"
+       ],
+       "patch": 384,
+       "exclude": [
+        "#c:is_cave",
+        "#c:is_underground",
+        "#minecraft:is_ocean",
+        "#minecraft:is_deep_ocean",
+        "#minecraft:is_river",
+        "#minecraft:is_beach",
+        "#c:is_mushroom",
+        "#minecraft:is_nether",
+        "#minecraft:is_end",
+        "#c:is_void",
+        "#c:is_hot",
+        "#c:is_cold",
+        "#c:is_snowy",
+        "#minecraft:is_jungle",
+        "#minecraft:is_badlands",
+        "#c:is_desert",
+        "#minecraft:is_savanna"
+       ],
+       "depth": [
+        -999,
+        -24
+       ],
+       "preset": [
+        9.5,
+        10.5
+       ]
+      },
+      {
+       "biome": "minecraft:plains",
+       "depth": [
+        -999,
+        -24
+       ],
+       "preset": [
+        9.5,
+        10.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        108,
+        128
+       ],
+       "depth": [
+        148,
+        9999
+       ],
+       "preset": [
+        9.5,
+        10.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        128,
+        148
+       ],
+       "depth": [
+        168,
+        9999
+       ],
+       "preset": [
+        9.5,
+        10.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        148,
+        168
+       ],
+       "depth": [
+        188,
+        9999
+       ],
+       "preset": [
+        9.5,
+        10.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        168,
+        188
+       ],
+       "depth": [
+        208,
+        9999
+       ],
+       "preset": [
+        9.5,
+        10.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        188,
+        208
+       ],
+       "depth": [
+        228,
+        9999
+       ],
+       "preset": [
+        9.5,
+        10.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        208,
+        228
+       ],
+       "depth": [
+        248,
+        9999
+       ],
+       "preset": [
+        9.5,
+        10.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        228,
+        248
+       ],
+       "depth": [
+        268,
+        9999
+       ],
+       "preset": [
+        9.5,
+        10.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        248,
+        268
+       ],
+       "depth": [
+        288,
+        9999
+       ],
+       "preset": [
+        9.5,
+        10.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        268,
+        288
+       ],
+       "depth": [
+        308,
+        9999
+       ],
+       "preset": [
+        9.5,
+        10.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        288,
+        308
+       ],
+       "depth": [
+        328,
+        9999
+       ],
+       "preset": [
+        9.5,
+        10.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        308,
+        328
+       ],
+       "depth": [
+        348,
+        9999
+       ],
+       "preset": [
+        9.5,
+        10.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        328,
+        348
+       ],
+       "depth": [
+        368,
+        9999
+       ],
+       "preset": [
+        9.5,
+        10.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        348,
+        368
+       ],
+       "depth": [
+        388,
+        9999
+       ],
+       "preset": [
+        9.5,
+        10.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        368,
+        388
+       ],
+       "depth": [
+        408,
+        9999
+       ],
+       "preset": [
+        9.5,
+        10.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        388,
+        408
+       ],
+       "depth": [
+        428,
+        9999
+       ],
+       "preset": [
+        9.5,
+        10.5
+       ]
+      },
+      {
+       "biome": "#c:is_cave",
+       "require": [
+        "#minecraft:is_overworld"
+       ],
+       "patch": 256,
+       "exclude": [
+        "#minecraft:is_nether",
+        "#minecraft:is_end",
+        "minecraft:deep_dark"
+       ],
+       "depth": [
+        32,
+        999
+       ],
+       "preset": [
+        9.5,
+        10.5
+       ]
+      },
+      {
+       "biome": "minecraft:frozen_river",
+       "river": [
+        0,
+        0.6
+       ],
+       "above_sea": [
+        -12,
+        4
+       ],
+       "temperature": [
+        -99,
+        -9
+       ],
+       "preset": [
+        9.5,
+        10.5
+       ]
+      },
+      {
+       "biome": "minecraft:river",
+       "river": [
+        0,
+        0.6
+       ],
+       "above_sea": [
+        -12,
+        4
+       ],
+       "preset": [
+        9.5,
+        10.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_frozen_ocean",
+       "above_sea": [
+        -999,
+        -12
+       ],
+       "temperature": [
+        -99,
+        -9
+       ],
+       "preset": [
+        9.5,
+        10.5
+       ]
+      },
+      {
+       "biome": "minecraft:frozen_ocean",
+       "above_sea": [
+        -999,
+        0
+       ],
+       "temperature": [
+        -99,
+        -9
+       ],
+       "preset": [
+        9.5,
+        10.5
+       ]
+      },
+      {
+       "biome": "minecraft:warm_ocean",
+       "above_sea": [
+        -999,
+        0
+       ],
+       "temperature": [
+        9,
+        99
+       ],
+       "preset": [
+        9.5,
+        10.5
+       ]
+      },
+      {
+       "biome": "minecraft:snowy_beach",
+       "above_sea": [
+        0,
+        3
+       ],
+       "river": [
+        0.95,
+        9
+       ],
+       "temperature": [
+        -99,
+        -9
+       ],
+       "preset": [
+        9.5,
+        10.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_cold_ocean",
+       "above_sea": [
+        -999,
+        -12
+       ],
+       "temperature": [
+        -9,
+        -0.4
+       ],
+       "preset": [
+        9.5,
+        10.5
+       ]
+      },
+      {
+       "biome": "minecraft:cold_ocean",
+       "above_sea": [
+        -999,
+        0
+       ],
+       "temperature": [
+        -9,
+        -0.4
+       ],
+       "preset": [
+        9.5,
+        10.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_ocean",
+       "above_sea": [
+        -999,
+        -12
+       ],
+       "preset": [
+        9.5,
+        10.5
+       ]
+      },
+      {
+       "biome": "minecraft:ocean",
+       "above_sea": [
+        -999,
+        0
+       ],
+       "preset": [
+        9.5,
+        10.5
+       ]
+      },
+      {
+       "biome": "minecraft:mushroom_fields",
+       "above_sea": [
+        0,
+        12
+       ],
+       "humidity": [
+        0.5,
+        9
+       ],
+       "temperature": [
+        -0.55,
+        0.55
+       ],
+       "river": [
+        0.95,
+        9
+       ],
+       "preset": [
+        9.5,
+        10.5
+       ]
+      },
+      {
+       "biome": "minecraft:beach",
+       "above_sea": [
+        0,
+        3
+       ],
+       "river": [
+        0.95,
+        9
+       ],
+       "preset": [
+        9.5,
+        10.5
+       ]
+      },
+      {
+       "biome": "minecraft:snowy_taiga",
+       "temperature": [
+        -99,
+        -9
+       ],
+       "humidity": [
+        0,
+        9
+       ],
+       "preset": [
+        9.5,
+        10.5
+       ]
+      },
+      {
+       "biome": "minecraft:snowy_plains",
+       "temperature": [
+        -99,
+        -9
+       ],
+       "preset": [
+        9.5,
+        10.5
+       ]
+      },
+      {
+       "biome": "minecraft:jungle",
+       "temperature": [
+        9,
+        99
+       ],
+       "humidity": [
+        0.3,
+        9
+       ],
+       "preset": [
+        9.5,
+        10.5
+       ]
+      },
+      {
+       "biome": "minecraft:desert",
+       "temperature": [
+        9,
+        99
+       ],
+       "humidity": [
+        -9,
+        -0.2
+       ],
+       "preset": [
+        9.5,
+        10.5
+       ]
+      },
+      {
+       "biome": "minecraft:savanna",
+       "temperature": [
+        9,
+        99
+       ],
+       "preset": [
+        9.5,
+        10.5
+       ]
+      },
+      {
+       "biome": "#minecraft:is_taiga",
+       "require": [
+        "#minecraft:is_overworld"
+       ],
+       "patch": 384,
+       "exclude": [
+        "#c:is_cave",
+        "#c:is_underground",
+        "#minecraft:is_ocean",
+        "#minecraft:is_deep_ocean",
+        "#minecraft:is_river",
+        "#minecraft:is_beach",
+        "#c:is_mushroom",
+        "#minecraft:is_nether",
+        "#minecraft:is_end",
+        "#c:is_void",
+        "#c:is_hot"
+       ],
+       "temperature": [
+        -9,
+        -0.3
+       ],
+       "preset": [
+        9.5,
+        10.5
+       ]
+      },
+      {
+       "biome": "minecraft:meadow",
+       "height": [
+        118,
+        999
+       ],
+       "humidity": [
+        -9,
+        0.1
+       ],
+       "preset": [
+        9.5,
+        10.5
+       ]
+      },
+      {
+       "biome": "#c:is_swamp",
+       "require": [
+        "#minecraft:is_overworld"
+       ],
+       "patch": 384,
+       "exclude": [
+        "#c:is_cave",
+        "#c:is_underground",
+        "#minecraft:is_ocean",
+        "#minecraft:is_deep_ocean",
+        "#minecraft:is_river",
+        "#minecraft:is_beach",
+        "#c:is_mushroom",
+        "#minecraft:is_nether",
+        "#minecraft:is_end",
+        "#c:is_void",
+        "#c:is_hot"
+       ],
+       "humidity": [
+        0.55,
+        9
+       ],
+       "height": [
+        -999,
+        77
+       ],
+       "preset": [
+        9.5,
+        10.5
+       ]
+      },
+      {
+       "biome": "#minecraft:is_forest",
+       "require": [
+        "#minecraft:is_overworld"
+       ],
+       "patch": 384,
+       "exclude": [
+        "#c:is_cave",
+        "#c:is_underground",
+        "#minecraft:is_ocean",
+        "#minecraft:is_deep_ocean",
+        "#minecraft:is_river",
+        "#minecraft:is_beach",
+        "#c:is_mushroom",
+        "#minecraft:is_nether",
+        "#minecraft:is_end",
+        "#c:is_void",
+        "#c:is_hot",
+        "#c:is_cold",
+        "#c:is_snowy",
+        "#minecraft:is_jungle",
+        "#minecraft:is_badlands",
+        "#minecraft:is_taiga"
+       ],
+       "humidity": [
+        0.0,
+        9
+       ],
+       "preset": [
+        9.5,
+        10.5
+       ]
+      },
+      {
+       "biome": "#c:is_plains",
+       "require": [
+        "#minecraft:is_overworld"
+       ],
+       "patch": 384,
+       "exclude": [
+        "#c:is_cave",
+        "#c:is_underground",
+        "#minecraft:is_ocean",
+        "#minecraft:is_deep_ocean",
+        "#minecraft:is_river",
+        "#minecraft:is_beach",
+        "#c:is_mushroom",
+        "#minecraft:is_nether",
+        "#minecraft:is_end",
+        "#c:is_void",
+        "#c:is_hot",
+        "#c:is_cold",
+        "#c:is_snowy",
+        "#minecraft:is_jungle",
+        "#minecraft:is_badlands",
+        "#c:is_desert",
+        "#minecraft:is_savanna"
+       ],
+       "preset": [
+        9.5,
+        10.5
+       ]
+      },
+      {
+       "biome": "minecraft:plains",
+       "preset": [
+        9.5,
+        10.5
+       ]
+      },
+      {
+       "biome": "minecraft:snowy_taiga",
+       "temperature": [
+        -99,
+        -9
+       ],
+       "humidity": [
+        0,
+        9
+       ],
+       "depth": [
+        -999,
+        -24
+       ],
+       "preset": [
+        10.5,
+        11.5
+       ]
+      },
+      {
+       "biome": "minecraft:snowy_plains",
+       "temperature": [
+        -99,
+        -9
+       ],
+       "depth": [
+        -999,
+        -24
+       ],
+       "preset": [
+        10.5,
+        11.5
+       ]
+      },
+      {
+       "biome": "minecraft:jungle",
+       "temperature": [
+        9,
+        99
+       ],
+       "humidity": [
+        0.3,
+        9
+       ],
+       "depth": [
+        -999,
+        -24
+       ],
+       "preset": [
+        10.5,
+        11.5
+       ]
+      },
+      {
+       "biome": "minecraft:desert",
+       "temperature": [
+        9,
+        99
+       ],
+       "humidity": [
+        -9,
+        -0.2
+       ],
+       "depth": [
+        -999,
+        -24
+       ],
+       "preset": [
+        10.5,
+        11.5
+       ]
+      },
+      {
+       "biome": "minecraft:savanna",
+       "temperature": [
+        9,
+        99
+       ],
+       "depth": [
+        -999,
+        -24
+       ],
+       "preset": [
+        10.5,
+        11.5
+       ]
+      },
+      {
+       "biome": "#minecraft:is_taiga",
+       "require": [
+        "#minecraft:is_overworld"
+       ],
+       "patch": 384,
+       "exclude": [
+        "#c:is_cave",
+        "#c:is_underground",
+        "#minecraft:is_ocean",
+        "#minecraft:is_deep_ocean",
+        "#minecraft:is_river",
+        "#minecraft:is_beach",
+        "#c:is_mushroom",
+        "#minecraft:is_nether",
+        "#minecraft:is_end",
+        "#c:is_void",
+        "#c:is_hot"
+       ],
+       "temperature": [
+        -9,
+        -0.3
+       ],
+       "depth": [
+        -999,
+        -24
+       ],
+       "preset": [
+        10.5,
+        11.5
+       ]
+      },
+      {
+       "biome": "#minecraft:is_forest",
+       "require": [
+        "#minecraft:is_overworld"
+       ],
+       "patch": 384,
+       "exclude": [
+        "#c:is_cave",
+        "#c:is_underground",
+        "#minecraft:is_ocean",
+        "#minecraft:is_deep_ocean",
+        "#minecraft:is_river",
+        "#minecraft:is_beach",
+        "#c:is_mushroom",
+        "#minecraft:is_nether",
+        "#minecraft:is_end",
+        "#c:is_void",
+        "#c:is_hot",
+        "#c:is_cold",
+        "#c:is_snowy",
+        "#minecraft:is_jungle",
+        "#minecraft:is_badlands",
+        "#minecraft:is_taiga"
+       ],
+       "humidity": [
+        0.0,
+        9
+       ],
+       "depth": [
+        -999,
+        -24
+       ],
+       "preset": [
+        10.5,
+        11.5
+       ]
+      },
+      {
+       "biome": "#c:is_plains",
+       "require": [
+        "#minecraft:is_overworld"
+       ],
+       "patch": 384,
+       "exclude": [
+        "#c:is_cave",
+        "#c:is_underground",
+        "#minecraft:is_ocean",
+        "#minecraft:is_deep_ocean",
+        "#minecraft:is_river",
+        "#minecraft:is_beach",
+        "#c:is_mushroom",
+        "#minecraft:is_nether",
+        "#minecraft:is_end",
+        "#c:is_void",
+        "#c:is_hot",
+        "#c:is_cold",
+        "#c:is_snowy",
+        "#minecraft:is_jungle",
+        "#minecraft:is_badlands",
+        "#c:is_desert",
+        "#minecraft:is_savanna"
+       ],
+       "depth": [
+        -999,
+        -24
+       ],
+       "preset": [
+        10.5,
+        11.5
+       ]
+      },
+      {
+       "biome": "minecraft:plains",
+       "depth": [
+        -999,
+        -24
+       ],
+       "preset": [
+        10.5,
+        11.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        108,
+        128
+       ],
+       "depth": [
+        148,
+        9999
+       ],
+       "preset": [
+        10.5,
+        11.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        128,
+        148
+       ],
+       "depth": [
+        168,
+        9999
+       ],
+       "preset": [
+        10.5,
+        11.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        148,
+        168
+       ],
+       "depth": [
+        188,
+        9999
+       ],
+       "preset": [
+        10.5,
+        11.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        168,
+        188
+       ],
+       "depth": [
+        208,
+        9999
+       ],
+       "preset": [
+        10.5,
+        11.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        188,
+        208
+       ],
+       "depth": [
+        228,
+        9999
+       ],
+       "preset": [
+        10.5,
+        11.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        208,
+        228
+       ],
+       "depth": [
+        248,
+        9999
+       ],
+       "preset": [
+        10.5,
+        11.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        228,
+        248
+       ],
+       "depth": [
+        268,
+        9999
+       ],
+       "preset": [
+        10.5,
+        11.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        248,
+        268
+       ],
+       "depth": [
+        288,
+        9999
+       ],
+       "preset": [
+        10.5,
+        11.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        268,
+        288
+       ],
+       "depth": [
+        308,
+        9999
+       ],
+       "preset": [
+        10.5,
+        11.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        288,
+        308
+       ],
+       "depth": [
+        328,
+        9999
+       ],
+       "preset": [
+        10.5,
+        11.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        308,
+        328
+       ],
+       "depth": [
+        348,
+        9999
+       ],
+       "preset": [
+        10.5,
+        11.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        328,
+        348
+       ],
+       "depth": [
+        368,
+        9999
+       ],
+       "preset": [
+        10.5,
+        11.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        348,
+        368
+       ],
+       "depth": [
+        388,
+        9999
+       ],
+       "preset": [
+        10.5,
+        11.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        368,
+        388
+       ],
+       "depth": [
+        408,
+        9999
+       ],
+       "preset": [
+        10.5,
+        11.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        388,
+        408
+       ],
+       "depth": [
+        428,
+        9999
+       ],
+       "preset": [
+        10.5,
+        11.5
+       ]
+      },
+      {
+       "biome": "#c:is_cave",
+       "require": [
+        "#minecraft:is_overworld"
+       ],
+       "patch": 256,
+       "exclude": [
+        "#minecraft:is_nether",
+        "#minecraft:is_end",
+        "minecraft:deep_dark"
+       ],
+       "depth": [
+        32,
+        999
+       ],
+       "preset": [
+        10.5,
+        11.5
+       ]
+      },
+      {
+       "biome": "minecraft:frozen_river",
+       "river": [
+        0,
+        0.6
+       ],
+       "above_sea": [
+        -12,
+        4
+       ],
+       "temperature": [
+        -99,
+        -9
+       ],
+       "preset": [
+        10.5,
+        11.5
+       ]
+      },
+      {
+       "biome": "minecraft:river",
+       "river": [
+        0,
+        0.6
+       ],
+       "above_sea": [
+        -12,
+        4
+       ],
+       "preset": [
+        10.5,
+        11.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_frozen_ocean",
+       "above_sea": [
+        -999,
+        -12
+       ],
+       "temperature": [
+        -99,
+        -9
+       ],
+       "preset": [
+        10.5,
+        11.5
+       ]
+      },
+      {
+       "biome": "minecraft:frozen_ocean",
+       "above_sea": [
+        -999,
+        0
+       ],
+       "temperature": [
+        -99,
+        -9
+       ],
+       "preset": [
+        10.5,
+        11.5
+       ]
+      },
+      {
+       "biome": "minecraft:warm_ocean",
+       "above_sea": [
+        -999,
+        0
+       ],
+       "temperature": [
+        9,
+        99
+       ],
+       "preset": [
+        10.5,
+        11.5
+       ]
+      },
+      {
+       "biome": "minecraft:snowy_beach",
+       "above_sea": [
+        0,
+        3
+       ],
+       "river": [
+        0.95,
+        9
+       ],
+       "temperature": [
+        -99,
+        -9
+       ],
+       "preset": [
+        10.5,
+        11.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_cold_ocean",
+       "above_sea": [
+        -999,
+        -12
+       ],
+       "temperature": [
+        -9,
+        -0.4
+       ],
+       "preset": [
+        10.5,
+        11.5
+       ]
+      },
+      {
+       "biome": "minecraft:cold_ocean",
+       "above_sea": [
+        -999,
+        0
+       ],
+       "temperature": [
+        -9,
+        -0.4
+       ],
+       "preset": [
+        10.5,
+        11.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_ocean",
+       "above_sea": [
+        -999,
+        -12
+       ],
+       "preset": [
+        10.5,
+        11.5
+       ]
+      },
+      {
+       "biome": "minecraft:ocean",
+       "above_sea": [
+        -999,
+        0
+       ],
+       "preset": [
+        10.5,
+        11.5
+       ]
+      },
+      {
+       "biome": "minecraft:mushroom_fields",
+       "above_sea": [
+        0,
+        12
+       ],
+       "humidity": [
+        0.5,
+        9
+       ],
+       "temperature": [
+        -0.55,
+        0.55
+       ],
+       "river": [
+        0.95,
+        9
+       ],
+       "preset": [
+        10.5,
+        11.5
+       ]
+      },
+      {
+       "biome": "minecraft:beach",
+       "above_sea": [
+        0,
+        3
+       ],
+       "river": [
+        0.95,
+        9
+       ],
+       "preset": [
+        10.5,
+        11.5
+       ]
+      },
+      {
+       "biome": "minecraft:snowy_taiga",
+       "temperature": [
+        -99,
+        -9
+       ],
+       "humidity": [
+        0,
+        9
+       ],
+       "preset": [
+        10.5,
+        11.5
+       ]
+      },
+      {
+       "biome": "minecraft:snowy_plains",
+       "temperature": [
+        -99,
+        -9
+       ],
+       "preset": [
+        10.5,
+        11.5
+       ]
+      },
+      {
+       "biome": "minecraft:jungle",
+       "temperature": [
+        9,
+        99
+       ],
+       "humidity": [
+        0.3,
+        9
+       ],
+       "preset": [
+        10.5,
+        11.5
+       ]
+      },
+      {
+       "biome": "minecraft:desert",
+       "temperature": [
+        9,
+        99
+       ],
+       "humidity": [
+        -9,
+        -0.2
+       ],
+       "preset": [
+        10.5,
+        11.5
+       ]
+      },
+      {
+       "biome": "minecraft:savanna",
+       "temperature": [
+        9,
+        99
+       ],
+       "preset": [
+        10.5,
+        11.5
+       ]
+      },
+      {
+       "biome": "#minecraft:is_taiga",
+       "require": [
+        "#minecraft:is_overworld"
+       ],
+       "patch": 384,
+       "exclude": [
+        "#c:is_cave",
+        "#c:is_underground",
+        "#minecraft:is_ocean",
+        "#minecraft:is_deep_ocean",
+        "#minecraft:is_river",
+        "#minecraft:is_beach",
+        "#c:is_mushroom",
+        "#minecraft:is_nether",
+        "#minecraft:is_end",
+        "#c:is_void",
+        "#c:is_hot"
+       ],
+       "temperature": [
+        -9,
+        -0.3
+       ],
+       "preset": [
+        10.5,
+        11.5
+       ]
+      },
+      {
+       "biome": "minecraft:meadow",
+       "height": [
+        118,
+        999
+       ],
+       "humidity": [
+        -9,
+        0.1
+       ],
+       "preset": [
+        10.5,
+        11.5
+       ]
+      },
+      {
+       "biome": "#c:is_swamp",
+       "require": [
+        "#minecraft:is_overworld"
+       ],
+       "patch": 384,
+       "exclude": [
+        "#c:is_cave",
+        "#c:is_underground",
+        "#minecraft:is_ocean",
+        "#minecraft:is_deep_ocean",
+        "#minecraft:is_river",
+        "#minecraft:is_beach",
+        "#c:is_mushroom",
+        "#minecraft:is_nether",
+        "#minecraft:is_end",
+        "#c:is_void",
+        "#c:is_hot"
+       ],
+       "humidity": [
+        0.55,
+        9
+       ],
+       "height": [
+        -999,
+        77
+       ],
+       "preset": [
+        10.5,
+        11.5
+       ]
+      },
+      {
+       "biome": "#minecraft:is_forest",
+       "require": [
+        "#minecraft:is_overworld"
+       ],
+       "patch": 384,
+       "exclude": [
+        "#c:is_cave",
+        "#c:is_underground",
+        "#minecraft:is_ocean",
+        "#minecraft:is_deep_ocean",
+        "#minecraft:is_river",
+        "#minecraft:is_beach",
+        "#c:is_mushroom",
+        "#minecraft:is_nether",
+        "#minecraft:is_end",
+        "#c:is_void",
+        "#c:is_hot",
+        "#c:is_cold",
+        "#c:is_snowy",
+        "#minecraft:is_jungle",
+        "#minecraft:is_badlands",
+        "#minecraft:is_taiga"
+       ],
+       "humidity": [
+        0.0,
+        9
+       ],
+       "preset": [
+        10.5,
+        11.5
+       ]
+      },
+      {
+       "biome": "#c:is_plains",
+       "require": [
+        "#minecraft:is_overworld"
+       ],
+       "patch": 384,
+       "exclude": [
+        "#c:is_cave",
+        "#c:is_underground",
+        "#minecraft:is_ocean",
+        "#minecraft:is_deep_ocean",
+        "#minecraft:is_river",
+        "#minecraft:is_beach",
+        "#c:is_mushroom",
+        "#minecraft:is_nether",
+        "#minecraft:is_end",
+        "#c:is_void",
+        "#c:is_hot",
+        "#c:is_cold",
+        "#c:is_snowy",
+        "#minecraft:is_jungle",
+        "#minecraft:is_badlands",
+        "#c:is_desert",
+        "#minecraft:is_savanna"
+       ],
+       "preset": [
+        10.5,
+        11.5
+       ]
+      },
+      {
+       "biome": "minecraft:plains",
+       "preset": [
+        10.5,
+        11.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_ocean",
+       "above_sea": [
+        -999,
+        -12
+       ],
+       "preset": [
+        11.5,
+        12.5
+       ]
+      },
+      {
+       "biome": "minecraft:ocean",
+       "above_sea": [
+        -999,
+        0
+       ],
+       "preset": [
+        11.5,
+        12.5
+       ]
+      },
+      {
+       "biome": "minecraft:jungle",
+       "height": [
+        -999,
+        64
+       ],
+       "humidity": [
+        -0.1,
+        9
+       ],
+       "preset": [
+        11.5,
+        12.5
+       ]
+      },
+      {
+       "biome": "minecraft:lush_caves",
+       "height": [
+        -999,
+        64
+       ],
+       "preset": [
+        11.5,
+        12.5
+       ]
+      },
+      {
+       "biome": "minecraft:snowy_taiga",
+       "temperature": [
+        -99,
+        -9
+       ],
+       "humidity": [
+        0,
+        9
+       ],
+       "preset": [
+        11.5,
+        12.5
+       ]
+      },
+      {
+       "biome": "minecraft:snowy_plains",
+       "temperature": [
+        -99,
+        -9
+       ],
+       "preset": [
+        11.5,
+        12.5
+       ]
+      },
+      {
+       "biome": "minecraft:jungle",
+       "temperature": [
+        9,
+        99
+       ],
+       "humidity": [
+        0.3,
+        9
+       ],
+       "preset": [
+        11.5,
+        12.5
+       ]
+      },
+      {
+       "biome": "minecraft:desert",
+       "temperature": [
+        9,
+        99
+       ],
+       "humidity": [
+        -9,
+        -0.2
+       ],
+       "preset": [
+        11.5,
+        12.5
+       ]
+      },
+      {
+       "biome": "minecraft:savanna",
+       "temperature": [
+        9,
+        99
+       ],
+       "preset": [
+        11.5,
+        12.5
+       ]
+      },
+      {
+       "biome": "#minecraft:is_taiga",
+       "require": [
+        "#minecraft:is_overworld"
+       ],
+       "patch": 384,
+       "exclude": [
+        "#c:is_cave",
+        "#c:is_underground",
+        "#minecraft:is_ocean",
+        "#minecraft:is_deep_ocean",
+        "#minecraft:is_river",
+        "#minecraft:is_beach",
+        "#c:is_mushroom",
+        "#minecraft:is_nether",
+        "#minecraft:is_end",
+        "#c:is_void",
+        "#c:is_hot"
+       ],
+       "temperature": [
+        -9,
+        -0.3
+       ],
+       "preset": [
+        11.5,
+        12.5
+       ]
+      },
+      {
+       "biome": "minecraft:meadow",
+       "height": [
+        -9,
+        999
+       ],
+       "humidity": [
+        -9,
+        0.1
+       ],
+       "preset": [
+        11.5,
+        12.5
+       ]
+      },
+      {
+       "biome": "#c:is_swamp",
+       "require": [
+        "#minecraft:is_overworld"
+       ],
+       "patch": 384,
+       "exclude": [
+        "#c:is_cave",
+        "#c:is_underground",
+        "#minecraft:is_ocean",
+        "#minecraft:is_deep_ocean",
+        "#minecraft:is_river",
+        "#minecraft:is_beach",
+        "#c:is_mushroom",
+        "#minecraft:is_nether",
+        "#minecraft:is_end",
+        "#c:is_void",
+        "#c:is_hot"
+       ],
+       "humidity": [
+        0.55,
+        9
+       ],
+       "height": [
+        -999,
+        -50
+       ],
+       "preset": [
+        11.5,
+        12.5
+       ]
+      },
+      {
+       "biome": "#minecraft:is_forest",
+       "require": [
+        "#minecraft:is_overworld"
+       ],
+       "patch": 384,
+       "exclude": [
+        "#c:is_cave",
+        "#c:is_underground",
+        "#minecraft:is_ocean",
+        "#minecraft:is_deep_ocean",
+        "#minecraft:is_river",
+        "#minecraft:is_beach",
+        "#c:is_mushroom",
+        "#minecraft:is_nether",
+        "#minecraft:is_end",
+        "#c:is_void",
+        "#c:is_hot",
+        "#c:is_cold",
+        "#c:is_snowy",
+        "#minecraft:is_jungle",
+        "#minecraft:is_badlands",
+        "#minecraft:is_taiga"
+       ],
+       "humidity": [
+        0.0,
+        9
+       ],
+       "preset": [
+        11.5,
+        12.5
+       ]
+      },
+      {
+       "biome": "#c:is_plains",
+       "require": [
+        "#minecraft:is_overworld"
+       ],
+       "patch": 384,
+       "exclude": [
+        "#c:is_cave",
+        "#c:is_underground",
+        "#minecraft:is_ocean",
+        "#minecraft:is_deep_ocean",
+        "#minecraft:is_river",
+        "#minecraft:is_beach",
+        "#c:is_mushroom",
+        "#minecraft:is_nether",
+        "#minecraft:is_end",
+        "#c:is_void",
+        "#c:is_hot",
+        "#c:is_cold",
+        "#c:is_snowy",
+        "#minecraft:is_jungle",
+        "#minecraft:is_badlands",
+        "#c:is_desert",
+        "#minecraft:is_savanna"
+       ],
+       "preset": [
+        11.5,
+        12.5
+       ]
+      },
+      {
+       "biome": "minecraft:plains",
+       "preset": [
+        11.5,
+        12.5
+       ]
+      },
+      {
+       "biome": "minecraft:snowy_taiga",
+       "temperature": [
+        -99,
+        -9
+       ],
+       "humidity": [
+        0,
+        9
+       ],
+       "depth": [
+        -999,
+        -24
+       ],
+       "preset": [
+        12.5,
+        13.5
+       ]
+      },
+      {
+       "biome": "minecraft:snowy_plains",
+       "temperature": [
+        -99,
+        -9
+       ],
+       "depth": [
+        -999,
+        -24
+       ],
+       "preset": [
+        12.5,
+        13.5
+       ]
+      },
+      {
+       "biome": "minecraft:jungle",
+       "temperature": [
+        9,
+        99
+       ],
+       "humidity": [
+        0.3,
+        9
+       ],
+       "depth": [
+        -999,
+        -24
+       ],
+       "preset": [
+        12.5,
+        13.5
+       ]
+      },
+      {
+       "biome": "minecraft:desert",
+       "temperature": [
+        9,
+        99
+       ],
+       "humidity": [
+        -9,
+        -0.2
+       ],
+       "depth": [
+        -999,
+        -24
+       ],
+       "preset": [
+        12.5,
+        13.5
+       ]
+      },
+      {
+       "biome": "minecraft:savanna",
+       "temperature": [
+        9,
+        99
+       ],
+       "depth": [
+        -999,
+        -24
+       ],
+       "preset": [
+        12.5,
+        13.5
+       ]
+      },
+      {
+       "biome": "#minecraft:is_taiga",
+       "require": [
+        "#minecraft:is_overworld"
+       ],
+       "patch": 384,
+       "exclude": [
+        "#c:is_cave",
+        "#c:is_underground",
+        "#minecraft:is_ocean",
+        "#minecraft:is_deep_ocean",
+        "#minecraft:is_river",
+        "#minecraft:is_beach",
+        "#c:is_mushroom",
+        "#minecraft:is_nether",
+        "#minecraft:is_end",
+        "#c:is_void",
+        "#c:is_hot"
+       ],
+       "temperature": [
+        -9,
+        -0.3
+       ],
+       "depth": [
+        -999,
+        -24
+       ],
+       "preset": [
+        12.5,
+        13.5
+       ]
+      },
+      {
+       "biome": "#minecraft:is_forest",
+       "require": [
+        "#minecraft:is_overworld"
+       ],
+       "patch": 384,
+       "exclude": [
+        "#c:is_cave",
+        "#c:is_underground",
+        "#minecraft:is_ocean",
+        "#minecraft:is_deep_ocean",
+        "#minecraft:is_river",
+        "#minecraft:is_beach",
+        "#c:is_mushroom",
+        "#minecraft:is_nether",
+        "#minecraft:is_end",
+        "#c:is_void",
+        "#c:is_hot",
+        "#c:is_cold",
+        "#c:is_snowy",
+        "#minecraft:is_jungle",
+        "#minecraft:is_badlands",
+        "#minecraft:is_taiga"
+       ],
+       "humidity": [
+        0.0,
+        9
+       ],
+       "depth": [
+        -999,
+        -24
+       ],
+       "preset": [
+        12.5,
+        13.5
+       ]
+      },
+      {
+       "biome": "#c:is_plains",
+       "require": [
+        "#minecraft:is_overworld"
+       ],
+       "patch": 384,
+       "exclude": [
+        "#c:is_cave",
+        "#c:is_underground",
+        "#minecraft:is_ocean",
+        "#minecraft:is_deep_ocean",
+        "#minecraft:is_river",
+        "#minecraft:is_beach",
+        "#c:is_mushroom",
+        "#minecraft:is_nether",
+        "#minecraft:is_end",
+        "#c:is_void",
+        "#c:is_hot",
+        "#c:is_cold",
+        "#c:is_snowy",
+        "#minecraft:is_jungle",
+        "#minecraft:is_badlands",
+        "#c:is_desert",
+        "#minecraft:is_savanna"
+       ],
+       "depth": [
+        -999,
+        -24
+       ],
+       "preset": [
+        12.5,
+        13.5
+       ]
+      },
+      {
+       "biome": "minecraft:plains",
+       "depth": [
+        -999,
+        -24
+       ],
+       "preset": [
+        12.5,
+        13.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        108,
+        128
+       ],
+       "depth": [
+        148,
+        9999
+       ],
+       "preset": [
+        12.5,
+        13.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        128,
+        148
+       ],
+       "depth": [
+        168,
+        9999
+       ],
+       "preset": [
+        12.5,
+        13.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        148,
+        168
+       ],
+       "depth": [
+        188,
+        9999
+       ],
+       "preset": [
+        12.5,
+        13.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        168,
+        188
+       ],
+       "depth": [
+        208,
+        9999
+       ],
+       "preset": [
+        12.5,
+        13.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        188,
+        208
+       ],
+       "depth": [
+        228,
+        9999
+       ],
+       "preset": [
+        12.5,
+        13.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        208,
+        228
+       ],
+       "depth": [
+        248,
+        9999
+       ],
+       "preset": [
+        12.5,
+        13.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        228,
+        248
+       ],
+       "depth": [
+        268,
+        9999
+       ],
+       "preset": [
+        12.5,
+        13.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        248,
+        268
+       ],
+       "depth": [
+        288,
+        9999
+       ],
+       "preset": [
+        12.5,
+        13.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        268,
+        288
+       ],
+       "depth": [
+        308,
+        9999
+       ],
+       "preset": [
+        12.5,
+        13.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        288,
+        308
+       ],
+       "depth": [
+        328,
+        9999
+       ],
+       "preset": [
+        12.5,
+        13.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        308,
+        328
+       ],
+       "depth": [
+        348,
+        9999
+       ],
+       "preset": [
+        12.5,
+        13.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        328,
+        348
+       ],
+       "depth": [
+        368,
+        9999
+       ],
+       "preset": [
+        12.5,
+        13.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        348,
+        368
+       ],
+       "depth": [
+        388,
+        9999
+       ],
+       "preset": [
+        12.5,
+        13.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        368,
+        388
+       ],
+       "depth": [
+        408,
+        9999
+       ],
+       "preset": [
+        12.5,
+        13.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        388,
+        408
+       ],
+       "depth": [
+        428,
+        9999
+       ],
+       "preset": [
+        12.5,
+        13.5
+       ]
+      },
+      {
+       "biome": "#c:is_cave",
+       "require": [
+        "#minecraft:is_overworld"
+       ],
+       "patch": 256,
+       "exclude": [
+        "#minecraft:is_nether",
+        "#minecraft:is_end",
+        "minecraft:deep_dark"
+       ],
+       "depth": [
+        32,
+        999
+       ],
+       "preset": [
+        12.5,
+        13.5
+       ]
+      },
+      {
+       "biome": "minecraft:frozen_river",
+       "river": [
+        0,
+        0.6
+       ],
+       "above_sea": [
+        -12,
+        4
+       ],
+       "temperature": [
+        -99,
+        -9
+       ],
+       "preset": [
+        12.5,
+        13.5
+       ]
+      },
+      {
+       "biome": "minecraft:river",
+       "river": [
+        0,
+        0.6
+       ],
+       "above_sea": [
+        -12,
+        4
+       ],
+       "preset": [
+        12.5,
+        13.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_frozen_ocean",
+       "above_sea": [
+        -999,
+        -12
+       ],
+       "temperature": [
+        -99,
+        -9
+       ],
+       "preset": [
+        12.5,
+        13.5
+       ]
+      },
+      {
+       "biome": "minecraft:frozen_ocean",
+       "above_sea": [
+        -999,
+        0
+       ],
+       "temperature": [
+        -99,
+        -9
+       ],
+       "preset": [
+        12.5,
+        13.5
+       ]
+      },
+      {
+       "biome": "minecraft:warm_ocean",
+       "above_sea": [
+        -999,
+        0
+       ],
+       "temperature": [
+        9,
+        99
+       ],
+       "preset": [
+        12.5,
+        13.5
+       ]
+      },
+      {
+       "biome": "minecraft:snowy_beach",
+       "above_sea": [
+        0,
+        3
+       ],
+       "river": [
+        0.95,
+        9
+       ],
+       "temperature": [
+        -99,
+        -9
+       ],
+       "preset": [
+        12.5,
+        13.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_cold_ocean",
+       "above_sea": [
+        -999,
+        -12
+       ],
+       "temperature": [
+        -9,
+        -0.4
+       ],
+       "preset": [
+        12.5,
+        13.5
+       ]
+      },
+      {
+       "biome": "minecraft:cold_ocean",
+       "above_sea": [
+        -999,
+        0
+       ],
+       "temperature": [
+        -9,
+        -0.4
+       ],
+       "preset": [
+        12.5,
+        13.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_ocean",
+       "above_sea": [
+        -999,
+        -12
+       ],
+       "preset": [
+        12.5,
+        13.5
+       ]
+      },
+      {
+       "biome": "minecraft:ocean",
+       "above_sea": [
+        -999,
+        0
+       ],
+       "preset": [
+        12.5,
+        13.5
+       ]
+      },
+      {
+       "biome": "minecraft:mushroom_fields",
+       "above_sea": [
+        0,
+        12
+       ],
+       "humidity": [
+        0.5,
+        9
+       ],
+       "temperature": [
+        -0.55,
+        0.55
+       ],
+       "river": [
+        0.95,
+        9
+       ],
+       "preset": [
+        12.5,
+        13.5
+       ]
+      },
+      {
+       "biome": "minecraft:beach",
+       "above_sea": [
+        0,
+        3
+       ],
+       "river": [
+        0.95,
+        9
+       ],
+       "preset": [
+        12.5,
+        13.5
+       ]
+      },
+      {
+       "biome": "minecraft:snowy_taiga",
+       "temperature": [
+        -99,
+        -9
+       ],
+       "humidity": [
+        0,
+        9
+       ],
+       "preset": [
+        12.5,
+        13.5
+       ]
+      },
+      {
+       "biome": "minecraft:snowy_plains",
+       "temperature": [
+        -99,
+        -9
+       ],
+       "preset": [
+        12.5,
+        13.5
+       ]
+      },
+      {
+       "biome": "minecraft:jungle",
+       "temperature": [
+        9,
+        99
+       ],
+       "humidity": [
+        0.3,
+        9
+       ],
+       "preset": [
+        12.5,
+        13.5
+       ]
+      },
+      {
+       "biome": "minecraft:desert",
+       "temperature": [
+        9,
+        99
+       ],
+       "humidity": [
+        -9,
+        -0.2
+       ],
+       "preset": [
+        12.5,
+        13.5
+       ]
+      },
+      {
+       "biome": "minecraft:savanna",
+       "temperature": [
+        9,
+        99
+       ],
+       "preset": [
+        12.5,
+        13.5
+       ]
+      },
+      {
+       "biome": "#minecraft:is_taiga",
+       "require": [
+        "#minecraft:is_overworld"
+       ],
+       "patch": 384,
+       "exclude": [
+        "#c:is_cave",
+        "#c:is_underground",
+        "#minecraft:is_ocean",
+        "#minecraft:is_deep_ocean",
+        "#minecraft:is_river",
+        "#minecraft:is_beach",
+        "#c:is_mushroom",
+        "#minecraft:is_nether",
+        "#minecraft:is_end",
+        "#c:is_void",
+        "#c:is_hot"
+       ],
+       "temperature": [
+        -9,
+        -0.3
+       ],
+       "preset": [
+        12.5,
+        13.5
+       ]
+      },
+      {
+       "biome": "minecraft:meadow",
+       "height": [
+        118,
+        999
+       ],
+       "humidity": [
+        -9,
+        0.1
+       ],
+       "preset": [
+        12.5,
+        13.5
+       ]
+      },
+      {
+       "biome": "#c:is_swamp",
+       "require": [
+        "#minecraft:is_overworld"
+       ],
+       "patch": 384,
+       "exclude": [
+        "#c:is_cave",
+        "#c:is_underground",
+        "#minecraft:is_ocean",
+        "#minecraft:is_deep_ocean",
+        "#minecraft:is_river",
+        "#minecraft:is_beach",
+        "#c:is_mushroom",
+        "#minecraft:is_nether",
+        "#minecraft:is_end",
+        "#c:is_void",
+        "#c:is_hot"
+       ],
+       "humidity": [
+        0.55,
+        9
+       ],
+       "height": [
+        -999,
+        77
+       ],
+       "preset": [
+        12.5,
+        13.5
+       ]
+      },
+      {
+       "biome": "#minecraft:is_forest",
+       "require": [
+        "#minecraft:is_overworld"
+       ],
+       "patch": 384,
+       "exclude": [
+        "#c:is_cave",
+        "#c:is_underground",
+        "#minecraft:is_ocean",
+        "#minecraft:is_deep_ocean",
+        "#minecraft:is_river",
+        "#minecraft:is_beach",
+        "#c:is_mushroom",
+        "#minecraft:is_nether",
+        "#minecraft:is_end",
+        "#c:is_void",
+        "#c:is_hot",
+        "#c:is_cold",
+        "#c:is_snowy",
+        "#minecraft:is_jungle",
+        "#minecraft:is_badlands",
+        "#minecraft:is_taiga"
+       ],
+       "humidity": [
+        0.0,
+        9
+       ],
+       "preset": [
+        12.5,
+        13.5
+       ]
+      },
+      {
+       "biome": "#c:is_plains",
+       "require": [
+        "#minecraft:is_overworld"
+       ],
+       "patch": 384,
+       "exclude": [
+        "#c:is_cave",
+        "#c:is_underground",
+        "#minecraft:is_ocean",
+        "#minecraft:is_deep_ocean",
+        "#minecraft:is_river",
+        "#minecraft:is_beach",
+        "#c:is_mushroom",
+        "#minecraft:is_nether",
+        "#minecraft:is_end",
+        "#c:is_void",
+        "#c:is_hot",
+        "#c:is_cold",
+        "#c:is_snowy",
+        "#minecraft:is_jungle",
+        "#minecraft:is_badlands",
+        "#c:is_desert",
+        "#minecraft:is_savanna"
+       ],
+       "preset": [
+        12.5,
+        13.5
+       ]
+      },
+      {
+       "biome": "minecraft:plains",
+       "preset": [
+        12.5,
+        13.5
+       ]
+      },
+      {
+       "biome": "minecraft:snowy_taiga",
+       "temperature": [
+        -99,
+        -9
+       ],
+       "humidity": [
+        0,
+        9
+       ],
+       "depth": [
+        -999,
+        -24
+       ],
+       "preset": [
+        13.5,
+        14.5
+       ]
+      },
+      {
+       "biome": "minecraft:snowy_plains",
+       "temperature": [
+        -99,
+        -9
+       ],
+       "depth": [
+        -999,
+        -24
+       ],
+       "preset": [
+        13.5,
+        14.5
+       ]
+      },
+      {
+       "biome": "minecraft:jungle",
+       "temperature": [
+        9,
+        99
+       ],
+       "humidity": [
+        0.3,
+        9
+       ],
+       "depth": [
+        -999,
+        -24
+       ],
+       "preset": [
+        13.5,
+        14.5
+       ]
+      },
+      {
+       "biome": "minecraft:desert",
+       "temperature": [
+        9,
+        99
+       ],
+       "humidity": [
+        -9,
+        -0.2
+       ],
+       "depth": [
+        -999,
+        -24
+       ],
+       "preset": [
+        13.5,
+        14.5
+       ]
+      },
+      {
+       "biome": "minecraft:savanna",
+       "temperature": [
+        9,
+        99
+       ],
+       "depth": [
+        -999,
+        -24
+       ],
+       "preset": [
+        13.5,
+        14.5
+       ]
+      },
+      {
+       "biome": "#minecraft:is_taiga",
+       "require": [
+        "#minecraft:is_overworld"
+       ],
+       "patch": 384,
+       "exclude": [
+        "#c:is_cave",
+        "#c:is_underground",
+        "#minecraft:is_ocean",
+        "#minecraft:is_deep_ocean",
+        "#minecraft:is_river",
+        "#minecraft:is_beach",
+        "#c:is_mushroom",
+        "#minecraft:is_nether",
+        "#minecraft:is_end",
+        "#c:is_void",
+        "#c:is_hot"
+       ],
+       "temperature": [
+        -9,
+        -0.3
+       ],
+       "depth": [
+        -999,
+        -24
+       ],
+       "preset": [
+        13.5,
+        14.5
+       ]
+      },
+      {
+       "biome": "#minecraft:is_forest",
+       "require": [
+        "#minecraft:is_overworld"
+       ],
+       "patch": 384,
+       "exclude": [
+        "#c:is_cave",
+        "#c:is_underground",
+        "#minecraft:is_ocean",
+        "#minecraft:is_deep_ocean",
+        "#minecraft:is_river",
+        "#minecraft:is_beach",
+        "#c:is_mushroom",
+        "#minecraft:is_nether",
+        "#minecraft:is_end",
+        "#c:is_void",
+        "#c:is_hot",
+        "#c:is_cold",
+        "#c:is_snowy",
+        "#minecraft:is_jungle",
+        "#minecraft:is_badlands",
+        "#minecraft:is_taiga"
+       ],
+       "humidity": [
+        0.0,
+        9
+       ],
+       "depth": [
+        -999,
+        -24
+       ],
+       "preset": [
+        13.5,
+        14.5
+       ]
+      },
+      {
+       "biome": "#c:is_plains",
+       "require": [
+        "#minecraft:is_overworld"
+       ],
+       "patch": 384,
+       "exclude": [
+        "#c:is_cave",
+        "#c:is_underground",
+        "#minecraft:is_ocean",
+        "#minecraft:is_deep_ocean",
+        "#minecraft:is_river",
+        "#minecraft:is_beach",
+        "#c:is_mushroom",
+        "#minecraft:is_nether",
+        "#minecraft:is_end",
+        "#c:is_void",
+        "#c:is_hot",
+        "#c:is_cold",
+        "#c:is_snowy",
+        "#minecraft:is_jungle",
+        "#minecraft:is_badlands",
+        "#c:is_desert",
+        "#minecraft:is_savanna"
+       ],
+       "depth": [
+        -999,
+        -24
+       ],
+       "preset": [
+        13.5,
+        14.5
+       ]
+      },
+      {
+       "biome": "minecraft:plains",
+       "depth": [
+        -999,
+        -24
+       ],
+       "preset": [
+        13.5,
+        14.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        108,
+        128
+       ],
+       "depth": [
+        148,
+        9999
+       ],
+       "preset": [
+        13.5,
+        14.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        128,
+        148
+       ],
+       "depth": [
+        168,
+        9999
+       ],
+       "preset": [
+        13.5,
+        14.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        148,
+        168
+       ],
+       "depth": [
+        188,
+        9999
+       ],
+       "preset": [
+        13.5,
+        14.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        168,
+        188
+       ],
+       "depth": [
+        208,
+        9999
+       ],
+       "preset": [
+        13.5,
+        14.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        188,
+        208
+       ],
+       "depth": [
+        228,
+        9999
+       ],
+       "preset": [
+        13.5,
+        14.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        208,
+        228
+       ],
+       "depth": [
+        248,
+        9999
+       ],
+       "preset": [
+        13.5,
+        14.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        228,
+        248
+       ],
+       "depth": [
+        268,
+        9999
+       ],
+       "preset": [
+        13.5,
+        14.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        248,
+        268
+       ],
+       "depth": [
+        288,
+        9999
+       ],
+       "preset": [
+        13.5,
+        14.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        268,
+        288
+       ],
+       "depth": [
+        308,
+        9999
+       ],
+       "preset": [
+        13.5,
+        14.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        288,
+        308
+       ],
+       "depth": [
+        328,
+        9999
+       ],
+       "preset": [
+        13.5,
+        14.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        308,
+        328
+       ],
+       "depth": [
+        348,
+        9999
+       ],
+       "preset": [
+        13.5,
+        14.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        328,
+        348
+       ],
+       "depth": [
+        368,
+        9999
+       ],
+       "preset": [
+        13.5,
+        14.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        348,
+        368
+       ],
+       "depth": [
+        388,
+        9999
+       ],
+       "preset": [
+        13.5,
+        14.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        368,
+        388
+       ],
+       "depth": [
+        408,
+        9999
+       ],
+       "preset": [
+        13.5,
+        14.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_dark",
+       "height": [
+        388,
+        408
+       ],
+       "depth": [
+        428,
+        9999
+       ],
+       "preset": [
+        13.5,
+        14.5
+       ]
+      },
+      {
+       "biome": "#c:is_cave",
+       "require": [
+        "#minecraft:is_overworld"
+       ],
+       "patch": 256,
+       "exclude": [
+        "#minecraft:is_nether",
+        "#minecraft:is_end",
+        "minecraft:deep_dark"
+       ],
+       "depth": [
+        32,
+        999
+       ],
+       "preset": [
+        13.5,
+        14.5
+       ]
+      },
+      {
+       "biome": "minecraft:frozen_river",
+       "river": [
+        0,
+        0.6
+       ],
+       "above_sea": [
+        -12,
+        4
+       ],
+       "temperature": [
+        -99,
+        -9
+       ],
+       "preset": [
+        13.5,
+        14.5
+       ]
+      },
+      {
+       "biome": "minecraft:river",
+       "river": [
+        0,
+        0.6
+       ],
+       "above_sea": [
+        -12,
+        4
+       ],
+       "preset": [
+        13.5,
+        14.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_frozen_ocean",
+       "above_sea": [
+        -999,
+        -12
+       ],
+       "temperature": [
+        -99,
+        -9
+       ],
+       "preset": [
+        13.5,
+        14.5
+       ]
+      },
+      {
+       "biome": "minecraft:frozen_ocean",
+       "above_sea": [
+        -999,
+        0
+       ],
+       "temperature": [
+        -99,
+        -9
+       ],
+       "preset": [
+        13.5,
+        14.5
+       ]
+      },
+      {
+       "biome": "minecraft:warm_ocean",
+       "above_sea": [
+        -999,
+        0
+       ],
+       "temperature": [
+        9,
+        99
+       ],
+       "preset": [
+        13.5,
+        14.5
+       ]
+      },
+      {
+       "biome": "minecraft:snowy_beach",
+       "above_sea": [
+        0,
+        3
+       ],
+       "river": [
+        0.95,
+        9
+       ],
+       "temperature": [
+        -99,
+        -9
+       ],
+       "preset": [
+        13.5,
+        14.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_cold_ocean",
+       "above_sea": [
+        -999,
+        -12
+       ],
+       "temperature": [
+        -9,
+        -0.4
+       ],
+       "preset": [
+        13.5,
+        14.5
+       ]
+      },
+      {
+       "biome": "minecraft:cold_ocean",
+       "above_sea": [
+        -999,
+        0
+       ],
+       "temperature": [
+        -9,
+        -0.4
+       ],
+       "preset": [
+        13.5,
+        14.5
+       ]
+      },
+      {
+       "biome": "minecraft:deep_ocean",
+       "above_sea": [
+        -999,
+        -12
+       ],
+       "preset": [
+        13.5,
+        14.5
+       ]
+      },
+      {
+       "biome": "minecraft:ocean",
+       "above_sea": [
+        -999,
+        0
+       ],
+       "preset": [
+        13.5,
+        14.5
+       ]
+      },
+      {
+       "biome": "minecraft:mushroom_fields",
+       "above_sea": [
+        0,
+        12
+       ],
+       "humidity": [
+        0.5,
+        9
+       ],
+       "temperature": [
+        -0.55,
+        0.55
+       ],
+       "river": [
+        0.95,
+        9
+       ],
+       "preset": [
+        13.5,
+        14.5
+       ]
+      },
+      {
+       "biome": "minecraft:beach",
+       "above_sea": [
+        0,
+        3
+       ],
+       "river": [
+        0.95,
+        9
+       ],
+       "preset": [
+        13.5,
+        14.5
+       ]
+      },
+      {
+       "biome": "minecraft:snowy_taiga",
+       "temperature": [
+        -99,
+        -9
+       ],
+       "humidity": [
+        0,
+        9
+       ],
+       "preset": [
+        13.5,
+        14.5
+       ]
+      },
+      {
+       "biome": "minecraft:snowy_plains",
+       "temperature": [
+        -99,
+        -9
+       ],
+       "preset": [
+        13.5,
+        14.5
+       ]
+      },
+      {
+       "biome": "minecraft:jungle",
+       "temperature": [
+        9,
+        99
+       ],
+       "humidity": [
+        0.3,
+        9
+       ],
+       "preset": [
+        13.5,
+        14.5
+       ]
+      },
+      {
+       "biome": "minecraft:desert",
+       "temperature": [
+        9,
+        99
+       ],
+       "humidity": [
+        -9,
+        -0.2
+       ],
+       "preset": [
+        13.5,
+        14.5
+       ]
+      },
+      {
+       "biome": "minecraft:savanna",
+       "temperature": [
+        9,
+        99
+       ],
+       "preset": [
+        13.5,
+        14.5
+       ]
+      },
+      {
+       "biome": "#minecraft:is_taiga",
+       "require": [
+        "#minecraft:is_overworld"
+       ],
+       "patch": 384,
+       "exclude": [
+        "#c:is_cave",
+        "#c:is_underground",
+        "#minecraft:is_ocean",
+        "#minecraft:is_deep_ocean",
+        "#minecraft:is_river",
+        "#minecraft:is_beach",
+        "#c:is_mushroom",
+        "#minecraft:is_nether",
+        "#minecraft:is_end",
+        "#c:is_void",
+        "#c:is_hot"
+       ],
+       "temperature": [
+        -9,
+        -0.3
+       ],
+       "preset": [
+        13.5,
+        14.5
+       ]
+      },
+      {
+       "biome": "minecraft:meadow",
+       "height": [
+        118,
+        999
+       ],
+       "humidity": [
+        -9,
+        0.1
+       ],
+       "preset": [
+        13.5,
+        14.5
+       ]
+      },
+      {
+       "biome": "#c:is_swamp",
+       "require": [
+        "#minecraft:is_overworld"
+       ],
+       "patch": 384,
+       "exclude": [
+        "#c:is_cave",
+        "#c:is_underground",
+        "#minecraft:is_ocean",
+        "#minecraft:is_deep_ocean",
+        "#minecraft:is_river",
+        "#minecraft:is_beach",
+        "#c:is_mushroom",
+        "#minecraft:is_nether",
+        "#minecraft:is_end",
+        "#c:is_void",
+        "#c:is_hot"
+       ],
+       "humidity": [
+        0.55,
+        9
+       ],
+       "height": [
+        -999,
+        77
+       ],
+       "preset": [
+        13.5,
+        14.5
+       ]
+      },
+      {
+       "biome": "#minecraft:is_forest",
+       "require": [
+        "#minecraft:is_overworld"
+       ],
+       "patch": 384,
+       "exclude": [
+        "#c:is_cave",
+        "#c:is_underground",
+        "#minecraft:is_ocean",
+        "#minecraft:is_deep_ocean",
+        "#minecraft:is_river",
+        "#minecraft:is_beach",
+        "#c:is_mushroom",
+        "#minecraft:is_nether",
+        "#minecraft:is_end",
+        "#c:is_void",
+        "#c:is_hot",
+        "#c:is_cold",
+        "#c:is_snowy",
+        "#minecraft:is_jungle",
+        "#minecraft:is_badlands",
+        "#minecraft:is_taiga"
+       ],
+       "humidity": [
+        0.0,
+        9
+       ],
+       "preset": [
+        13.5,
+        14.5
+       ]
+      },
+      {
+       "biome": "#c:is_plains",
+       "require": [
+        "#minecraft:is_overworld"
+       ],
+       "patch": 384,
+       "exclude": [
+        "#c:is_cave",
+        "#c:is_underground",
+        "#minecraft:is_ocean",
+        "#minecraft:is_deep_ocean",
+        "#minecraft:is_river",
+        "#minecraft:is_beach",
+        "#c:is_mushroom",
+        "#minecraft:is_nether",
+        "#minecraft:is_end",
+        "#c:is_void",
+        "#c:is_hot",
+        "#c:is_cold",
+        "#c:is_snowy",
+        "#minecraft:is_jungle",
+        "#minecraft:is_badlands",
+        "#c:is_desert",
+        "#minecraft:is_savanna"
+       ],
+       "preset": [
+        13.5,
+        14.5
+       ]
+      },
+      {
+       "biome": "minecraft:plains",
+       "preset": [
+        13.5,
+        14.5
+       ]
+      },
+      {
+       "biome": "minecraft:plains"
+      }
+     ]
+    }
+   }
+  },
+  "minecraft:the_nether": {
+   "type": "minecraft:the_nether",
+   "generator": {
+    "type": "minecraft:noise",
+    "settings": "minecraft:nether",
+    "biome_source": {
+     "type": "minecraft:multi_noise",
+     "preset": "minecraft:nether"
+    }
+   }
+  },
+  "minecraft:the_end": {
+   "type": "minecraft:the_end",
+   "generator": {
+    "type": "minecraft:noise",
+    "settings": "minecraft:end",
+    "biome_source": {
+     "type": "minecraft:the_end"
+    }
+   }
+  }
+ }
+}

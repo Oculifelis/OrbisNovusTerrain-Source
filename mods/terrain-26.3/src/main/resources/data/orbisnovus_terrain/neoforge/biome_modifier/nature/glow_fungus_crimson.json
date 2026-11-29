@@ -1,0 +1,6 @@
+{
+ "type": "neoforge:add_features",
+ "biomes": "#orbisnovus_terrain:nature/glow_fungus_crimson",
+ "features": "orbisnovus_terrain:nature/glow_fungus_crimson",
+ "step": "vegetal_decoration"
+}

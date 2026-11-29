@@ -1,0 +1,69 @@
+{
+ "type": "orbisnovus_terrain:template",
+ "templates": [
+  {
+   "id": "orbisnovus_terrain:nature/rocks_mossy/rocks_mossy_0",
+   "ground": 0,
+   "weight": 1
+  },
+  {
+   "id": "orbisnovus_terrain:nature/rocks_mossy/rocks_mossy_1",
+   "ground": 0,
+   "weight": 1
+  },
+  {
+   "id": "orbisnovus_terrain:nature/rocks_mossy/rocks_mossy_2",
+   "ground": 1,
+   "weight": 1
+  },
+  {
+   "id": "orbisnovus_terrain:nature/rocks_mossy/rocks_mossy_3",
+   "ground": 1,
+   "weight": 1
+  },
+  {
+   "id": "orbisnovus_terrain:nature/rocks_mossy/rocks_mossy_4",
+   "ground": 1,
+   "weight": 1
+  },
+  {
+   "id": "orbisnovus_terrain:nature/rocks_mossy/rocks_mossy_5",
+   "ground": 1,
+   "weight": 1
+  },
+  {
+   "id": "orbisnovus_terrain:nature/rocks_mossy/rocks_mossy_6",
+   "ground": 1,
+   "weight": 1
+  },
+  {
+   "id": "orbisnovus_terrain:nature/rocks_mossy/rocks_mossy_7",
+   "ground": 1,
+   "weight": 1
+  },
+  {
+   "id": "orbisnovus_terrain:nature/rocks_mossy/rocks_mossy_8",
+   "ground": 0,
+   "weight": 1
+  },
+  {
+   "id": "orbisnovus_terrain:nature/rocks_mossy/rocks_mossy_9",
+   "ground": 1,
+   "weight": 1
+  },
+  {
+   "id": "orbisnovus_terrain:nature/rocks_mossy/rocks_mossy_10",
+   "ground": 1,
+   "weight": 1
+  },
+  {
+   "id": "orbisnovus_terrain:nature/rocks_mossy/rocks_mossy_11",
+   "ground": 1,
+   "weight": 1
+  }
+ ],
+ "mode": "surface",
+ "max_slope": 4,
+ "skirt": false,
+ "clear": true
+}

@@ -1,0 +1,6 @@
+{
+ "type": "neoforge:add_features",
+ "biomes": "#orbisnovus_terrain:nature/cherry",
+ "features": "orbisnovus_terrain:nature/cherry",
+ "step": "vegetal_decoration"
+}

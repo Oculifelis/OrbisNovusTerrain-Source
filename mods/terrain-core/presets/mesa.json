@@ -1,0 +1,19 @@
+{
+ "scale": 200,
+ "octaves": 5,
+ "warp": 0.3,
+ "ridge": 0.35,
+ "base": 66,
+ "amp": 120,
+ "power": 1.1,
+ "erosion": 4,
+ "k": 0.05,
+ "talus": 4.0,
+ "terrace": 9,
+ "trees": 0.002,
+ "forest": 0.2,
+ "snowline": 999,
+ "river": 0.012,
+ "bands": true,
+ "desc": "terraced badlands plateaus and canyons"
+}

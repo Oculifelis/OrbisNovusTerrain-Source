@@ -1,0 +1,18 @@
+{
+ "scale": 170,
+ "octaves": 6,
+ "warp": 0.4,
+ "ridge": 0.2,
+ "base": 44,
+ "amp": 60,
+ "power": 1.4,
+ "erosion": 8,
+ "k": 0.06,
+ "talus": 1.5,
+ "islands": true,
+ "trees": 0.025,
+ "forest": 0.6,
+ "snowline": 999,
+ "river": 0.01,
+ "desc": "islands in a shallow sea"
+}

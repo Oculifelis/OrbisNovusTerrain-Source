@@ -1,0 +1,40 @@
+{
+ "type": "orbisnovus_terrain:template",
+ "templates": [
+  {
+   "id": "orbisnovus_terrain:nature/sinkhole/sinkhole_0",
+   "ground": 19,
+   "weight": 1
+  },
+  {
+   "id": "orbisnovus_terrain:nature/sinkhole/sinkhole_1",
+   "ground": 19,
+   "weight": 1
+  },
+  {
+   "id": "orbisnovus_terrain:nature/sinkhole/sinkhole_2",
+   "ground": 17,
+   "weight": 1
+  },
+  {
+   "id": "orbisnovus_terrain:nature/sinkhole/sinkhole_3",
+   "ground": 16,
+   "weight": 1
+  },
+  {
+   "id": "orbisnovus_terrain:nature/sinkhole/sinkhole_4",
+   "ground": 21,
+   "weight": 1
+  },
+  {
+   "id": "orbisnovus_terrain:nature/sinkhole/sinkhole_5",
+   "ground": 21,
+   "weight": 1
+  }
+ ],
+ "mode": "surface",
+ "max_slope": 3,
+ "skirt": false,
+ "spacing": 13,
+ "clear": true
+}

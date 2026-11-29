@@ -1,0 +1,71 @@
+{
+ "type": "orbisnovus_terrain:template",
+ "config": {
+  "templates": [
+   {
+    "id": "orbisnovus_terrain:nature/rocks_sandstone/rocks_sandstone_0",
+    "ground": 0,
+    "weight": 1
+   },
+   {
+    "id": "orbisnovus_terrain:nature/rocks_sandstone/rocks_sandstone_1",
+    "ground": 0,
+    "weight": 1
+   },
+   {
+    "id": "orbisnovus_terrain:nature/rocks_sandstone/rocks_sandstone_2",
+    "ground": 0,
+    "weight": 1
+   },
+   {
+    "id": "orbisnovus_terrain:nature/rocks_sandstone/rocks_sandstone_3",
+    "ground": 1,
+    "weight": 1
+   },
+   {
+    "id": "orbisnovus_terrain:nature/rocks_sandstone/rocks_sandstone_4",
+    "ground": 1,
+    "weight": 1
+   },
+   {
+    "id": "orbisnovus_terrain:nature/rocks_sandstone/rocks_sandstone_5",
+    "ground": 1,
+    "weight": 1
+   },
+   {
+    "id": "orbisnovus_terrain:nature/rocks_sandstone/rocks_sandstone_6",
+    "ground": 1,
+    "weight": 1
+   },
+   {
+    "id": "orbisnovus_terrain:nature/rocks_sandstone/rocks_sandstone_7",
+    "ground": 0,
+    "weight": 1
+   },
+   {
+    "id": "orbisnovus_terrain:nature/rocks_sandstone/rocks_sandstone_8",
+    "ground": 1,
+    "weight": 1
+   },
+   {
+    "id": "orbisnovus_terrain:nature/rocks_sandstone/rocks_sandstone_9",
+    "ground": 0,
+    "weight": 1
+   },
+   {
+    "id": "orbisnovus_terrain:nature/rocks_sandstone/rocks_sandstone_10",
+    "ground": 1,
+    "weight": 1
+   },
+   {
+    "id": "orbisnovus_terrain:nature/rocks_sandstone/rocks_sandstone_11",
+    "ground": 0,
+    "weight": 1
+   }
+  ],
+  "mode": "surface",
+  "max_slope": 4,
+  "skirt": false,
+  "clear": true
+ }
+}

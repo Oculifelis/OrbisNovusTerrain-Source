@@ -1,0 +1,12 @@
+{
+ "values": [
+  {
+   "id": "#minecraft:is_savanna",
+   "required": false
+  },
+  {
+   "id": "minecraft:windswept_savanna",
+   "required": false
+  }
+ ]
+}

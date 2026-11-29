@@ -1,0 +1,57 @@
+{
+ "type": "orbisnovus_terrain:template",
+ "config": {
+  "templates": [
+   {
+    "id": "orbisnovus_terrain:nature/rock_pillar_dry/rock_pillar_dry_0",
+    "ground": 3,
+    "weight": 1
+   },
+   {
+    "id": "orbisnovus_terrain:nature/rock_pillar_dry/rock_pillar_dry_1",
+    "ground": 3,
+    "weight": 1
+   },
+   {
+    "id": "orbisnovus_terrain:nature/rock_pillar_dry/rock_pillar_dry_2",
+    "ground": 3,
+    "weight": 1
+   },
+   {
+    "id": "orbisnovus_terrain:nature/rock_pillar_dry/rock_pillar_dry_3",
+    "ground": 3,
+    "weight": 1
+   },
+   {
+    "id": "orbisnovus_terrain:nature/rock_pillar_dry/rock_pillar_dry_4",
+    "ground": 3,
+    "weight": 1
+   },
+   {
+    "id": "orbisnovus_terrain:nature/rock_pillar_dry/rock_pillar_dry_5",
+    "ground": 3,
+    "weight": 1
+   },
+   {
+    "id": "orbisnovus_terrain:nature/rock_pillar_dry/rock_pillar_dry_6",
+    "ground": 3,
+    "weight": 1
+   },
+   {
+    "id": "orbisnovus_terrain:nature/rock_pillar_dry/rock_pillar_dry_7",
+    "ground": 3,
+    "weight": 1
+   },
+   {
+    "id": "orbisnovus_terrain:nature/rock_pillar_dry/rock_pillar_dry_8",
+    "ground": 3,
+    "weight": 1
+   }
+  ],
+  "mode": "surface",
+  "max_slope": 3,
+  "skirt": false,
+  "spacing": 22,
+  "clear": true
+ }
+}
