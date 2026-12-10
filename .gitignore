@@ -13,3 +13,6 @@ probe/*/server/
 mods/*/build/
 mods/*/.gradle/
 mods/*/run/
+*/build/
+*/.gradle/
+*/run/
